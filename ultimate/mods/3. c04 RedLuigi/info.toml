@@ -1,0 +1,7 @@
+display_name = "Mario Luigi"
+authors = "ColdPizza"
+version = "1.0"
+description = """
+It's technically a Luigi's Mansion reference.
+"""
+category = "Fighter"

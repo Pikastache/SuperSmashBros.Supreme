@@ -1,0 +1,7 @@
+display_name = "Mario - Poncho"
+authors = "T.KO"
+version = "1.0"
+description = """
+The Poncho & Sombrero combo from Super Mario Odyssey, for Mario.
+"""
+category = "Fighter"

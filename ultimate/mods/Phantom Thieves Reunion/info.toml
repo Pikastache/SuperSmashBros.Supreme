@@ -1,0 +1,7 @@
+display_name = "Phantom Thieves Reunion"
+authors = "T.KO"
+version = "1.0"
+description = """
+Phantom Thieves for Joker's victory animations. 
+"""
+category = "Fighter"

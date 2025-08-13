@@ -1,0 +1,7 @@
+display_name="Alucard (SSM)"
+description="""
+A single-slotted variant of the Alucard moveset. Comes with 7 alts.
+Visit https://csharpm7.github.io/Alucard/ for more info.
+"""
+authors = "C#"
+category = "Param"

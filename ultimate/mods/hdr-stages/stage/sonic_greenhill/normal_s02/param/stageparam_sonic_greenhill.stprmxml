@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<struct>
+  <float hash="normal_camera_vertical_angle">-7.2</float>
+  <float hash="normal_camera_look_down_vertical_angle">-25</float>
+  <float hash="fixed_camera_center_x">0</float>
+  <float hash="wind_speed">15</float>
+  <float hash="wind_angle">160</float>
+  <float hash="wind_cycle">7</float>
+  <float hash="wind_amplitude">3</float>
+  
+</struct>

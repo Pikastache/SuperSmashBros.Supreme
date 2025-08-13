@@ -1,0 +1,33 @@
+---
+motion_path: fighter/rockman/motion/bruce/c00
+list:
+  scene01:
+    game_script: game_scene01
+    flags: 0x0
+    transition: 0
+    animations:
+      - name: d04finalvisualscene01.nuanmb
+        unk: 0
+    scripts:
+      - sound_scene01
+      - effect_scene01
+    extra:
+      xlu_start: 0
+      xlu_end: 0
+      cancel_frame: 0
+      no_stop_intp: false
+  win_3:
+    game_script: game_win3_MMX
+    flags: 0x0
+    transition: 0
+    animations:
+      - name: mmx_win3.nuanmb
+        unk: 0
+    scripts:
+      - sound_win3_MMX
+      - effect_win3_MMX
+    extra:
+      xlu_start: 0
+      xlu_end: 0
+      cancel_frame: 0
+      no_stop_intp: false

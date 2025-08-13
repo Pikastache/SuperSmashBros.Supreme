@@ -1,0 +1,155 @@
+discard_stage_code = ["WreckingCrew", "Mario_3DLand", "Mario_CastleDx", "Metroid_Orpheon", "Zelda_Pirates", "Zelda_Tower"]
+
+[stage_additional_settings]
+Pickel_World = 3
+Mario_Uworld = 4
+
+[gravity_param]
+Sonic_Windyhill = { is_gravity_normal = true }
+
+[new_dynamic_collisions]
+Spla_Parking = ["dyr_ring_lift_set"]
+LuigiMansion = ["test"]
+Yoshi_Yoster = ["alpha_plant_set"]
+Mario_3DLand = ["s04_yak_lift_c01"]
+Mario_Galaxy = ["stc_surinuke_set"]
+Sonic_Greenhill = ["s68_greenhill_swing"]
+Sonic_Windyhill = ["dyr_windmill_set"]
+Metroid_Orpheon = ["ring_set"]
+Mother_Fourside = ["lightblink_set"]
+Zelda_Tower = ["main_ring_set"]
+
+[gimmick_param]
+### Hazards OFF
+Fox_Venom = { is_gimmick = false }
+Icarus_SkyWorld = { is_gimmick = false }
+Icarus_Uprising = { is_gimmick = false }
+Ice_Top = { is_gimmick = false }
+Metroid_Kraid = { is_gimmick = false }
+Metroid_Orpheon = { is_gimmick = false }
+Poke_Stadium2 = { is_gimmick = false }
+StreetPass = { is_gimmick = false }
+WreckingCrew = { is_gimmick = false }
+WufuIsland = { is_gimmick = false }
+Zelda_Skyward = { is_gimmick = false }
+### Hazards ON (default)
+_75m = { is_gimmick = true }
+Animal_City = { is_gimmick = true }
+Animal_Island = { is_gimmick = true }
+Animal_Village = { is_gimmick = true }
+BalloonFight = { is_gimmick = true }
+BattleField = { is_gimmick = true }
+BattleField_L = { is_gimmick = true }
+BattleField_S = { is_gimmick = true }
+Bayo_Clock = { is_gimmick = true }
+BonusGame = { is_gimmick = true }
+BossStage_Dracula = { is_gimmick = true }
+BossStage_Final1 = { is_gimmick = true }
+BossStage_Final2 = { is_gimmick = true }
+BossStage_Final3 = { is_gimmick = true }
+BossStage_Galleom = { is_gimmick = true }
+BossStage_GanonBoss = { is_gimmick = true }
+BossStage_Marx = { is_gimmick = true }
+BossStage_Rathalos = { is_gimmick = true }
+Brave_Altar = { is_gimmick = true }
+Buddy_Spiral = { is_gimmick = true }
+CampaignMap = { is_gimmick = true }
+Demon_Dojo = { is_gimmick = true }
+DK_Jungle = { is_gimmick = true }
+DK_Lodge = { is_gimmick = true }
+DK_WaterFall = { is_gimmick = true }
+Dolly_Stadium = { is_gimmick = true }
+Dracula_Castle = { is_gimmick = true }
+DuckHunt = { is_gimmick = true }
+End = { is_gimmick = true }
+FE_Arena = { is_gimmick = true }
+FE_Colloseum = { is_gimmick = true }
+FE_Shrine = { is_gimmick = true }
+FE_Siege = { is_gimmick = true }
+FF_Cave = { is_gimmick = true }
+FF_Midgar = { is_gimmick = true }
+FlatZoneX = { is_gimmick = true }
+Fox_Corneria = { is_gimmick = true }
+Fox_LylatCruise = { is_gimmick = true }
+Fzero_Bigblue = { is_gimmick = true }
+Fzero_Mutecity3DS = { is_gimmick = true }
+Fzero_Porttown = { is_gimmick = true }
+HomerunContest = { is_gimmick = true }
+Icarus_Angeland = { is_gimmick = true }
+Jack_Mementoes = { is_gimmick = true }
+Kart_CircuitFor = { is_gimmick = true }
+Kart_CircuitX = { is_gimmick = true }
+Kirby_Cave = { is_gimmick = true }
+Kirby_Fountain = { is_gimmick = true }
+Kirby_Gameboy = { is_gimmick = true }
+Kirby_Greens = { is_gimmick = true }
+Kirby_Halberd = { is_gimmick = true }
+Kirby_Pupupu64 = { is_gimmick = true }
+LuigiMansion = { is_gimmick = true }
+Mario_3DLand = { is_gimmick = true }
+Mario_Castle64 = { is_gimmick = true }
+Mario_CastleDx = { is_gimmick = true }
+Mario_Dolpic = { is_gimmick = true }
+Mario_Galaxy = { is_gimmick = true }
+Mario_Maker = { is_gimmick = true }
+Mario_NewBros2 = { is_gimmick = true }
+Mario_Odyssey = { is_gimmick = true }
+Mario_Paper = { is_gimmick = true }
+Mario_Past64 = { is_gimmick = true }
+Mario_PastUsa = { is_gimmick = true }
+Mario_PastX = { is_gimmick = true }
+Mario_Rainbow = { is_gimmick = true }
+Mario_Uworld = { is_gimmick = true }
+MarioBros = { is_gimmick = true }
+Metroid_Norfair = { is_gimmick = true }
+Metroid_ZebesDx = { is_gimmick = true }
+MG_Shadowmoses = { is_gimmick = true }
+Mother_Fourside = { is_gimmick = true }
+Mother_Magicant = { is_gimmick = true }
+Mother_Newpork = { is_gimmick = true }
+Mother_Onett = { is_gimmick = true }
+Nintendogs = { is_gimmick = true }
+Pac_Land = { is_gimmick = true }
+Pickel_World = { is_gimmick = true }
+Pictochat2 = { is_gimmick = true }
+Pikmin_Garden = { is_gimmick = true }
+Pikmin_Planet = { is_gimmick = true }
+Pilotwings = { is_gimmick = true }
+Plankton = { is_gimmick = true }
+Poke_Kalos = { is_gimmick = true }
+Poke_Stadium = { is_gimmick = true }
+Poke_Tengam = { is_gimmick = true }
+Poke_Tower = { is_gimmick = true }
+Poke_Unova = { is_gimmick = true }
+Poke_Yamabuki = { is_gimmick = true }
+PunchOutSB = { is_gimmick = true }
+PunchOutW = { is_gimmick = true }
+Rock_Wily = { is_gimmick = true }
+SettingStage = { is_gimmick = true }
+SF_Suzaku = { is_gimmick = true }
+ShamFight = { is_gimmick = true }
+Sonic_Greenhill = { is_gimmick = true }
+Sonic_Windyhill = { is_gimmick = true }
+SP_Edit = { is_gimmick = true }
+Spla_Parking = { is_gimmick = true }
+Tantan_Spring = { is_gimmick = true }
+Tomodachi = { is_gimmick = true }
+Trail_Castle = { is_gimmick = true }
+Training = { is_gimmick = true }
+Wario_Gamer = { is_gimmick = true }
+Wario_Madein = { is_gimmick = true }
+WiiFit = { is_gimmick = true }
+Xeno_Alst = { is_gimmick = true }
+Xeno_Gaur = { is_gimmick = true }
+Yoshi_CartBoard = { is_gimmick = true }
+Yoshi_Island = { is_gimmick = true }
+Yoshi_Story = { is_gimmick = true }
+Yoshi_Yoster = { is_gimmick = true }
+Zelda_Gerudo = { is_gimmick = true }
+Zelda_Greatbay = { is_gimmick = true }
+Zelda_Hyrule = { is_gimmick = true }
+Zelda_Oldin = { is_gimmick = true }
+Zelda_Pirates = { is_gimmick = true }
+Zelda_Temple = { is_gimmick = true }
+Zelda_Tower = { is_gimmick = true }
+Zelda_Train = { is_gimmick = true }

@@ -1,0 +1,9 @@
+display_name = "Unfused Cloud"
+authors = "breadloser_"
+version = "1.0.0"
+description = """
+Cloud realized that he had more than one sword. 
+
+In this mod, Cloud turns his six swords into actually six swords, one in his hand and the rest on his back. When Final Smash is active, Cloud will hold the complete fused sword.
+"""
+category = "Fighter"

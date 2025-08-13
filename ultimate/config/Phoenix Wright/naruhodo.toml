@@ -1,0 +1,7 @@
+[item_set]
+# competitive = Beam Sword, Beehive, Boomerang, Fire Flower, Lip's Stick, Ray Gun, Smoke Ball, Star Rod, Unira
+# chaotic = the above plus Banana Gun, Black Hole, Bombchu, Boss Galaga, Gust Bellows, Hammer, Home-Run Bat, Spiny Shell, Steel Diver
+# chaotic-only = *only* the chaotic items
+# none = item chance is replaced with food instead
+# There is a 5% chance that down special will select an item when used. If "chaotic" is enabled, there is then a 10% chance of an item from that pool being selected, and a 90% chance of a "competitive" item.
+itemset = "competitive"

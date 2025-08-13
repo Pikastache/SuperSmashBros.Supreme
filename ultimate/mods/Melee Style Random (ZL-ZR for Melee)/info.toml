@@ -1,0 +1,8 @@
+display_name = "Melee Style Random"
+authors = "blujay, mokl, zrksyd"
+version = "1.0.0"
+description = """
+This is a WiFi-safe plugin for 13.0.2 that allows you to see what random character you got when selecting Random before the match starts.
+Hold ZL or ZR (L or R on a GameCube controller) while picking Random for Melee style.
+"""
+category = "Misc"

@@ -1,0 +1,9 @@
+display_name = "Unrestricted Camera"
+authors = "ThatNintendoNerd"
+version = "2.0.0"
+description = """
+View the world from new perspectives by freeing the camera controls of its restrictions!
+
+This includes unlimited panning, rotation, zooming, tilting, a full 180° viewing angle range, and unrestricted VR controls.
+"""
+category = "Param"

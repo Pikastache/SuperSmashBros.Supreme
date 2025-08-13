@@ -1,0 +1,127 @@
+{
+  "ui_chara_id": "ui_chara_knuckles",
+  "pattern": 0,
+  "name_id": "knuckles",
+  "regions": [
+    {
+      "sample_start": 6672,
+      "sample_end": 156977,
+      "left": "",
+      "left_outside": "",
+      "right": "actor_pit_03",
+      "right_outside": "",
+      "text": "Lady Palutena, who is this red guy?",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    },
+    {
+      "sample_start": 175416,
+      "sample_end": 367978,
+      "left": "actor_palutena_30",
+      "left_outside": "",
+      "right": "",
+      "right_outside": "",
+      "text": "This, is the fighting freak. Knuckles the Echidna.",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    },
+    {
+      "sample_start": 377522,
+      "sample_end": 490018,
+      "left": "",
+      "left_outside": "",
+      "right": "actor_pit_08",
+      "right_outside": "",
+      "text": "Knuckles? What a funny name.",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    },
+    {
+      "sample_start": 502898,
+      "sample_end": 737716,
+      "left": "actor_palutena_34",
+      "left_outside": "",
+      "right": "",
+      "right_outside": "",
+      "text": "The name might be funny, but he isn't. Knuckles doesn't chuckle.",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    },
+    {
+      "sample_start": 745036,
+      "sample_end": 1114407,
+      "left": "actor_palutena_31",
+      "left_outside": "",
+      "right": "",
+      "right_outside": "",
+      "text": "Knuckles can climb up walls with his fists, dig into\nthe ground with his shovel claws, and glide\nthrough the air, similar to you, Pit.",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    },
+    {
+      "sample_start": 1141743,
+      "sample_end": 1378785,
+      "left": "",
+      "left_outside": "",
+      "right": "actor_pit_09",
+      "right_outside": "",
+      "text": "Gliding isn't really my thing anymore, so I'll\njust stay on the ground.",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    },
+    {
+      "sample_start": 1402785,
+      "sample_end": 1704323,
+      "left": "actor_palutena_45",
+      "left_outside": "",
+      "right": "",
+      "right_outside": "",
+      "text": "Be careful Pit, his fists hit really hard!\nOne uppercut and you'll be sent flying!",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    },
+    {
+      "sample_start": 1716091,
+      "sample_end": 1884188,
+      "left": "",
+      "left_outside": "",
+      "right": "actor_pit_20",
+      "right_outside": "",
+      "text": "Wow, really!? Finally I can fly!",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    },
+    {
+      "sample_start": 1908188,
+      "sample_end": 2048485,
+      "left": "actor_palutena_35",
+      "left_outside": "",
+      "right": "",
+      "right_outside": "",
+      "text": "Is that sarcasm I hear?",
+      "text_delay": 0,
+      "slide_left_out": false,
+      "slide_right_out": false
+    }
+  ],
+  "message_arg": {
+    "message_no": -1,
+    "delay_tag_num": 0
+  },
+  "pause_data": {
+    "unk_0x1a88779f2b": 0,
+    "unk_0x18a443ef1e": 0,
+    "sync_type": "sync_type_invalid"
+  },
+  "stream_audio": "stream:/sound/smashappeal/vc_smashappeal_angeland_knuckles.nus3audio",
+  "stream_bank": "stream:/sound/smashappeal/vc_smashappeal_angeland_knuckles.nus3bank",
+  "originally_used_audio_filename": "Palu_Guidence__Knuckles (1).wav"
+}

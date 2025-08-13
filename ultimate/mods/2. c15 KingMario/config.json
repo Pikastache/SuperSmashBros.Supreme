@@ -1,0 +1,2120 @@
+{
+    "new-dir-infos": [
+        "fighter/mario/c15",
+        "fighter/mario/result/c15",
+        "fighter/mario/kirbycopy/c15",
+        "fighter/mario/camera/c15",
+        "fighter/mario/movie/c15"
+    ],
+    "new-dir-infos-base": {
+        "fighter/mario/c15/cmn": "fighter/mario/c07/cmn",
+        "fighter/mario/c15/camera": "fighter/mario/c07/camera",
+        "fighter/mario/kirbycopy/c15/bodymotion": "fighter/mario/kirbycopy/c07/bodymotion",
+        "fighter/mario/kirbycopy/c15/sound": "fighter/mario/kirbycopy/c07/sound",
+        "fighter/mario/kirbycopy/c15/cmn": "fighter/mario/kirbycopy/c07/cmn"
+    },
+    "share-to-vanilla": {
+        "fighter/mario/model/body/c07/alp_mario_001_col.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_001_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/alp_mario_001_nor.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_001_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c07/alp_mario_001_prm.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_001_prm.nutexb"
+        ],
+        "fighter/mario/model/body/c07/alp_mario_002_col.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_002_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/alp_mario_002_nor.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_002_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c07/alp_mario_002_prm.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_002_prm.nutexb"
+        ],
+        "fighter/mario/model/body/c07/dark_model.numatb": [
+            "fighter/mario/model/body/c15/dark_model.numatb"
+        ],
+        "fighter/mario/model/body/c07/def_mariot_000_col.nutexb": [
+            "fighter/mario/model/body/c15/def_mariot_000_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/def_mariot_000_nor.nutexb": [
+            "fighter/mario/model/body/c15/def_mariot_000_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c07/def_mariot_000_prm.nutexb": [
+            "fighter/mario/model/body/c15/def_mariot_000_prm.nutexb"
+        ],
+        "fighter/mario/model/body/c07/deyes_eye_mario_d_col.nutexb": [
+            "fighter/mario/model/body/c15/deyes_eye_mario_d_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/deyes_eye_mario_wd_col.nutexb": [
+            "fighter/mario/model/body/c15/deyes_eye_mario_wd_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/eye_mario_b_col.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_b_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/eye_mario_g_col.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_g_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/eye_mario_w_col.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_w_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/eye_mario_w_nor.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_w_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c07/eye_mario_w_prm.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_w_prm.nutexb"
+        ],
+        "fighter/mario/model/body/c07/leyes_eye_mario_l_col.nutexb": [
+            "fighter/mario/model/body/c15/leyes_eye_mario_l_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/light_model.numatb": [
+            "fighter/mario/model/body/c15/light_model.numatb"
+        ],
+        "fighter/mario/model/body/c07/metamon_model.numatb": [
+            "fighter/mario/model/body/c15/metamon_model.numatb"
+        ],
+        "fighter/mario/model/body/c07/model.nuanmb": [
+            "fighter/mario/model/body/c15/model.nuanmb"
+        ],
+        "fighter/mario/model/body/c07/model.nuhlpb": [
+            "fighter/mario/model/body/c15/model.nuhlpb"
+        ],
+        "fighter/mario/model/body/c07/model.numshexb": [
+            "fighter/mario/model/body/c15/model.numshexb"
+        ],
+        "fighter/mario/model/body/c07/model.nusktb": [
+            "fighter/mario/model/body/c15/model.nusktb"
+        ],
+        "fighter/mario/model/body/c07/model.nusrcmdlb": [
+            "fighter/mario/model/body/c15/model.nusrcmdlb"
+        ],
+        "fighter/mario/model/body/c07/model.xmb": [
+            "fighter/mario/model/body/c15/model.xmb"
+        ],
+        "fighter/mario/model/body/c07/skin_mario_001_col.nutexb": [
+            "fighter/mario/model/body/c15/skin_mario_001_col.nutexb"
+        ],
+        "fighter/mario/model/body/c07/skin_mario_001_nor.nutexb": [
+            "fighter/mario/model/body/c15/skin_mario_001_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c07/skin_mario_001_prm.nutexb": [
+            "fighter/mario/model/body/c15/skin_mario_001_prm.nutexb"
+        ],
+        "fighter/mario/model/cappy/c07/dark_model.numatb": [
+            "fighter/mario/model/cappy/c15/dark_model.numatb"
+        ],
+        "fighter/mario/model/cappy/c07/def_cappy_001_col.nutexb": [
+            "fighter/mario/model/cappy/c15/def_cappy_001_col.nutexb"
+        ],
+        "fighter/mario/model/cappy/c07/def_cappy_001_nor.nutexb": [
+            "fighter/mario/model/cappy/c15/def_cappy_001_nor.nutexb"
+        ],
+        "fighter/mario/model/cappy/c07/def_cappy_001_prm.nutexb": [
+            "fighter/mario/model/cappy/c15/def_cappy_001_prm.nutexb"
+        ],
+        "fighter/mario/model/cappy/c07/eye_cappy_b_col.nutexb": [
+            "fighter/mario/model/cappy/c15/eye_cappy_b_col.nutexb"
+        ],
+        "fighter/mario/model/cappy/c07/eye_cappy_b_nor.nutexb": [
+            "fighter/mario/model/cappy/c15/eye_cappy_b_nor.nutexb"
+        ],
+        "fighter/mario/model/cappy/c07/eye_cappy_b_prm.nutexb": [
+            "fighter/mario/model/cappy/c15/eye_cappy_b_prm.nutexb"
+        ],
+        "fighter/mario/model/cappy/c07/light_model.numatb": [
+            "fighter/mario/model/cappy/c15/light_model.numatb"
+        ],
+        "fighter/mario/model/cappy/c07/metamon_model.numatb": [
+            "fighter/mario/model/cappy/c15/metamon_model.numatb"
+        ],
+        "fighter/mario/model/cappy/c07/model.nuhlpb": [
+            "fighter/mario/model/cappy/c15/model.nuhlpb"
+        ],
+        "fighter/mario/model/cappy/c07/model.numatb": [
+            "fighter/mario/model/cappy/c15/model.numatb"
+        ],
+        "fighter/mario/model/cappy/c07/model.numdlb": [
+            "fighter/mario/model/cappy/c15/model.numdlb"
+        ],
+        "fighter/mario/model/cappy/c07/model.numshb": [
+            "fighter/mario/model/cappy/c15/model.numshb"
+        ],
+        "fighter/mario/model/cappy/c07/model.numshexb": [
+            "fighter/mario/model/cappy/c15/model.numshexb"
+        ],
+        "fighter/mario/model/cappy/c07/model.nusktb": [
+            "fighter/mario/model/cappy/c15/model.nusktb"
+        ],
+        "fighter/mario/model/cappy/c07/model.nusrcmdlb": [
+            "fighter/mario/model/cappy/c15/model.nusrcmdlb"
+        ],
+        "fighter/mario/model/cappy/c07/model.xmb": [
+            "fighter/mario/model/cappy/c15/model.xmb"
+        ],
+        "fighter/mario/model/dokan/c07/dark_model.numatb": [
+            "fighter/mario/model/dokan/c15/dark_model.numatb"
+        ],
+        "fighter/mario/model/dokan/c07/light_model.numatb": [
+            "fighter/mario/model/dokan/c15/light_model.numatb"
+        ],
+        "fighter/mario/model/dokan/c07/metal_dokan_001_col.nutexb": [
+            "fighter/mario/model/dokan/c15/metal_dokan_001_col.nutexb"
+        ],
+        "fighter/mario/model/dokan/c07/metal_dokan_001_nor.nutexb": [
+            "fighter/mario/model/dokan/c15/metal_dokan_001_nor.nutexb"
+        ],
+        "fighter/mario/model/dokan/c07/metal_dokan_001_prm.nutexb": [
+            "fighter/mario/model/dokan/c15/metal_dokan_001_prm.nutexb"
+        ],
+        "fighter/mario/model/dokan/c07/metamon_model.numatb": [
+            "fighter/mario/model/dokan/c15/metamon_model.numatb"
+        ],
+        "fighter/mario/model/dokan/c07/model.nuanmb": [
+            "fighter/mario/model/dokan/c15/model.nuanmb"
+        ],
+        "fighter/mario/model/dokan/c07/model.nuhlpb": [
+            "fighter/mario/model/dokan/c15/model.nuhlpb"
+        ],
+        "fighter/mario/model/dokan/c07/model.numatb": [
+            "fighter/mario/model/dokan/c15/model.numatb"
+        ],
+        "fighter/mario/model/dokan/c07/model.numdlb": [
+            "fighter/mario/model/dokan/c15/model.numdlb"
+        ],
+        "fighter/mario/model/dokan/c07/model.numshb": [
+            "fighter/mario/model/dokan/c15/model.numshb"
+        ],
+        "fighter/mario/model/dokan/c07/model.numshexb": [
+            "fighter/mario/model/dokan/c15/model.numshexb"
+        ],
+        "fighter/mario/model/dokan/c07/model.nusktb": [
+            "fighter/mario/model/dokan/c15/model.nusktb"
+        ],
+        "fighter/mario/model/dokan/c07/model.nusrcmdlb": [
+            "fighter/mario/model/dokan/c15/model.nusrcmdlb"
+        ],
+        "fighter/mario/model/dokan/c07/model.xmb": [
+            "fighter/mario/model/dokan/c15/model.xmb"
+        ],
+        "fighter/mario/model/fireball/c07/dark_model.numatb": [
+            "fighter/mario/model/fireball/c15/dark_model.numatb"
+        ],
+        "fighter/mario/model/fireball/c07/light_model.numatb": [
+            "fighter/mario/model/fireball/c15/light_model.numatb"
+        ],
+        "fighter/mario/model/fireball/c07/metamon_model.numatb": [
+            "fighter/mario/model/fireball/c15/metamon_model.numatb"
+        ],
+        "fighter/mario/model/fireball/c07/model.nuanmb": [
+            "fighter/mario/model/fireball/c15/model.nuanmb"
+        ],
+        "fighter/mario/model/fireball/c07/model.nuhlpb": [
+            "fighter/mario/model/fireball/c15/model.nuhlpb"
+        ],
+        "fighter/mario/model/fireball/c07/model.numatb": [
+            "fighter/mario/model/fireball/c15/model.numatb"
+        ],
+        "fighter/mario/model/fireball/c07/model.numdlb": [
+            "fighter/mario/model/fireball/c15/model.numdlb"
+        ],
+        "fighter/mario/model/fireball/c07/model.nusktb": [
+            "fighter/mario/model/fireball/c15/model.nusktb"
+        ],
+        "fighter/mario/model/fireball/c07/model.nusrcmdlb": [
+            "fighter/mario/model/fireball/c15/model.nusrcmdlb"
+        ],
+        "fighter/mario/model/fireball/c07/model.xmb": [
+            "fighter/mario/model/fireball/c15/model.xmb"
+        ],
+        "fighter/mario/model/hugeflame/c07/dark_model.numatb": [
+            "fighter/mario/model/hugeflame/c15/dark_model.numatb"
+        ],
+        "fighter/mario/model/hugeflame/c07/light_model.numatb": [
+            "fighter/mario/model/hugeflame/c15/light_model.numatb"
+        ],
+        "fighter/mario/model/hugeflame/c07/metamon_model.numatb": [
+            "fighter/mario/model/hugeflame/c15/metamon_model.numatb"
+        ],
+        "fighter/mario/model/hugeflame/c07/model.nuanmb": [
+            "fighter/mario/model/hugeflame/c15/model.nuanmb"
+        ],
+        "fighter/mario/model/hugeflame/c07/model.nuhlpb": [
+            "fighter/mario/model/hugeflame/c15/model.nuhlpb"
+        ],
+        "fighter/mario/model/hugeflame/c07/model.numatb": [
+            "fighter/mario/model/hugeflame/c15/model.numatb"
+        ],
+        "fighter/mario/model/hugeflame/c07/model.numdlb": [
+            "fighter/mario/model/hugeflame/c15/model.numdlb"
+        ],
+        "fighter/mario/model/hugeflame/c07/model.numshb": [
+            "fighter/mario/model/hugeflame/c15/model.numshb"
+        ],
+        "fighter/mario/model/hugeflame/c07/model.nusktb": [
+            "fighter/mario/model/hugeflame/c15/model.nusktb"
+        ],
+        "fighter/mario/model/hugeflame/c07/model.nusrcmdlb": [
+            "fighter/mario/model/hugeflame/c15/model.nusrcmdlb"
+        ],
+        "fighter/mario/model/hugeflame/c07/model.xmb": [
+            "fighter/mario/model/hugeflame/c15/model.xmb"
+        ],
+        "fighter/mario/model/mantle/c07/dark_model.numatb": [
+            "fighter/mario/model/mantle/c15/dark_model.numatb"
+        ],
+        "fighter/mario/model/mantle/c07/def_mantle_001_col.nutexb": [
+            "fighter/mario/model/mantle/c15/def_mantle_001_col.nutexb"
+        ],
+        "fighter/mario/model/mantle/c07/def_mantle_001_nor.nutexb": [
+            "fighter/mario/model/mantle/c15/def_mantle_001_nor.nutexb"
+        ],
+        "fighter/mario/model/mantle/c07/def_mantle_001_prm.nutexb": [
+            "fighter/mario/model/mantle/c15/def_mantle_001_prm.nutexb"
+        ],
+        "fighter/mario/model/mantle/c07/light_model.numatb": [
+            "fighter/mario/model/mantle/c15/light_model.numatb"
+        ],
+        "fighter/mario/model/mantle/c07/metamon_model.numatb": [
+            "fighter/mario/model/mantle/c15/metamon_model.numatb"
+        ],
+        "fighter/mario/model/mantle/c07/model.adjb": [
+            "fighter/mario/model/mantle/c15/model.adjb"
+        ],
+        "fighter/mario/model/mantle/c07/model.nuanmb": [
+            "fighter/mario/model/mantle/c15/model.nuanmb"
+        ],
+        "fighter/mario/model/mantle/c07/model.nuhlpb": [
+            "fighter/mario/model/mantle/c15/model.nuhlpb"
+        ],
+        "fighter/mario/model/mantle/c07/model.numatb": [
+            "fighter/mario/model/mantle/c15/model.numatb"
+        ],
+        "fighter/mario/model/mantle/c07/model.numdlb": [
+            "fighter/mario/model/mantle/c15/model.numdlb"
+        ],
+        "fighter/mario/model/mantle/c07/model.numshb": [
+            "fighter/mario/model/mantle/c15/model.numshb"
+        ],
+        "fighter/mario/model/mantle/c07/model.numshexb": [
+            "fighter/mario/model/mantle/c15/model.numshexb"
+        ],
+        "fighter/mario/model/mantle/c07/model.nusktb": [
+            "fighter/mario/model/mantle/c15/model.nusktb"
+        ],
+        "fighter/mario/model/mantle/c07/model.nusrcmdlb": [
+            "fighter/mario/model/mantle/c15/model.nusrcmdlb"
+        ],
+        "fighter/mario/model/mantle/c07/model.xmb": [
+            "fighter/mario/model/mantle/c15/model.xmb"
+        ],
+        "fighter/mario/model/pump/c07/dark_model.numatb": [
+            "fighter/mario/model/pump/c15/dark_model.numatb"
+        ],
+        "fighter/mario/model/pump/c07/def_pump_001_col.nutexb": [
+            "fighter/mario/model/pump/c15/def_pump_001_col.nutexb"
+        ],
+        "fighter/mario/model/pump/c07/def_pump_001_nor.nutexb": [
+            "fighter/mario/model/pump/c15/def_pump_001_nor.nutexb"
+        ],
+        "fighter/mario/model/pump/c07/def_pump_001_prm.nutexb": [
+            "fighter/mario/model/pump/c15/def_pump_001_prm.nutexb"
+        ],
+        "fighter/mario/model/pump/c07/light_model.numatb": [
+            "fighter/mario/model/pump/c15/light_model.numatb"
+        ],
+        "fighter/mario/model/pump/c07/metamon_model.numatb": [
+            "fighter/mario/model/pump/c15/metamon_model.numatb"
+        ],
+        "fighter/mario/model/pump/c07/model.nuanmb": [
+            "fighter/mario/model/pump/c15/model.nuanmb"
+        ],
+        "fighter/mario/model/pump/c07/model.nuhlpb": [
+            "fighter/mario/model/pump/c15/model.nuhlpb"
+        ],
+        "fighter/mario/model/pump/c07/model.numatb": [
+            "fighter/mario/model/pump/c15/model.numatb"
+        ],
+        "fighter/mario/model/pump/c07/model.numdlb": [
+            "fighter/mario/model/pump/c15/model.numdlb"
+        ],
+        "fighter/mario/model/pump/c07/model.numshb": [
+            "fighter/mario/model/pump/c15/model.numshb"
+        ],
+        "fighter/mario/model/pump/c07/model.numshexb": [
+            "fighter/mario/model/pump/c15/model.numshexb"
+        ],
+        "fighter/mario/model/pump/c07/model.nusktb": [
+            "fighter/mario/model/pump/c15/model.nusktb"
+        ],
+        "fighter/mario/model/pump/c07/model.nusrcmdlb": [
+            "fighter/mario/model/pump/c15/model.nusrcmdlb"
+        ],
+        "fighter/mario/model/pump/c07/model.xmb": [
+            "fighter/mario/model/pump/c15/model.xmb"
+        ],
+        "fighter/mario/model/pumpwater/c07/dark_model.numatb": [
+            "fighter/mario/model/pumpwater/c15/dark_model.numatb"
+        ],
+        "fighter/mario/model/pumpwater/c07/eff_cmn_whitea.nutexb": [
+            "fighter/mario/model/pumpwater/c15/eff_cmn_whitea.nutexb"
+        ],
+        "fighter/mario/model/pumpwater/c07/light_model.numatb": [
+            "fighter/mario/model/pumpwater/c15/light_model.numatb"
+        ],
+        "fighter/mario/model/pumpwater/c07/metamon_model.numatb": [
+            "fighter/mario/model/pumpwater/c15/metamon_model.numatb"
+        ],
+        "fighter/mario/model/pumpwater/c07/model.nuanmb": [
+            "fighter/mario/model/pumpwater/c15/model.nuanmb"
+        ],
+        "fighter/mario/model/pumpwater/c07/model.nuhlpb": [
+            "fighter/mario/model/pumpwater/c15/model.nuhlpb"
+        ],
+        "fighter/mario/model/pumpwater/c07/model.numatb": [
+            "fighter/mario/model/pumpwater/c15/model.numatb"
+        ],
+        "fighter/mario/model/pumpwater/c07/model.numdlb": [
+            "fighter/mario/model/pumpwater/c15/model.numdlb"
+        ],
+        "fighter/mario/model/pumpwater/c07/model.numshb": [
+            "fighter/mario/model/pumpwater/c15/model.numshb"
+        ],
+        "fighter/mario/model/pumpwater/c07/model.nusktb": [
+            "fighter/mario/model/pumpwater/c15/model.nusktb"
+        ],
+        "fighter/mario/model/pumpwater/c07/model.nusrcmdlb": [
+            "fighter/mario/model/pumpwater/c15/model.nusrcmdlb"
+        ],
+        "fighter/mario/model/pumpwater/c07/model.xmb": [
+            "fighter/mario/model/pumpwater/c15/model.xmb"
+        ],
+        "sound/bank/fighter/se_mario_c07.nus3audio": [
+            "sound/bank/fighter/se_mario_c15.nus3audio"
+        ],
+        "sound/bank/fighter/se_mario_c07.nus3bank": [
+            "sound/bank/fighter/se_mario_c15.nus3bank"
+        ],
+        "sound/bank/fighter/se_mario_c07.tonelabel": [
+            "sound/bank/fighter/se_mario_c15.tonelabel"
+        ],
+        "sound/bank/fighter_voice/vc_mario_c07.nus3audio": [
+            "sound/bank/fighter_voice/vc_mario_c15.nus3audio"
+        ],
+        "sound/bank/fighter_voice/vc_mario_c07.nus3bank": [
+            "sound/bank/fighter_voice/vc_mario_c15.nus3bank"
+        ],
+        "sound/bank/fighter_voice/vc_mario_c07.tonelabel": [
+            "sound/bank/fighter_voice/vc_mario_c15.tonelabel"
+        ],
+        "sound/bank/fighter_voice/vc_mario_cheer_c07.nus3audio": [
+            "sound/bank/fighter_voice/vc_mario_cheer_c15.nus3audio"
+        ],
+        "sound/bank/fighter_voice/vc_mario_cheer_c07.nus3bank": [
+            "sound/bank/fighter_voice/vc_mario_cheer_c15.nus3bank"
+        ],
+        "sound/bank/fighter_voice/vc_mario_cheer_c07.tonelabel": [
+            "sound/bank/fighter_voice/vc_mario_cheer_c15.tonelabel"
+        ],
+        "fighter/mario/model/body/c04/alp_mario_001_col.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_001_col.nutexb"
+        ],
+        "fighter/mario/model/body/c04/alp_mario_001_nor.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_001_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c04/alp_mario_001_prm.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_001_prm.nutexb"
+        ],
+        "fighter/mario/model/body/c04/alp_mario_002_col.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_002_col.nutexb"
+        ],
+        "fighter/mario/model/body/c04/alp_mario_002_nor.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_002_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c04/alp_mario_002_prm.nutexb": [
+            "fighter/mario/model/body/c15/alp_mario_002_prm.nutexb"
+        ],
+        "fighter/mario/model/body/c04/deyes_eye_mario_d_col.nutexb": [
+            "fighter/mario/model/body/c15/deyes_eye_mario_d_col.nutexb"
+        ],
+        "fighter/mario/model/body/c04/deyes_eye_mario_wd_col.nutexb": [
+            "fighter/mario/model/body/c15/deyes_eye_mario_wd_col.nutexb"
+        ],
+        "fighter/mario/model/body/c04/eye_mario_b_col.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_b_col.nutexb"
+        ],
+        "fighter/mario/model/body/c04/eye_mario_g_col.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_g_col.nutexb"
+        ],
+        "fighter/mario/model/body/c04/eye_mario_w_nor.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_w_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c04/eye_mario_w_prm.nutexb": [
+            "fighter/mario/model/body/c15/eye_mario_w_prm.nutexb"
+        ],
+        "fighter/mario/model/body/c04/leyes_eye_mario_l_col.nutexb": [
+            "fighter/mario/model/body/c15/leyes_eye_mario_l_col.nutexb"
+        ],
+        "fighter/mario/model/body/c04/model.nusktb": [
+            "fighter/mario/model/body/c15/model.nusktb"
+        ],
+        "fighter/mario/model/body/c04/model.xmb": [
+            "fighter/mario/model/body/c15/model.xmb"
+        ],
+        "fighter/mario/model/body/c04/skin_mario_001_col.nutexb": [
+            "fighter/mario/model/body/c15/skin_mario_001_col.nutexb"
+        ],
+        "fighter/mario/model/body/c04/skin_mario_001_nor.nutexb": [
+            "fighter/mario/model/body/c15/skin_mario_001_nor.nutexb"
+        ],
+        "fighter/mario/model/body/c04/skin_mario_001_prm.nutexb": [
+            "fighter/mario/model/body/c15/skin_mario_001_prm.nutexb"
+        ],
+        "fighter/mario/model/hugeflame/c00/model.numatb": [
+            "fighter/mario/model/hugeflame/c15/model.numatb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/dark_model.numatb": [
+            "fighter/kirby/model/copy_mario_cap/c15/dark_model.numatb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/def_copymario_001_col.nutexb": [
+            "fighter/kirby/model/copy_mario_cap/c15/def_copymario_001_col.nutexb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/def_copymario_001_nor.nutexb": [
+            "fighter/kirby/model/copy_mario_cap/c15/def_copymario_001_nor.nutexb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/def_copymario_001_prm.nutexb": [
+            "fighter/kirby/model/copy_mario_cap/c15/def_copymario_001_prm.nutexb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/light_model.numatb": [
+            "fighter/kirby/model/copy_mario_cap/c15/light_model.numatb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/metamon_model.numatb": [
+            "fighter/kirby/model/copy_mario_cap/c15/metamon_model.numatb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.nuanmb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.nuanmb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.nuhlpb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.nuhlpb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.numatb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.numatb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.numdlb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.numdlb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.numshb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.numshb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.numshexb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.numshexb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.nusktb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.nusktb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.nusrcmdlb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.nusrcmdlb"
+        ],
+        "fighter/kirby/model/copy_mario_cap/c07/model.xmb": [
+            "fighter/kirby/model/copy_mario_cap/c15/model.xmb"
+        ]
+    },
+    "share-to-added": {
+        "fighter/mario/motion/body/c07/a00defaulteyelid.nuanmb": [
+            "fighter/mario/motion/body/c15/a00defaulteyelid.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a00itemhandgrip.nuanmb": [
+            "fighter/mario/motion/body/c15/a00itemhandgrip.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a00itemhandhave.nuanmb": [
+            "fighter/mario/motion/body/c15/a00itemhandhave.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a00itemhandpickup.nuanmb": [
+            "fighter/mario/motion/body/c15/a00itemhandpickup.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a00itemhandsmash.nuanmb": [
+            "fighter/mario/motion/body/c15/a00itemhandsmash.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a00wait1.nuanmb": [
+            "fighter/mario/motion/body/c15/a00wait1.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a00wait2.nuanmb": [
+            "fighter/mario/motion/body/c15/a00wait2.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a00wait3.nuanmb": [
+            "fighter/mario/motion/body/c15/a00wait3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a00waititem.nuanmb": [
+            "fighter/mario/motion/body/c15/a00waititem.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a01turn.nuanmb": [
+            "fighter/mario/motion/body/c15/a01turn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a01walkbrakel.nuanmb": [
+            "fighter/mario/motion/body/c15/a01walkbrakel.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a01walkbraker.nuanmb": [
+            "fighter/mario/motion/body/c15/a01walkbraker.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a01walkfast.nuanmb": [
+            "fighter/mario/motion/body/c15/a01walkfast.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a01walkmiddle.nuanmb": [
+            "fighter/mario/motion/body/c15/a01walkmiddle.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a01walkslow.nuanmb": [
+            "fighter/mario/motion/body/c15/a01walkslow.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a02dash.nuanmb": [
+            "fighter/mario/motion/body/c15/a02dash.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a02run.nuanmb": [
+            "fighter/mario/motion/body/c15/a02run.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a02runbrakel.nuanmb": [
+            "fighter/mario/motion/body/c15/a02runbrakel.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a02runbraker.nuanmb": [
+            "fighter/mario/motion/body/c15/a02runbraker.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a02turndash.nuanmb": [
+            "fighter/mario/motion/body/c15/a02turndash.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a02turnrun.nuanmb": [
+            "fighter/mario/motion/body/c15/a02turnrun.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a02turnrunbrake.nuanmb": [
+            "fighter/mario/motion/body/c15/a02turnrunbrake.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a03jumpaerialb.nuanmb": [
+            "fighter/mario/motion/body/c15/a03jumpaerialb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a03jumpaerialf.nuanmb": [
+            "fighter/mario/motion/body/c15/a03jumpaerialf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a03jumpb.nuanmb": [
+            "fighter/mario/motion/body/c15/a03jumpb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a03jumpf.nuanmb": [
+            "fighter/mario/motion/body/c15/a03jumpf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a03jumpsquat.nuanmb": [
+            "fighter/mario/motion/body/c15/a03jumpsquat.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04damagefall.nuanmb": [
+            "fighter/mario/motion/body/c15/a04damagefall.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fall.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fall.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fallaerial.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fallaerial.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fallaerialb.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fallaerialb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fallaerialf.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fallaerialf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fallb.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fallb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fallf.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fallf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fallspecial.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fallspecial.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fallspecialb.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fallspecialb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04fallspecialf.nuanmb": [
+            "fighter/mario/motion/body/c15/a04fallspecialf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04landingfallspecial.nuanmb": [
+            "fighter/mario/motion/body/c15/a04landingfallspecial.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04runfalll.nuanmb": [
+            "fighter/mario/motion/body/c15/a04runfalll.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04runfallr.nuanmb": [
+            "fighter/mario/motion/body/c15/a04runfallr.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04walkfalll.nuanmb": [
+            "fighter/mario/motion/body/c15/a04walkfalll.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a04walkfallr.nuanmb": [
+            "fighter/mario/motion/body/c15/a04walkfallr.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a05landingheavy.nuanmb": [
+            "fighter/mario/motion/body/c15/a05landingheavy.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a05landinglight.nuanmb": [
+            "fighter/mario/motion/body/c15/a05landinglight.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a05squat.nuanmb": [
+            "fighter/mario/motion/body/c15/a05squat.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a05squatrv.nuanmb": [
+            "fighter/mario/motion/body/c15/a05squatrv.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a05squatwait.nuanmb": [
+            "fighter/mario/motion/body/c15/a05squatwait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a05squatwaititem.nuanmb": [
+            "fighter/mario/motion/body/c15/a05squatwaititem.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a06stepairpose.nuanmb": [
+            "fighter/mario/motion/body/c15/a06stepairpose.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a06stepback.nuanmb": [
+            "fighter/mario/motion/body/c15/a06stepback.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a06stepfall.nuanmb": [
+            "fighter/mario/motion/body/c15/a06stepfall.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a06stepjump.nuanmb": [
+            "fighter/mario/motion/body/c15/a06stepjump.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/a06steppose.nuanmb": [
+            "fighter/mario/motion/body/c15/a06steppose.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b00guard.nuanmb": [
+            "fighter/mario/motion/body/c15/b00guard.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b00guardoff.nuanmb": [
+            "fighter/mario/motion/body/c15/b00guardoff.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b00guardon.nuanmb": [
+            "fighter/mario/motion/body/c15/b00guardon.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b00justshieldoff.nuanmb": [
+            "fighter/mario/motion/body/c15/b00justshieldoff.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b01guarddamage.nuanmb": [
+            "fighter/mario/motion/body/c15/b01guarddamage.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b02escapeair.nuanmb": [
+            "fighter/mario/motion/body/c15/b02escapeair.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b02escapeb.nuanmb": [
+            "fighter/mario/motion/body/c15/b02escapeb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b02escapef.nuanmb": [
+            "fighter/mario/motion/body/c15/b02escapef.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b02escapen.nuanmb": [
+            "fighter/mario/motion/body/c15/b02escapen.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/b02rebound.nuanmb": [
+            "fighter/mario/motion/body/c15/b02rebound.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c00attack11.nuanmb": [
+            "fighter/mario/motion/body/c15/c00attack11.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c00attack12.nuanmb": [
+            "fighter/mario/motion/body/c15/c00attack12.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c00attack13.nuanmb": [
+            "fighter/mario/motion/body/c15/c00attack13.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c00attackdash.nuanmb": [
+            "fighter/mario/motion/body/c15/c00attackdash.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c01attacks3hi.nuanmb": [
+            "fighter/mario/motion/body/c15/c01attacks3hi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c01attacks3lw.nuanmb": [
+            "fighter/mario/motion/body/c15/c01attacks3lw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c01attacks3s.nuanmb": [
+            "fighter/mario/motion/body/c15/c01attacks3s.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c02attackhi3.nuanmb": [
+            "fighter/mario/motion/body/c15/c02attackhi3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c02attacklw3.nuanmb": [
+            "fighter/mario/motion/body/c15/c02attacklw3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c03attacks4charge.nuanmb": [
+            "fighter/mario/motion/body/c15/c03attacks4charge.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c03attacks4hi.nuanmb": [
+            "fighter/mario/motion/body/c15/c03attacks4hi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c03attacks4lw.nuanmb": [
+            "fighter/mario/motion/body/c15/c03attacks4lw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c03attacks4s.nuanmb": [
+            "fighter/mario/motion/body/c15/c03attacks4s.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c04attackhi4.nuanmb": [
+            "fighter/mario/motion/body/c15/c04attackhi4.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c04attackhi4charge.nuanmb": [
+            "fighter/mario/motion/body/c15/c04attackhi4charge.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c04attacklw4.nuanmb": [
+            "fighter/mario/motion/body/c15/c04attacklw4.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c04attacklw4charge.nuanmb": [
+            "fighter/mario/motion/body/c15/c04attacklw4charge.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05attackairb.nuanmb": [
+            "fighter/mario/motion/body/c15/c05attackairb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05attackairf.nuanmb": [
+            "fighter/mario/motion/body/c15/c05attackairf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05attackairhi.nuanmb": [
+            "fighter/mario/motion/body/c15/c05attackairhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05attackairlw.nuanmb": [
+            "fighter/mario/motion/body/c15/c05attackairlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05attackairn.nuanmb": [
+            "fighter/mario/motion/body/c15/c05attackairn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05landingairb.nuanmb": [
+            "fighter/mario/motion/body/c15/c05landingairb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05landingairf.nuanmb": [
+            "fighter/mario/motion/body/c15/c05landingairf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05landingairhi.nuanmb": [
+            "fighter/mario/motion/body/c15/c05landingairhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05landingairlw.nuanmb": [
+            "fighter/mario/motion/body/c15/c05landingairlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/c05landingairn.nuanmb": [
+            "fighter/mario/motion/body/c15/c05landingairn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d00specialairn.nuanmb": [
+            "fighter/mario/motion/body/c15/d00specialairn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d00specialn.nuanmb": [
+            "fighter/mario/motion/body/c15/d00specialn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d01specialairs.nuanmb": [
+            "fighter/mario/motion/body/c15/d01specialairs.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d01specials.nuanmb": [
+            "fighter/mario/motion/body/c15/d01specials.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d02specialairhi.nuanmb": [
+            "fighter/mario/motion/body/c15/d02specialairhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d02specialhi.nuanmb": [
+            "fighter/mario/motion/body/c15/d02specialhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d03specialairlwheavy.nuanmb": [
+            "fighter/mario/motion/body/c15/d03specialairlwheavy.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d03specialairlwhold.nuanmb": [
+            "fighter/mario/motion/body/c15/d03specialairlwhold.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d03specialairlwlight.nuanmb": [
+            "fighter/mario/motion/body/c15/d03specialairlwlight.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d03specialairlwstart.nuanmb": [
+            "fighter/mario/motion/body/c15/d03specialairlwstart.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d03speciallwheavy.nuanmb": [
+            "fighter/mario/motion/body/c15/d03speciallwheavy.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d03speciallwhold.nuanmb": [
+            "fighter/mario/motion/body/c15/d03speciallwhold.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d03speciallwlight.nuanmb": [
+            "fighter/mario/motion/body/c15/d03speciallwlight.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d03speciallwstart.nuanmb": [
+            "fighter/mario/motion/body/c15/d03speciallwstart.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d04final.nuanmb": [
+            "fighter/mario/motion/body/c15/d04final.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/d04finalair.nuanmb": [
+            "fighter/mario/motion/body/c15/d04finalair.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e00catch.nuanmb": [
+            "fighter/mario/motion/body/c15/e00catch.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e00catchattack.nuanmb": [
+            "fighter/mario/motion/body/c15/e00catchattack.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e00catchcut.nuanmb": [
+            "fighter/mario/motion/body/c15/e00catchcut.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e00catchdash.nuanmb": [
+            "fighter/mario/motion/body/c15/e00catchdash.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e00catchpull.nuanmb": [
+            "fighter/mario/motion/body/c15/e00catchpull.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e00catchturn.nuanmb": [
+            "fighter/mario/motion/body/c15/e00catchturn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e00catchwait.nuanmb": [
+            "fighter/mario/motion/body/c15/e00catchwait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwb.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwf.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwhi.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwlw.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01thrownb.nuanmb": [
+            "fighter/mario/motion/body/c15/e01thrownb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01thrownbigb.nuanmb": [
+            "fighter/mario/motion/body/c15/e01thrownbigb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01thrownbigf.nuanmb": [
+            "fighter/mario/motion/body/c15/e01thrownbigf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01thrownbighi.nuanmb": [
+            "fighter/mario/motion/body/c15/e01thrownbighi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01thrownbiglw.nuanmb": [
+            "fighter/mario/motion/body/c15/e01thrownbiglw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwndxb.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwndxb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwndxf.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwndxf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwndxhi.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwndxhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwndxlw.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwndxlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01thrownf.nuanmb": [
+            "fighter/mario/motion/body/c15/e01thrownf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwngirlb.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwngirlb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwngirlf.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwngirlf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwngirlhi.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwngirlhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01throwngirllw.nuanmb": [
+            "fighter/mario/motion/body/c15/e01throwngirllw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01thrownhi.nuanmb": [
+            "fighter/mario/motion/body/c15/e01thrownhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e01thrownlw.nuanmb": [
+            "fighter/mario/motion/body/c15/e01thrownlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e02capturedamagehi.nuanmb": [
+            "fighter/mario/motion/body/c15/e02capturedamagehi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e02capturepulledhi.nuanmb": [
+            "fighter/mario/motion/body/c15/e02capturepulledhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e02capturewaithi.nuanmb": [
+            "fighter/mario/motion/body/c15/e02capturewaithi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e03capturecut.nuanmb": [
+            "fighter/mario/motion/body/c15/e03capturecut.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e03capturedamagelw.nuanmb": [
+            "fighter/mario/motion/body/c15/e03capturedamagelw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e03capturejump.nuanmb": [
+            "fighter/mario/motion/body/c15/e03capturejump.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e03capturepulledlw.nuanmb": [
+            "fighter/mario/motion/body/c15/e03capturepulledlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/e03capturewaitlw.nuanmb": [
+            "fighter/mario/motion/body/c15/e03capturewaitlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagehi1.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagehi1.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagehi2.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagehi2.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagehi3.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagehi3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagelw1.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagelw1.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagelw2.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagelw2.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagelw3.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagelw3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagen1.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagen1.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagen2.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagen2.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f00damagen3.nuanmb": [
+            "fighter/mario/motion/body/c15/f00damagen3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageair1.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageair1.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageair2.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageair2.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageair3.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageair3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageflyhi.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageflyhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageflylw.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageflylw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageflymeteor.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageflymeteor.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageflyn.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageflyn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageflyroll.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageflyroll.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageflyrollend.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageflyrollend.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f01damageflytop.nuanmb": [
+            "fighter/mario/motion/body/c15/f01damageflytop.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f02damageelec.nuanmb": [
+            "fighter/mario/motion/body/c15/f02damageelec.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downattacku.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downattacku.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downbacku.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downbacku.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downboundu.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downboundu.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downdamageu.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downdamageu.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downdamageu3.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downdamageu3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downeatu.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downeatu.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downforwardu.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downforwardu.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downstandu.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downstandu.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f03downwaitu.nuanmb": [
+            "fighter/mario/motion/body/c15/f03downwaitu.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downattackd.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downattackd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downbackd.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downbackd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downboundd.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downboundd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downdamaged.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downdamaged.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downdamaged3.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downdamaged3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downeatd.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downeatd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downforwardd.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downforwardd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downspotd.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downspotd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downstandd.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downstandd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f04downwaitd.nuanmb": [
+            "fighter/mario/motion/body/c15/f04downwaitd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f05passive.nuanmb": [
+            "fighter/mario/motion/body/c15/f05passive.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f05passiveceil.nuanmb": [
+            "fighter/mario/motion/body/c15/f05passiveceil.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f05passivestandb.nuanmb": [
+            "fighter/mario/motion/body/c15/f05passivestandb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f05passivestandf.nuanmb": [
+            "fighter/mario/motion/body/c15/f05passivestandf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f05passivewall.nuanmb": [
+            "fighter/mario/motion/body/c15/f05passivewall.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f05passivewalljump.nuanmb": [
+            "fighter/mario/motion/body/c15/f05passivewalljump.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f06furafura.nuanmb": [
+            "fighter/mario/motion/body/c15/f06furafura.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f06furafuraend.nuanmb": [
+            "fighter/mario/motion/body/c15/f06furafuraend.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f06furafurastartd.nuanmb": [
+            "fighter/mario/motion/body/c15/f06furafurastartd.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f06furafurastartu.nuanmb": [
+            "fighter/mario/motion/body/c15/f06furafurastartu.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f07sleepend.nuanmb": [
+            "fighter/mario/motion/body/c15/f07sleepend.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f07sleeploop.nuanmb": [
+            "fighter/mario/motion/body/c15/f07sleeploop.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f07sleepstart.nuanmb": [
+            "fighter/mario/motion/body/c15/f07sleepstart.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f08swallowed.nuanmb": [
+            "fighter/mario/motion/body/c15/f08swallowed.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/f09camerahit.nuanmb": [
+            "fighter/mario/motion/body/c15/f09camerahit.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g00ceildamage.nuanmb": [
+            "fighter/mario/motion/body/c15/g00ceildamage.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g00missfoot.nuanmb": [
+            "fighter/mario/motion/body/c15/g00missfoot.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g00ottotto.nuanmb": [
+            "fighter/mario/motion/body/c15/g00ottotto.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g00ottottowait.nuanmb": [
+            "fighter/mario/motion/body/c15/g00ottottowait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g00pass.nuanmb": [
+            "fighter/mario/motion/body/c15/g00pass.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g00stopceil.nuanmb": [
+            "fighter/mario/motion/body/c15/g00stopceil.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g00stopwall.nuanmb": [
+            "fighter/mario/motion/body/c15/g00stopwall.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g00walldamage.nuanmb": [
+            "fighter/mario/motion/body/c15/g00walldamage.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g01cliffcatch.nuanmb": [
+            "fighter/mario/motion/body/c15/g01cliffcatch.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g01cliffwait.nuanmb": [
+            "fighter/mario/motion/body/c15/g01cliffwait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g02cliffattack.nuanmb": [
+            "fighter/mario/motion/body/c15/g02cliffattack.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g02cliffclimb.nuanmb": [
+            "fighter/mario/motion/body/c15/g02cliffclimb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g02cliffescape.nuanmb": [
+            "fighter/mario/motion/body/c15/g02cliffescape.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g02cliffjump1.nuanmb": [
+            "fighter/mario/motion/body/c15/g02cliffjump1.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g02cliffjump2.nuanmb": [
+            "fighter/mario/motion/body/c15/g02cliffjump2.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g03slip.nuanmb": [
+            "fighter/mario/motion/body/c15/g03slip.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g03slipattack.nuanmb": [
+            "fighter/mario/motion/body/c15/g03slipattack.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g03slipdown.nuanmb": [
+            "fighter/mario/motion/body/c15/g03slipdown.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g03slipescapeb.nuanmb": [
+            "fighter/mario/motion/body/c15/g03slipescapeb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g03slipescapef.nuanmb": [
+            "fighter/mario/motion/body/c15/g03slipescapef.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g03slipstand.nuanmb": [
+            "fighter/mario/motion/body/c15/g03slipstand.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/g03slipwait.nuanmb": [
+            "fighter/mario/motion/body/c15/g03slipwait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h00lighteat.nuanmb": [
+            "fighter/mario/motion/body/c15/h00lighteat.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h00lightget.nuanmb": [
+            "fighter/mario/motion/body/c15/h00lightget.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h00lightwalkeat.nuanmb": [
+            "fighter/mario/motion/body/c15/h00lightwalkeat.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h00lightwalkget.nuanmb": [
+            "fighter/mario/motion/body/c15/h00lightwalkget.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h01lightthrowb.nuanmb": [
+            "fighter/mario/motion/body/c15/h01lightthrowb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h01lightthrowdash.nuanmb": [
+            "fighter/mario/motion/body/c15/h01lightthrowdash.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h01lightthrowdrop.nuanmb": [
+            "fighter/mario/motion/body/c15/h01lightthrowdrop.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h01lightthrowf.nuanmb": [
+            "fighter/mario/motion/body/c15/h01lightthrowf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h01lightthrowhi.nuanmb": [
+            "fighter/mario/motion/body/c15/h01lightthrowhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h01lightthrowlw.nuanmb": [
+            "fighter/mario/motion/body/c15/h01lightthrowlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h02lightthrowairb.nuanmb": [
+            "fighter/mario/motion/body/c15/h02lightthrowairb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h02lightthrowairf.nuanmb": [
+            "fighter/mario/motion/body/c15/h02lightthrowairf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h02lightthrowairhi.nuanmb": [
+            "fighter/mario/motion/body/c15/h02lightthrowairhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h02lightthrowairlw.nuanmb": [
+            "fighter/mario/motion/body/c15/h02lightthrowairlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h03heavyget.nuanmb": [
+            "fighter/mario/motion/body/c15/h03heavyget.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h03heavythrowb.nuanmb": [
+            "fighter/mario/motion/body/c15/h03heavythrowb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h03heavythrowf.nuanmb": [
+            "fighter/mario/motion/body/c15/h03heavythrowf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h03heavythrowhi.nuanmb": [
+            "fighter/mario/motion/body/c15/h03heavythrowhi.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h03heavythrowlw.nuanmb": [
+            "fighter/mario/motion/body/c15/h03heavythrowlw.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h03heavywalk.nuanmb": [
+            "fighter/mario/motion/body/c15/h03heavywalk.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h04swing1.nuanmb": [
+            "fighter/mario/motion/body/c15/h04swing1.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h04swing3.nuanmb": [
+            "fighter/mario/motion/body/c15/h04swing3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h04swing4.nuanmb": [
+            "fighter/mario/motion/body/c15/h04swing4.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h04swing4charge.nuanmb": [
+            "fighter/mario/motion/body/c15/h04swing4charge.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h04swingdash.nuanmb": [
+            "fighter/mario/motion/body/c15/h04swingdash.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h05itemhammerair.nuanmb": [
+            "fighter/mario/motion/body/c15/h05itemhammerair.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h05itemhammermove.nuanmb": [
+            "fighter/mario/motion/body/c15/h05itemhammermove.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h05itemhammerwait.nuanmb": [
+            "fighter/mario/motion/body/c15/h05itemhammerwait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h06swing4bat.nuanmb": [
+            "fighter/mario/motion/body/c15/h06swing4bat.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h07itemscrew.nuanmb": [
+            "fighter/mario/motion/body/c15/h07itemscrew.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h07itemscrewfall.nuanmb": [
+            "fighter/mario/motion/body/c15/h07itemscrewfall.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h08itemdragoonget.nuanmb": [
+            "fighter/mario/motion/body/c15/h08itemdragoonget.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h08itemdragoonride.nuanmb": [
+            "fighter/mario/motion/body/c15/h08itemdragoonride.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h10itemlegsjumpsquat.nuanmb": [
+            "fighter/mario/motion/body/c15/h10itemlegsjumpsquat.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h10itemlegslanding.nuanmb": [
+            "fighter/mario/motion/body/c15/h10itemlegslanding.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h10itemlegswalkb.nuanmb": [
+            "fighter/mario/motion/body/c15/h10itemlegswalkb.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h10itemlegswalkf.nuanmb": [
+            "fighter/mario/motion/body/c15/h10itemlegswalkf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h11itemshoot.nuanmb": [
+            "fighter/mario/motion/body/c15/h11itemshoot.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h11itemshootair.nuanmb": [
+            "fighter/mario/motion/body/c15/h11itemshootair.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h11itemshootairloop.nuanmb": [
+            "fighter/mario/motion/body/c15/h11itemshootairloop.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h11itemshootloop.nuanmb": [
+            "fighter/mario/motion/body/c15/h11itemshootloop.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h11itemshootloopupper.nuanmb": [
+            "fighter/mario/motion/body/c15/h11itemshootloopupper.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h11itemshootupper.nuanmb": [
+            "fighter/mario/motion/body/c15/h11itemshootupper.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopeairend.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopeairend.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopeairfire.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopeairfire.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopeairrapid.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopeairrapid.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopeairstart.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopeairstart.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopeend.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopeend.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopeendupper.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopeendupper.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopefall.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopefall.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopefire.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopefire.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopefireupper.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopefireupper.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscoperapid.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscoperapid.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscoperapidupper.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscoperapidupper.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopestart.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopestart.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopestartupper.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopestartupper.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopewait.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopewait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h12itemscopewaitupper.nuanmb": [
+            "fighter/mario/motion/body/c15/h12itemscopewaitupper.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h13itemassist.nuanmb": [
+            "fighter/mario/motion/body/c15/h13itemassist.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h14gekikarawait.nuanmb": [
+            "fighter/mario/motion/body/c15/h14gekikarawait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h14gekikarawaitface.nuanmb": [
+            "fighter/mario/motion/body/c15/h14gekikarawaitface.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h15itemgrasspull.nuanmb": [
+            "fighter/mario/motion/body/c15/h15itemgrasspull.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesisairend.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesisairend.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesisairfire.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesisairfire.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesisairloop.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesisairloop.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesisend.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesisend.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesisfall.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesisfall.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesisfire.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesisfire.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesisloop.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesisloop.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesisturn.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesisturn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesiswait.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesiswait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/h16itemgenesiswaitupper.nuanmb": [
+            "fighter/mario/motion/body/c15/h16itemgenesiswaitupper.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i00swim.nuanmb": [
+            "fighter/mario/motion/body/c15/i00swim.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i00swimend.nuanmb": [
+            "fighter/mario/motion/body/c15/i00swimend.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i00swimf.nuanmb": [
+            "fighter/mario/motion/body/c15/i00swimf.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i00swimrise.nuanmb": [
+            "fighter/mario/motion/body/c15/i00swimrise.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i00swimturn.nuanmb": [
+            "fighter/mario/motion/body/c15/i00swimturn.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i00swimup.nuanmb": [
+            "fighter/mario/motion/body/c15/i00swimup.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i00swimupdamage.nuanmb": [
+            "fighter/mario/motion/body/c15/i00swimupdamage.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i01swimdrown.nuanmb": [
+            "fighter/mario/motion/body/c15/i01swimdrown.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/i01swimdrownout.nuanmb": [
+            "fighter/mario/motion/body/c15/i01swimdrownout.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j00entryr.nuanmb": [
+            "fighter/mario/motion/body/c15/j00entryr.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j01appealhir.nuanmb": [
+            "fighter/mario/motion/body/c15/j01appealhir.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j01appeallwr.nuanmb": [
+            "fighter/mario/motion/body/c15/j01appeallwr.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j01appealsr.nuanmb": [
+            "fighter/mario/motion/body/c15/j01appealsr.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j02lose.nuanmb": [
+            "fighter/mario/motion/body/c15/j02lose.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j02win1.nuanmb": [
+            "fighter/mario/motion/body/c15/j02win1.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j02win1wait.nuanmb": [
+            "fighter/mario/motion/body/c15/j02win1wait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j02win2.nuanmb": [
+            "fighter/mario/motion/body/c15/j02win2.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j02win2wait.nuanmb": [
+            "fighter/mario/motion/body/c15/j02win2wait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j02win3.nuanmb": [
+            "fighter/mario/motion/body/c15/j02win3.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/j02win3wait.nuanmb": [
+            "fighter/mario/motion/body/c15/j02win3wait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/k00laddercatchairr.nuanmb": [
+            "fighter/mario/motion/body/c15/k00laddercatchairr.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/k00laddercatchendr.nuanmb": [
+            "fighter/mario/motion/body/c15/k00laddercatchendr.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/k00laddercatchr.nuanmb": [
+            "fighter/mario/motion/body/c15/k00laddercatchr.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/k00ladderdown.nuanmb": [
+            "fighter/mario/motion/body/c15/k00ladderdown.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/k00ladderup.nuanmb": [
+            "fighter/mario/motion/body/c15/k00ladderup.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/k00ladderwait.nuanmb": [
+            "fighter/mario/motion/body/c15/k00ladderwait.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/l00share.nuanmb": [
+            "fighter/mario/motion/body/c15/l00share.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/l02share_cliff.nuanmb": [
+            "fighter/mario/motion/body/c15/l02share_cliff.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/l02share_finish.nuanmb": [
+            "fighter/mario/motion/body/c15/l02share_finish.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/l02share_fistdown.nuanmb": [
+            "fighter/mario/motion/body/c15/l02share_fistdown.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/l02share_sleep.nuanmb": [
+            "fighter/mario/motion/body/c15/l02share_sleep.nuanmb"
+        ],
+        "fighter/mario/motion/body/c07/flip.prc": [
+            "fighter/mario/motion/body/c15/flip.prc"
+        ],
+        "fighter/mario/motion/body/c07/ik.prc": [
+            "fighter/mario/motion/body/c15/ik.prc"
+        ],
+        "fighter/mario/motion/body/c07/motion_list.bin": [
+            "fighter/mario/motion/body/c15/motion_list.bin"
+        ],
+        "fighter/mario/motion/body/c07/scharge.prc": [
+            "fighter/mario/motion/body/c15/scharge.prc"
+        ],
+        "fighter/mario/motion/body/c07/update.prc": [
+            "fighter/mario/motion/body/c15/update.prc"
+        ],
+        "fighter/mario/motion/cappy/c07/motion_list.bin": [
+            "fighter/mario/motion/cappy/c15/motion_list.bin"
+        ],
+        "fighter/mario/motion/dokan/c07/j00entry.nuanmb": [
+            "fighter/mario/motion/dokan/c15/j00entry.nuanmb"
+        ],
+        "fighter/mario/motion/dokan/c07/motion_list.bin": [
+            "fighter/mario/motion/dokan/c15/motion_list.bin"
+        ],
+        "fighter/mario/motion/dokan/c07/update.prc": [
+            "fighter/mario/motion/dokan/c15/update.prc"
+        ],
+        "fighter/mario/motion/fireball/c07/main.nuanmb": [
+            "fighter/mario/motion/fireball/c15/main.nuanmb"
+        ],
+        "fighter/mario/motion/fireball/c07/motion_list.bin": [
+            "fighter/mario/motion/fireball/c15/motion_list.bin"
+        ],
+        "fighter/mario/motion/fireball/c07/update.prc": [
+            "fighter/mario/motion/fireball/c15/update.prc"
+        ],
+        "fighter/mario/motion/hugeflame/c07/main.nuanmb": [
+            "fighter/mario/motion/hugeflame/c15/main.nuanmb"
+        ],
+        "fighter/mario/motion/hugeflame/c07/motion_list.bin": [
+            "fighter/mario/motion/hugeflame/c15/motion_list.bin"
+        ],
+        "fighter/mario/motion/hugeflame/c07/update.prc": [
+            "fighter/mario/motion/hugeflame/c15/update.prc"
+        ],
+        "fighter/mario/motion/mantle/c07/d01specialairs.nuanmb": [
+            "fighter/mario/motion/mantle/c15/d01specialairs.nuanmb"
+        ],
+        "fighter/mario/motion/mantle/c07/d01specials.nuanmb": [
+            "fighter/mario/motion/mantle/c15/d01specials.nuanmb"
+        ],
+        "fighter/mario/motion/mantle/c07/flip.prc": [
+            "fighter/mario/motion/mantle/c15/flip.prc"
+        ],
+        "fighter/mario/motion/mantle/c07/motion_list.bin": [
+            "fighter/mario/motion/mantle/c15/motion_list.bin"
+        ],
+        "fighter/mario/motion/mantle/c07/update.prc": [
+            "fighter/mario/motion/mantle/c15/update.prc"
+        ],
+        "fighter/mario/motion/pump/c07/d03speciallwend.nuanmb": [
+            "fighter/mario/motion/pump/c15/d03speciallwend.nuanmb"
+        ],
+        "fighter/mario/motion/pump/c07/d03speciallwheavy.nuanmb": [
+            "fighter/mario/motion/pump/c15/d03speciallwheavy.nuanmb"
+        ],
+        "fighter/mario/motion/pump/c07/d03speciallwhold.nuanmb": [
+            "fighter/mario/motion/pump/c15/d03speciallwhold.nuanmb"
+        ],
+        "fighter/mario/motion/pump/c07/d03speciallwlight.nuanmb": [
+            "fighter/mario/motion/pump/c15/d03speciallwlight.nuanmb"
+        ],
+        "fighter/mario/motion/pump/c07/d03speciallwstart.nuanmb": [
+            "fighter/mario/motion/pump/c15/d03speciallwstart.nuanmb"
+        ],
+        "fighter/mario/motion/pump/c07/d03speciallwwait.nuanmb": [
+            "fighter/mario/motion/pump/c15/d03speciallwwait.nuanmb"
+        ],
+        "fighter/mario/motion/pump/c07/flip.prc": [
+            "fighter/mario/motion/pump/c15/flip.prc"
+        ],
+        "fighter/mario/motion/pump/c07/motion_list.bin": [
+            "fighter/mario/motion/pump/c15/motion_list.bin"
+        ],
+        "fighter/mario/motion/pump/c07/update.prc": [
+            "fighter/mario/motion/pump/c15/update.prc"
+        ],
+        "fighter/mario/motion/pumpwater/c07/motion_list.bin": [
+            "fighter/mario/motion/pumpwater/c15/motion_list.bin"
+        ],
+        "fighter/mario/motion/pumpwater/c07/update.prc": [
+            "fighter/mario/motion/pumpwater/c15/update.prc"
+        ],
+        "camera/fighter/mario/c07/d04final.nuanmb": [
+            "camera/fighter/mario/c15/d04final.nuanmb"
+        ],
+        "camera/fighter/mario/c07/d04finalcutin.nuanmb": [
+            "camera/fighter/mario/c15/d04finalcutin.nuanmb"
+        ],
+        "camera/fighter/mario/c07/j02win1.nuanmb": [
+            "camera/fighter/mario/c15/j02win1.nuanmb"
+        ],
+        "camera/fighter/mario/c07/j02win2.nuanmb": [
+            "camera/fighter/mario/c15/j02win2.nuanmb"
+        ],
+        "camera/fighter/mario/c07/j02win3.nuanmb": [
+            "camera/fighter/mario/c15/j02win3.nuanmb"
+        ]
+    },
+    "new-dir-files": {
+        "fighter/mario/c15": [
+			"effect/fighter/mario/ef_mario_c15.eff",
+            "fighter/mario/model/body/c15/alp_mario_001_col.nutexb",
+            "fighter/mario/model/body/c15/alp_mario_001_nor.nutexb",
+            "fighter/mario/model/body/c15/alp_mario_001_prm.nutexb",
+            "fighter/mario/model/body/c15/alp_mario_002_col.nutexb",
+            "fighter/mario/model/body/c15/alp_mario_002_nor.nutexb",
+            "fighter/mario/model/body/c15/alp_mario_002_prm.nutexb",
+            "fighter/mario/model/body/c15/dark_model.numatb",
+            "fighter/mario/model/body/c15/def_mariot_000_col.nutexb",
+            "fighter/mario/model/body/c15/def_mariot_000_nor.nutexb",
+            "fighter/mario/model/body/c15/def_mariot_000_prm.nutexb",
+            "fighter/mario/model/body/c15/deyes_eye_mario_d_col.nutexb",
+            "fighter/mario/model/body/c15/deyes_eye_mario_wd_col.nutexb",
+            "fighter/mario/model/body/c15/eye_mario_b_col.nutexb",
+            "fighter/mario/model/body/c15/eye_mario_g_col.nutexb",
+            "fighter/mario/model/body/c15/eye_mario_w_col.nutexb",
+            "fighter/mario/model/body/c15/eye_mario_w_nor.nutexb",
+            "fighter/mario/model/body/c15/eye_mario_w_prm.nutexb",
+            "fighter/mario/model/body/c15/leyes_eye_mario_l_col.nutexb",
+            "fighter/mario/model/body/c15/light_model.numatb",
+            "fighter/mario/model/body/c15/metamon_model.numatb",
+            "fighter/mario/model/body/c15/model.nuanmb",
+            "fighter/mario/model/body/c15/model.nuhlpb",
+            "fighter/mario/model/body/c15/model.numatb",
+            "fighter/mario/model/body/c15/model.numdlb",
+            "fighter/mario/model/body/c15/model.numshb",
+            "fighter/mario/model/body/c15/model.numshexb",
+            "fighter/mario/model/body/c15/model.nusktb",
+            "fighter/mario/model/body/c15/model.nusrcmdlb",
+            "fighter/mario/model/body/c15/model.xmb",
+            "fighter/mario/model/body/c15/skin_mario_001_col.nutexb",
+            "fighter/mario/model/body/c15/skin_mario_001_nor.nutexb",
+            "fighter/mario/model/body/c15/skin_mario_001_prm.nutexb",
+            "fighter/mario/model/cappy/c15/dark_model.numatb",
+            "fighter/mario/model/cappy/c15/def_cappy_001_col.nutexb",
+            "fighter/mario/model/cappy/c15/def_cappy_001_nor.nutexb",
+            "fighter/mario/model/cappy/c15/def_cappy_001_prm.nutexb",
+            "fighter/mario/model/cappy/c15/eye_cappy_b_col.nutexb",
+            "fighter/mario/model/cappy/c15/eye_cappy_b_nor.nutexb",
+            "fighter/mario/model/cappy/c15/eye_cappy_b_prm.nutexb",
+            "fighter/mario/model/cappy/c15/light_model.numatb",
+            "fighter/mario/model/cappy/c15/metamon_model.numatb",
+            "fighter/mario/model/cappy/c15/model.nuhlpb",
+            "fighter/mario/model/cappy/c15/model.numatb",
+            "fighter/mario/model/cappy/c15/model.numdlb",
+            "fighter/mario/model/cappy/c15/model.numshb",
+            "fighter/mario/model/cappy/c15/model.numshexb",
+            "fighter/mario/model/cappy/c15/model.nusktb",
+            "fighter/mario/model/cappy/c15/model.nusrcmdlb",
+            "fighter/mario/model/cappy/c15/model.xmb",
+            "fighter/mario/model/dokan/c15/dark_model.numatb",
+            "fighter/mario/model/dokan/c15/light_model.numatb",
+            "fighter/mario/model/dokan/c15/metal_dokan_001_col.nutexb",
+            "fighter/mario/model/dokan/c15/metal_dokan_001_nor.nutexb",
+            "fighter/mario/model/dokan/c15/metal_dokan_001_prm.nutexb",
+            "fighter/mario/model/dokan/c15/metamon_model.numatb",
+            "fighter/mario/model/dokan/c15/model.nuanmb",
+            "fighter/mario/model/dokan/c15/model.nuhlpb",
+            "fighter/mario/model/dokan/c15/model.numatb",
+            "fighter/mario/model/dokan/c15/model.numdlb",
+            "fighter/mario/model/dokan/c15/model.numshb",
+            "fighter/mario/model/dokan/c15/model.numshexb",
+            "fighter/mario/model/dokan/c15/model.nusktb",
+            "fighter/mario/model/dokan/c15/model.nusrcmdlb",
+            "fighter/mario/model/dokan/c15/model.xmb",
+            "fighter/mario/model/fireball/c15/dark_model.numatb",
+            "fighter/mario/model/fireball/c15/light_model.numatb",
+            "fighter/mario/model/fireball/c15/metamon_model.numatb",
+            "fighter/mario/model/fireball/c15/model.nuanmb",
+            "fighter/mario/model/fireball/c15/model.nuhlpb",
+            "fighter/mario/model/fireball/c15/model.numatb",
+            "fighter/mario/model/fireball/c15/model.numdlb",
+            "fighter/mario/model/fireball/c15/model.nusktb",
+            "fighter/mario/model/fireball/c15/model.nusrcmdlb",
+            "fighter/mario/model/fireball/c15/model.xmb",
+            "fighter/mario/model/hugeflame/c15/dark_model.numatb",
+            "fighter/mario/model/hugeflame/c15/light_model.numatb",
+            "fighter/mario/model/hugeflame/c15/metamon_model.numatb",
+            "fighter/mario/model/hugeflame/c15/model.nuanmb",
+            "fighter/mario/model/hugeflame/c15/model.nuhlpb",
+            "fighter/mario/model/hugeflame/c15/model.numatb",
+            "fighter/mario/model/hugeflame/c15/model.numdlb",
+            "fighter/mario/model/hugeflame/c15/model.numshb",
+            "fighter/mario/model/hugeflame/c15/model.nusktb",
+            "fighter/mario/model/hugeflame/c15/model.nusrcmdlb",
+            "fighter/mario/model/hugeflame/c15/model.xmb",
+            "fighter/mario/model/mantle/c15/dark_model.numatb",
+            "fighter/mario/model/mantle/c15/def_mantle_001_col.nutexb",
+            "fighter/mario/model/mantle/c15/def_mantle_001_nor.nutexb",
+            "fighter/mario/model/mantle/c15/def_mantle_001_prm.nutexb",
+            "fighter/mario/model/mantle/c15/light_model.numatb",
+            "fighter/mario/model/mantle/c15/metamon_model.numatb",
+            "fighter/mario/model/mantle/c15/model.adjb",
+            "fighter/mario/model/mantle/c15/model.nuanmb",
+            "fighter/mario/model/mantle/c15/model.nuhlpb",
+            "fighter/mario/model/mantle/c15/model.numatb",
+            "fighter/mario/model/mantle/c15/model.numdlb",
+            "fighter/mario/model/mantle/c15/model.numshb",
+            "fighter/mario/model/mantle/c15/model.numshexb",
+            "fighter/mario/model/mantle/c15/model.nusktb",
+            "fighter/mario/model/mantle/c15/model.nusrcmdlb",
+            "fighter/mario/model/mantle/c15/model.xmb",
+            "fighter/mario/model/pump/c15/dark_model.numatb",
+            "fighter/mario/model/pump/c15/def_pump_001_col.nutexb",
+            "fighter/mario/model/pump/c15/def_pump_001_nor.nutexb",
+            "fighter/mario/model/pump/c15/def_pump_001_prm.nutexb",
+            "fighter/mario/model/pump/c15/light_model.numatb",
+            "fighter/mario/model/pump/c15/metamon_model.numatb",
+            "fighter/mario/model/pump/c15/model.nuanmb",
+            "fighter/mario/model/pump/c15/model.nuhlpb",
+            "fighter/mario/model/pump/c15/model.numatb",
+            "fighter/mario/model/pump/c15/model.numdlb",
+            "fighter/mario/model/pump/c15/model.numshb",
+            "fighter/mario/model/pump/c15/model.numshexb",
+            "fighter/mario/model/pump/c15/model.nusktb",
+            "fighter/mario/model/pump/c15/model.nusrcmdlb",
+            "fighter/mario/model/pump/c15/model.xmb",
+            "fighter/mario/model/pumpwater/c15/dark_model.numatb",
+            "fighter/mario/model/pumpwater/c15/eff_cmn_whitea.nutexb",
+            "fighter/mario/model/pumpwater/c15/light_model.numatb",
+            "fighter/mario/model/pumpwater/c15/metamon_model.numatb",
+            "fighter/mario/model/pumpwater/c15/model.nuanmb",
+            "fighter/mario/model/pumpwater/c15/model.nuhlpb",
+            "fighter/mario/model/pumpwater/c15/model.numatb",
+            "fighter/mario/model/pumpwater/c15/model.numdlb",
+            "fighter/mario/model/pumpwater/c15/model.numshb",
+            "fighter/mario/model/pumpwater/c15/model.nusktb",
+            "fighter/mario/model/pumpwater/c15/model.nusrcmdlb",
+            "fighter/mario/model/pumpwater/c15/model.xmb",
+            "fighter/mario/motion/body/c15/a00defaulteyelid.nuanmb",
+            "fighter/mario/motion/body/c15/a00itemhandgrip.nuanmb",
+            "fighter/mario/motion/body/c15/a00itemhandhave.nuanmb",
+            "fighter/mario/motion/body/c15/a00itemhandpickup.nuanmb",
+            "fighter/mario/motion/body/c15/a00itemhandsmash.nuanmb",
+            "fighter/mario/motion/body/c15/a00wait1.nuanmb",
+            "fighter/mario/motion/body/c15/a00wait2.nuanmb",
+            "fighter/mario/motion/body/c15/a00wait3.nuanmb",
+            "fighter/mario/motion/body/c15/a00waititem.nuanmb",
+            "fighter/mario/motion/body/c15/a01turn.nuanmb",
+            "fighter/mario/motion/body/c15/a01walkbrakel.nuanmb",
+            "fighter/mario/motion/body/c15/a01walkbraker.nuanmb",
+            "fighter/mario/motion/body/c15/a01walkfast.nuanmb",
+            "fighter/mario/motion/body/c15/a01walkmiddle.nuanmb",
+            "fighter/mario/motion/body/c15/a01walkslow.nuanmb",
+            "fighter/mario/motion/body/c15/a02dash.nuanmb",
+            "fighter/mario/motion/body/c15/a02run.nuanmb",
+            "fighter/mario/motion/body/c15/a02runbrakel.nuanmb",
+            "fighter/mario/motion/body/c15/a02runbraker.nuanmb",
+            "fighter/mario/motion/body/c15/a02turndash.nuanmb",
+            "fighter/mario/motion/body/c15/a02turnrun.nuanmb",
+            "fighter/mario/motion/body/c15/a02turnrunbrake.nuanmb",
+            "fighter/mario/motion/body/c15/a03jumpaerialb.nuanmb",
+            "fighter/mario/motion/body/c15/a03jumpaerialf.nuanmb",
+            "fighter/mario/motion/body/c15/a03jumpb.nuanmb",
+            "fighter/mario/motion/body/c15/a03jumpf.nuanmb",
+            "fighter/mario/motion/body/c15/a03jumpsquat.nuanmb",
+            "fighter/mario/motion/body/c15/a04damagefall.nuanmb",
+            "fighter/mario/motion/body/c15/a04fall.nuanmb",
+            "fighter/mario/motion/body/c15/a04fallaerial.nuanmb",
+            "fighter/mario/motion/body/c15/a04fallaerialb.nuanmb",
+            "fighter/mario/motion/body/c15/a04fallaerialf.nuanmb",
+            "fighter/mario/motion/body/c15/a04fallb.nuanmb",
+            "fighter/mario/motion/body/c15/a04fallf.nuanmb",
+            "fighter/mario/motion/body/c15/a04fallspecial.nuanmb",
+            "fighter/mario/motion/body/c15/a04fallspecialb.nuanmb",
+            "fighter/mario/motion/body/c15/a04fallspecialf.nuanmb",
+            "fighter/mario/motion/body/c15/a04landingfallspecial.nuanmb",
+            "fighter/mario/motion/body/c15/a04runfalll.nuanmb",
+            "fighter/mario/motion/body/c15/a04runfallr.nuanmb",
+            "fighter/mario/motion/body/c15/a04walkfalll.nuanmb",
+            "fighter/mario/motion/body/c15/a04walkfallr.nuanmb",
+            "fighter/mario/motion/body/c15/a05landingheavy.nuanmb",
+            "fighter/mario/motion/body/c15/a05landinglight.nuanmb",
+            "fighter/mario/motion/body/c15/a05squat.nuanmb",
+            "fighter/mario/motion/body/c15/a05squatrv.nuanmb",
+            "fighter/mario/motion/body/c15/a05squatwait.nuanmb",
+            "fighter/mario/motion/body/c15/a05squatwaititem.nuanmb",
+            "fighter/mario/motion/body/c15/a06stepairpose.nuanmb",
+            "fighter/mario/motion/body/c15/a06stepback.nuanmb",
+            "fighter/mario/motion/body/c15/a06stepfall.nuanmb",
+            "fighter/mario/motion/body/c15/a06stepjump.nuanmb",
+            "fighter/mario/motion/body/c15/a06steppose.nuanmb",
+            "fighter/mario/motion/body/c15/b00guard.nuanmb",
+            "fighter/mario/motion/body/c15/b00guardoff.nuanmb",
+            "fighter/mario/motion/body/c15/b00guardon.nuanmb",
+            "fighter/mario/motion/body/c15/b00justshieldoff.nuanmb",
+            "fighter/mario/motion/body/c15/b01guarddamage.nuanmb",
+            "fighter/mario/motion/body/c15/b02escapeair.nuanmb",
+            "fighter/mario/motion/body/c15/b02escapeb.nuanmb",
+            "fighter/mario/motion/body/c15/b02escapef.nuanmb",
+            "fighter/mario/motion/body/c15/b02escapen.nuanmb",
+            "fighter/mario/motion/body/c15/b02rebound.nuanmb",
+            "fighter/mario/motion/body/c15/c00attack11.nuanmb",
+            "fighter/mario/motion/body/c15/c00attack12.nuanmb",
+            "fighter/mario/motion/body/c15/c00attack13.nuanmb",
+            "fighter/mario/motion/body/c15/c00attackdash.nuanmb",
+            "fighter/mario/motion/body/c15/c01attacks3hi.nuanmb",
+            "fighter/mario/motion/body/c15/c01attacks3lw.nuanmb",
+            "fighter/mario/motion/body/c15/c01attacks3s.nuanmb",
+            "fighter/mario/motion/body/c15/c02attackhi3.nuanmb",
+            "fighter/mario/motion/body/c15/c02attacklw3.nuanmb",
+            "fighter/mario/motion/body/c15/c03attacks4charge.nuanmb",
+            "fighter/mario/motion/body/c15/c03attacks4hi.nuanmb",
+            "fighter/mario/motion/body/c15/c03attacks4lw.nuanmb",
+            "fighter/mario/motion/body/c15/c03attacks4s.nuanmb",
+            "fighter/mario/motion/body/c15/c04attackhi4.nuanmb",
+            "fighter/mario/motion/body/c15/c04attackhi4charge.nuanmb",
+            "fighter/mario/motion/body/c15/c04attacklw4.nuanmb",
+            "fighter/mario/motion/body/c15/c04attacklw4charge.nuanmb",
+            "fighter/mario/motion/body/c15/c05attackairb.nuanmb",
+            "fighter/mario/motion/body/c15/c05attackairf.nuanmb",
+            "fighter/mario/motion/body/c15/c05attackairhi.nuanmb",
+            "fighter/mario/motion/body/c15/c05attackairlw.nuanmb",
+            "fighter/mario/motion/body/c15/c05attackairn.nuanmb",
+            "fighter/mario/motion/body/c15/c05landingairb.nuanmb",
+            "fighter/mario/motion/body/c15/c05landingairf.nuanmb",
+            "fighter/mario/motion/body/c15/c05landingairhi.nuanmb",
+            "fighter/mario/motion/body/c15/c05landingairlw.nuanmb",
+            "fighter/mario/motion/body/c15/c05landingairn.nuanmb",
+            "fighter/mario/motion/body/c15/d00specialairn.nuanmb",
+            "fighter/mario/motion/body/c15/d00specialn.nuanmb",
+            "fighter/mario/motion/body/c15/d01specialairs.nuanmb",
+            "fighter/mario/motion/body/c15/d01specials.nuanmb",
+            "fighter/mario/motion/body/c15/d02specialairhi.nuanmb",
+            "fighter/mario/motion/body/c15/d02specialhi.nuanmb",
+            "fighter/mario/motion/body/c15/d03specialairlwheavy.nuanmb",
+            "fighter/mario/motion/body/c15/d03specialairlwhold.nuanmb",
+            "fighter/mario/motion/body/c15/d03specialairlwlight.nuanmb",
+            "fighter/mario/motion/body/c15/d03specialairlwstart.nuanmb",
+            "fighter/mario/motion/body/c15/d03speciallwheavy.nuanmb",
+            "fighter/mario/motion/body/c15/d03speciallwhold.nuanmb",
+            "fighter/mario/motion/body/c15/d03speciallwlight.nuanmb",
+            "fighter/mario/motion/body/c15/d03speciallwstart.nuanmb",
+            "fighter/mario/motion/body/c15/d04final.nuanmb",
+            "fighter/mario/motion/body/c15/d04finalair.nuanmb",
+            "fighter/mario/motion/body/c15/e00catch.nuanmb",
+            "fighter/mario/motion/body/c15/e00catchattack.nuanmb",
+            "fighter/mario/motion/body/c15/e00catchcut.nuanmb",
+            "fighter/mario/motion/body/c15/e00catchdash.nuanmb",
+            "fighter/mario/motion/body/c15/e00catchpull.nuanmb",
+            "fighter/mario/motion/body/c15/e00catchturn.nuanmb",
+            "fighter/mario/motion/body/c15/e00catchwait.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwb.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwf.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwhi.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwlw.nuanmb",
+            "fighter/mario/motion/body/c15/e01thrownb.nuanmb",
+            "fighter/mario/motion/body/c15/e01thrownbigb.nuanmb",
+            "fighter/mario/motion/body/c15/e01thrownbigf.nuanmb",
+            "fighter/mario/motion/body/c15/e01thrownbighi.nuanmb",
+            "fighter/mario/motion/body/c15/e01thrownbiglw.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwndxb.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwndxf.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwndxhi.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwndxlw.nuanmb",
+            "fighter/mario/motion/body/c15/e01thrownf.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwngirlb.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwngirlf.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwngirlhi.nuanmb",
+            "fighter/mario/motion/body/c15/e01throwngirllw.nuanmb",
+            "fighter/mario/motion/body/c15/e01thrownhi.nuanmb",
+            "fighter/mario/motion/body/c15/e01thrownlw.nuanmb",
+            "fighter/mario/motion/body/c15/e02capturedamagehi.nuanmb",
+            "fighter/mario/motion/body/c15/e02capturepulledhi.nuanmb",
+            "fighter/mario/motion/body/c15/e02capturewaithi.nuanmb",
+            "fighter/mario/motion/body/c15/e03capturecut.nuanmb",
+            "fighter/mario/motion/body/c15/e03capturedamagelw.nuanmb",
+            "fighter/mario/motion/body/c15/e03capturejump.nuanmb",
+            "fighter/mario/motion/body/c15/e03capturepulledlw.nuanmb",
+            "fighter/mario/motion/body/c15/e03capturewaitlw.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagehi1.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagehi2.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagehi3.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagelw1.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagelw2.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagelw3.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagen1.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagen2.nuanmb",
+            "fighter/mario/motion/body/c15/f00damagen3.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageair1.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageair2.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageair3.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageflyhi.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageflylw.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageflymeteor.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageflyn.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageflyroll.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageflyrollend.nuanmb",
+            "fighter/mario/motion/body/c15/f01damageflytop.nuanmb",
+            "fighter/mario/motion/body/c15/f02damageelec.nuanmb",
+            "fighter/mario/motion/body/c15/f03downattacku.nuanmb",
+            "fighter/mario/motion/body/c15/f03downbacku.nuanmb",
+            "fighter/mario/motion/body/c15/f03downboundu.nuanmb",
+            "fighter/mario/motion/body/c15/f03downdamageu.nuanmb",
+            "fighter/mario/motion/body/c15/f03downdamageu3.nuanmb",
+            "fighter/mario/motion/body/c15/f03downeatu.nuanmb",
+            "fighter/mario/motion/body/c15/f03downforwardu.nuanmb",
+            "fighter/mario/motion/body/c15/f03downstandu.nuanmb",
+            "fighter/mario/motion/body/c15/f03downwaitu.nuanmb",
+            "fighter/mario/motion/body/c15/f04downattackd.nuanmb",
+            "fighter/mario/motion/body/c15/f04downbackd.nuanmb",
+            "fighter/mario/motion/body/c15/f04downboundd.nuanmb",
+            "fighter/mario/motion/body/c15/f04downdamaged.nuanmb",
+            "fighter/mario/motion/body/c15/f04downdamaged3.nuanmb",
+            "fighter/mario/motion/body/c15/f04downeatd.nuanmb",
+            "fighter/mario/motion/body/c15/f04downforwardd.nuanmb",
+            "fighter/mario/motion/body/c15/f04downspotd.nuanmb",
+            "fighter/mario/motion/body/c15/f04downstandd.nuanmb",
+            "fighter/mario/motion/body/c15/f04downwaitd.nuanmb",
+            "fighter/mario/motion/body/c15/f05passive.nuanmb",
+            "fighter/mario/motion/body/c15/f05passiveceil.nuanmb",
+            "fighter/mario/motion/body/c15/f05passivestandb.nuanmb",
+            "fighter/mario/motion/body/c15/f05passivestandf.nuanmb",
+            "fighter/mario/motion/body/c15/f05passivewall.nuanmb",
+            "fighter/mario/motion/body/c15/f05passivewalljump.nuanmb",
+            "fighter/mario/motion/body/c15/f06furafura.nuanmb",
+            "fighter/mario/motion/body/c15/f06furafuraend.nuanmb",
+            "fighter/mario/motion/body/c15/f06furafurastartd.nuanmb",
+            "fighter/mario/motion/body/c15/f06furafurastartu.nuanmb",
+            "fighter/mario/motion/body/c15/f07sleepend.nuanmb",
+            "fighter/mario/motion/body/c15/f07sleeploop.nuanmb",
+            "fighter/mario/motion/body/c15/f07sleepstart.nuanmb",
+            "fighter/mario/motion/body/c15/f08swallowed.nuanmb",
+            "fighter/mario/motion/body/c15/f09camerahit.nuanmb",
+            "fighter/mario/motion/body/c15/g00ceildamage.nuanmb",
+            "fighter/mario/motion/body/c15/g00missfoot.nuanmb",
+            "fighter/mario/motion/body/c15/g00ottotto.nuanmb",
+            "fighter/mario/motion/body/c15/g00ottottowait.nuanmb",
+            "fighter/mario/motion/body/c15/g00pass.nuanmb",
+            "fighter/mario/motion/body/c15/g00stopceil.nuanmb",
+            "fighter/mario/motion/body/c15/g00stopwall.nuanmb",
+            "fighter/mario/motion/body/c15/g00walldamage.nuanmb",
+            "fighter/mario/motion/body/c15/g01cliffcatch.nuanmb",
+            "fighter/mario/motion/body/c15/g01cliffwait.nuanmb",
+            "fighter/mario/motion/body/c15/g02cliffattack.nuanmb",
+            "fighter/mario/motion/body/c15/g02cliffclimb.nuanmb",
+            "fighter/mario/motion/body/c15/g02cliffescape.nuanmb",
+            "fighter/mario/motion/body/c15/g02cliffjump1.nuanmb",
+            "fighter/mario/motion/body/c15/g02cliffjump2.nuanmb",
+            "fighter/mario/motion/body/c15/g03slip.nuanmb",
+            "fighter/mario/motion/body/c15/g03slipattack.nuanmb",
+            "fighter/mario/motion/body/c15/g03slipdown.nuanmb",
+            "fighter/mario/motion/body/c15/g03slipescapeb.nuanmb",
+            "fighter/mario/motion/body/c15/g03slipescapef.nuanmb",
+            "fighter/mario/motion/body/c15/g03slipstand.nuanmb",
+            "fighter/mario/motion/body/c15/g03slipwait.nuanmb",
+            "fighter/mario/motion/body/c15/h00lighteat.nuanmb",
+            "fighter/mario/motion/body/c15/h00lightget.nuanmb",
+            "fighter/mario/motion/body/c15/h00lightwalkeat.nuanmb",
+            "fighter/mario/motion/body/c15/h00lightwalkget.nuanmb",
+            "fighter/mario/motion/body/c15/h01lightthrowb.nuanmb",
+            "fighter/mario/motion/body/c15/h01lightthrowdash.nuanmb",
+            "fighter/mario/motion/body/c15/h01lightthrowdrop.nuanmb",
+            "fighter/mario/motion/body/c15/h01lightthrowf.nuanmb",
+            "fighter/mario/motion/body/c15/h01lightthrowhi.nuanmb",
+            "fighter/mario/motion/body/c15/h01lightthrowlw.nuanmb",
+            "fighter/mario/motion/body/c15/h02lightthrowairb.nuanmb",
+            "fighter/mario/motion/body/c15/h02lightthrowairf.nuanmb",
+            "fighter/mario/motion/body/c15/h02lightthrowairhi.nuanmb",
+            "fighter/mario/motion/body/c15/h02lightthrowairlw.nuanmb",
+            "fighter/mario/motion/body/c15/h03heavyget.nuanmb",
+            "fighter/mario/motion/body/c15/h03heavythrowb.nuanmb",
+            "fighter/mario/motion/body/c15/h03heavythrowf.nuanmb",
+            "fighter/mario/motion/body/c15/h03heavythrowhi.nuanmb",
+            "fighter/mario/motion/body/c15/h03heavythrowlw.nuanmb",
+            "fighter/mario/motion/body/c15/h03heavywalk.nuanmb",
+            "fighter/mario/motion/body/c15/h04swing1.nuanmb",
+            "fighter/mario/motion/body/c15/h04swing3.nuanmb",
+            "fighter/mario/motion/body/c15/h04swing4.nuanmb",
+            "fighter/mario/motion/body/c15/h04swing4charge.nuanmb",
+            "fighter/mario/motion/body/c15/h04swingdash.nuanmb",
+            "fighter/mario/motion/body/c15/h05itemhammerair.nuanmb",
+            "fighter/mario/motion/body/c15/h05itemhammermove.nuanmb",
+            "fighter/mario/motion/body/c15/h05itemhammerwait.nuanmb",
+            "fighter/mario/motion/body/c15/h06swing4bat.nuanmb",
+            "fighter/mario/motion/body/c15/h07itemscrew.nuanmb",
+            "fighter/mario/motion/body/c15/h07itemscrewfall.nuanmb",
+            "fighter/mario/motion/body/c15/h08itemdragoonget.nuanmb",
+            "fighter/mario/motion/body/c15/h08itemdragoonride.nuanmb",
+            "fighter/mario/motion/body/c15/h10itemlegsjumpsquat.nuanmb",
+            "fighter/mario/motion/body/c15/h10itemlegslanding.nuanmb",
+            "fighter/mario/motion/body/c15/h10itemlegswalkb.nuanmb",
+            "fighter/mario/motion/body/c15/h10itemlegswalkf.nuanmb",
+            "fighter/mario/motion/body/c15/h11itemshoot.nuanmb",
+            "fighter/mario/motion/body/c15/h11itemshootair.nuanmb",
+            "fighter/mario/motion/body/c15/h11itemshootairloop.nuanmb",
+            "fighter/mario/motion/body/c15/h11itemshootloop.nuanmb",
+            "fighter/mario/motion/body/c15/h11itemshootloopupper.nuanmb",
+            "fighter/mario/motion/body/c15/h11itemshootupper.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopeairend.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopeairfire.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopeairrapid.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopeairstart.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopeend.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopeendupper.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopefall.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopefire.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopefireupper.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscoperapid.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscoperapidupper.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopestart.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopestartupper.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopewait.nuanmb",
+            "fighter/mario/motion/body/c15/h12itemscopewaitupper.nuanmb",
+            "fighter/mario/motion/body/c15/h13itemassist.nuanmb",
+            "fighter/mario/motion/body/c15/h14gekikarawait.nuanmb",
+            "fighter/mario/motion/body/c15/h14gekikarawaitface.nuanmb",
+            "fighter/mario/motion/body/c15/h15itemgrasspull.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesisairend.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesisairfire.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesisairloop.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesisend.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesisfall.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesisfire.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesisloop.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesisturn.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesiswait.nuanmb",
+            "fighter/mario/motion/body/c15/h16itemgenesiswaitupper.nuanmb",
+            "fighter/mario/motion/body/c15/i00swim.nuanmb",
+            "fighter/mario/motion/body/c15/i00swimend.nuanmb",
+            "fighter/mario/motion/body/c15/i00swimf.nuanmb",
+            "fighter/mario/motion/body/c15/i00swimrise.nuanmb",
+            "fighter/mario/motion/body/c15/i00swimturn.nuanmb",
+            "fighter/mario/motion/body/c15/i00swimup.nuanmb",
+            "fighter/mario/motion/body/c15/i00swimupdamage.nuanmb",
+            "fighter/mario/motion/body/c15/i01swimdrown.nuanmb",
+            "fighter/mario/motion/body/c15/i01swimdrownout.nuanmb",
+            "fighter/mario/motion/body/c15/j00entryr.nuanmb",
+            "fighter/mario/motion/body/c15/j01appealhir.nuanmb",
+            "fighter/mario/motion/body/c15/j01appeallwr.nuanmb",
+            "fighter/mario/motion/body/c15/j01appealsr.nuanmb",
+            "fighter/mario/motion/body/c15/j02lose.nuanmb",
+            "fighter/mario/motion/body/c15/j02win1.nuanmb",
+            "fighter/mario/motion/body/c15/j02win1wait.nuanmb",
+            "fighter/mario/motion/body/c15/j02win2.nuanmb",
+            "fighter/mario/motion/body/c15/j02win2wait.nuanmb",
+            "fighter/mario/motion/body/c15/j02win3.nuanmb",
+            "fighter/mario/motion/body/c15/j02win3wait.nuanmb",
+            "fighter/mario/motion/body/c15/k00laddercatchairr.nuanmb",
+            "fighter/mario/motion/body/c15/k00laddercatchendr.nuanmb",
+            "fighter/mario/motion/body/c15/k00laddercatchr.nuanmb",
+            "fighter/mario/motion/body/c15/k00ladderdown.nuanmb",
+            "fighter/mario/motion/body/c15/k00ladderup.nuanmb",
+            "fighter/mario/motion/body/c15/k00ladderwait.nuanmb",
+            "fighter/mario/motion/body/c15/l00share.nuanmb",
+            "fighter/mario/motion/body/c15/l02share_cliff.nuanmb",
+            "fighter/mario/motion/body/c15/l02share_finish.nuanmb",
+            "fighter/mario/motion/body/c15/l02share_fistdown.nuanmb",
+            "fighter/mario/motion/body/c15/l02share_sleep.nuanmb",
+            "fighter/mario/motion/body/c15/flip.prc",
+            "fighter/mario/motion/body/c15/ik.prc",
+            "fighter/mario/motion/body/c15/motion_list.bin",
+            "fighter/mario/motion/body/c15/scharge.prc",
+            "fighter/mario/motion/body/c15/update.prc",
+            "fighter/mario/motion/cappy/c15/motion_list.bin",
+            "fighter/mario/motion/dokan/c15/j00entry.nuanmb",
+            "fighter/mario/motion/dokan/c15/motion_list.bin",
+            "fighter/mario/motion/dokan/c15/update.prc",
+            "fighter/mario/motion/fireball/c15/main.nuanmb",
+            "fighter/mario/motion/fireball/c15/motion_list.bin",
+            "fighter/mario/motion/fireball/c15/update.prc",
+            "fighter/mario/motion/hugeflame/c15/main.nuanmb",
+            "fighter/mario/motion/hugeflame/c15/motion_list.bin",
+            "fighter/mario/motion/hugeflame/c15/update.prc",
+            "fighter/mario/motion/mantle/c15/d01specialairs.nuanmb",
+            "fighter/mario/motion/mantle/c15/d01specials.nuanmb",
+            "fighter/mario/motion/mantle/c15/flip.prc",
+            "fighter/mario/motion/mantle/c15/motion_list.bin",
+            "fighter/mario/motion/mantle/c15/update.prc",
+            "fighter/mario/motion/pump/c15/d03speciallwend.nuanmb",
+            "fighter/mario/motion/pump/c15/d03speciallwheavy.nuanmb",
+            "fighter/mario/motion/pump/c15/d03speciallwhold.nuanmb",
+            "fighter/mario/motion/pump/c15/d03speciallwlight.nuanmb",
+            "fighter/mario/motion/pump/c15/d03speciallwstart.nuanmb",
+            "fighter/mario/motion/pump/c15/d03speciallwwait.nuanmb",
+            "fighter/mario/motion/pump/c15/flip.prc",
+            "fighter/mario/motion/pump/c15/motion_list.bin",
+            "fighter/mario/motion/pump/c15/update.prc",
+            "fighter/mario/motion/pumpwater/c15/motion_list.bin",
+            "fighter/mario/motion/pumpwater/c15/update.prc",
+            "sound/bank/fighter/se_mario_c15.nus3audio",
+            "sound/bank/fighter/se_mario_c15.nus3bank",
+            "sound/bank/fighter/se_mario_c15.tonelabel",
+            "sound/bank/fighter_voice/vc_mario_c15.nus3audio",
+            "sound/bank/fighter_voice/vc_mario_c15.nus3bank",
+            "sound/bank/fighter_voice/vc_mario_c15.tonelabel",
+            "sound/bank/fighter_voice/vc_mario_cheer_c15.nus3audio",
+            "sound/bank/fighter_voice/vc_mario_cheer_c15.nus3bank",
+            "sound/bank/fighter_voice/vc_mario_cheer_c15.tonelabel",
+            "fighter/mario/model/body/c15/def_mario_001_col.nutexb",
+            "fighter/mario/model/body/c15/def_mario_001_nor.nutexb",
+            "fighter/mario/model/body/c15/def_mario_001_prm.nutexb",
+            "fighter/mario/model/body/c15/def_mario_002_col.nutexb",
+            "fighter/mario/model/body/c15/def_mario_002_nor.nutexb",
+            "fighter/mario/model/body/c15/def_mario_002_prm.nutexb",
+            "fighter/mario/model/body/c15/model.numatb",
+            "fighter/mario/model/body/c15/model.numdlb",
+            "fighter/mario/model/body/c15/model.numshb"
+        ],
+        "fighter/mario/result/c15": [],
+        "fighter/mario/kirbycopy/c15": [
+            "fighter/kirby/model/copy_mario_cap/c15/dark_model.numatb",
+            "fighter/kirby/model/copy_mario_cap/c15/def_copymario_001_col.nutexb",
+            "fighter/kirby/model/copy_mario_cap/c15/def_copymario_001_nor.nutexb",
+            "fighter/kirby/model/copy_mario_cap/c15/def_copymario_001_prm.nutexb",
+            "fighter/kirby/model/copy_mario_cap/c15/light_model.numatb",
+            "fighter/kirby/model/copy_mario_cap/c15/metamon_model.numatb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.nuanmb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.nuhlpb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.numatb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.numdlb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.numshb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.numshexb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.nusktb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.nusrcmdlb",
+            "fighter/kirby/model/copy_mario_cap/c15/model.xmb"
+        ],
+        "fighter/mario/camera/c15": [
+            "camera/fighter/mario/c15/d04final.nuanmb",
+            "camera/fighter/mario/c15/d04finalcutin.nuanmb",
+            "camera/fighter/mario/c15/j02win1.nuanmb",
+            "camera/fighter/mario/c15/j02win2.nuanmb",
+            "camera/fighter/mario/c15/j02win3.nuanmb"
+        ],
+        "fighter/mario/movie/c15": []
+    }
+}

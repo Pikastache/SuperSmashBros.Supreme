@@ -1,0 +1,16 @@
+display_name="West City"
+authors="Tofu"
+description="""
+Over KOF Stadium
+
+Includes:
+- Normal Ver.
+- Battlefield/Omega Ver.
+- UI 
+
+REQUIRES ARCROPOLIS (or else textures will not appear)
+
+Wifi-safe (not tested)
+"""
+version="1"
+category="Fighter"

@@ -1,0 +1,6 @@
+display_name="Pumpkin Hill (Knuckles)"
+description="""
+Goes over the unused photostage. Requires libstage_config.nro
+"""
+category="Stage"
+authors="C#"

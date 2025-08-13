@@ -1,0 +1,345 @@
+© 2018 Nintendo
+Orignal Game: ©Nintendo / HAL Laboratory, Inc.
+Characters: © Nintendo / HAL Laboratory, Inc. / Pokémon. / Creatures Inc. / GAME FREAK inc. / SHIGESATO ITOI / 
+APE inc. / INTELLIGENT SYSTEMS / Konami Digital Entertainment / SEGA / CAPCOM CO., LTD. / BANDAI NAMCO Entertainment Inc. / 
+MONOLITHSOFT / CAPCOM U.S.A., INC. / SQUARE ENIX CO., LTD. / ATLUS / Microsoft / SNK CORPORATION. / Majoang AB / Disney
+
+HewDraw Remix Concept & Design by the HewDraw Remix Development Team.
+Visit https://github.com/HDR-Development/HewDraw-Remix for more information.
+
+*******************************
+HewDraw Remix Development Team
+*******************************
+- Angst
+- Askew
+- Black Calculus
+- Csharp (C#)
+- chrispo
+- Claudia
+- Sejong
+- H3ra
+- JOB
+- Suddy (LOVE&PEACE)
+- Mad Villain
+- mokl
+- olyyy
+- Suede (JoBen)
+- Teampear
+- Techy
+- Wish
+- WuBoy
+
+************************************
+HewDraw Remix Development Assistant
+************************************
+- breadnwin
+- mamaymia
+- jaccob101
+
+*******************************
+HewDraw Remix Past Members
+*******************************
+- bassnaut
+- blujay
+- angel
+- shadow
+- C²
+- Gryz
+- Juno
+- Peter_
+- PiNE
+- Sergio
+- Siffa
+- Yooni
+
+************************************
+HewDraw Remix Contributors
+************************************
+- bede
+- devory
+- deltagaiya
+- Gabe
+- jedi_b0b
+- kalomaze
+- myfriendaaron
+- nakedkoops
+- Nibbs
+- Naobaboa
+- Octoπ
+- Phazoganon
+- Silent
+- SirTanknSpank
+- Spawn_32
+- Superjig
+- Tempxa
+- imhymn
+- stingers
+- Unc Frozen
+- willy
+- Zarek
+- Zhime
+- Zonic
+
+**********************
+UI/Code
+**********************
+
+Stage Selection Screen layout by JoBen
+Stage Striking & Pages System by blujay, stage striking sound effect by sharlot
+Stage Alts by blujay
+Stage Camera Param modifications by JOB
+Stage Config by ThatNintendoNerd
+
+
+**********************
+Stages
+**********************
+
+TRAINING
+Default - Dark Mode Trianing Stage by ElevenZM
+
+Online Waiting Room [SHAMFIGHT]
+Default - Dark Mode Trianing Stage by ElevenZM
+
+BATTLEFIELD
+Default - Battlefield by HDRDT {JoBen}
+s01 - Nightime Battlefield by HDRDT {JoBen} 
+
+DUEL BATTLEFIELD [SMALL BATTLEFIELD]
+Default - Duel Battlefield by Silent and JoBen, with layout modifications by Suddy
+s01 - Midair Stadium by HDRDT {C#}
+
+FINAL DESTINATION
+Default - World of Light Final Destination by HDRDT {JoBen}
+s01 - Brawl Final Destination by willy
+
+DEADLINE [FINAL BOSS STAGE 2]
+Default - Battlefield by HDRDT {JoBen}
+s01 - Final Boss Stage 3
+
+REALM OF GAMECUBE [WRECKING CREW]
+Default - Realm of Gamecube by Devory, layout modifications by HDRDT {Angst, JoBen, and Suddy}
+
+3D LAND
+Default - 3D Land by HDRDT {JoBen, and Suddy}
+s01 - Super Bell Hill by HDRDT {C#}
+
+WORLD 1-2 [Godlen Plains]
+Default - World 1-2 by Angst, ported from models-resource {DinnerSonic & Peardian}
+s01 - Mushroomy Kingdom Restoration by T.KO, layout and 1:1 alt created by JoBen
+s02 - Mushroomy Kingdom by JoBen
+
+Bowser's Kingdom [Princess Peach's Castle]
+- Bowser's Kingdom by willy, layout modifications by JoBen
+
+MARIO GALAXY
+Default - Revamped Layout by HDRDT {Suddy}
+
+SUPER HAPPY TREE
+Default - Super Happy Tree by HDRDT {JoBen, and Suddy}
+
+YOSHI'S STORY
+Default - Yoshi's Story by HDRDT
+
+WARIO LAND [WARIOWARE, INC.]
+Default - Wario Land by PMDT, ported by Angst
+s01 - WarioWare, Inc.
+
+BRAMBLE BLAST [KONGO JUNGLE]
+Default - Bramble Blast by HDRDT {C#}
+
+GREAT BAY
+Default - Revamped layout Ginn, Angst, Devory, JoBen, and Suddy
+
+GERUDO VALLEY
+Default - Gerudo Valley X by Devory, Angst, and ThatNintendoNerd
+
+GANON'S TOWER [PIRATE SHIP]
+Default - Ganon's Tower by Scout, DSX8, LegacyWolf with credit to NotZac, RARWRzilla22, Cynapse and Kurukato, Modding Workshop, Smash3c, Smash3, Brawl Vault Vigilantes and KCMM's Discord, brstms: fireluigi12, genandnic, GalaxyManX9, 
+ported by willy, layout modifications by Suddy
+
+BRINSTAR DEPTHS
+Default - Brinstar Depths by HDRDT {Angst, and Suddy}
+
+Frigate Husk [FRIGATE ORPHEON]
+Default - Frigate Husk by HDRDT {JoBen}, with inspiration and credit to P+DT for idea
+
+VENOM
+Default - Venom X by Devory, layout modifications by Suddy
+
+LYLAT CRUISE
+Default - Flat Lylat by Chrispo, layout and code modifications by Suddy
+
+GREEN GREENS
+Default - Green Greens by Ginn, Devory, Angst, ThatNintendoNerd, layout modification by JoBen
+
+FOUNTAIN OF DREAMS
+Default - lighting modifications by HDRDT {JoBen}
+
+POKÉMON STADIUM 3 [POKÉMON STADIUM 2]
+Default - Galar Stadium by willy and Silent, lighting modifications by JoBen
+
+UNOVA POKEMON LEAGUE
+Default - Unova Pokemon League (Daytime) by JPDorf, layout modifications by JoBen
+
+KALOS POKEMON LEAGUE
+Default - Kalos Pokémon League by Suddy
+
+FOURSIDE
+Default - Fourside by HDRDT {Ginn, Angst, JoBen}, Devory, and animation edits by Sushii
+s01 - Fourside Zone by JoBen
+
+ARENA FEROX
+Default - More Competitive Arena Ferox by Ginn, ThatNintendoNerd, and Suddy for layout modifications and rumble fix
+
+GARREG MACH MONASTERY
+Default - Garreg Mach Monastery by Ginn, layout modification by JoBen
+s01 - Bridge 1:1 Alt by JoBen
+
+SKYWORLD
+Default - Skyworld by HDRDT {Angst}
+
+PALUTENA'S TEMPLE
+Default - Palutena's Temple by HDRDT {Angst, C#, and Suddy}
+
+SMASHVILLE
+Default - Smashville with platform animation change by HDRDT {JoBen}
+
+MORAY TOWERS
+Default - Moray Towers by by HDRDT {Angst}
+
+SKY SANCTUARY ZONE [GREEN HILL ZONE]
+Default - Sky Sanctuary Zone by HDRDT {C#}
+s01 - Green Hill Zone by C#
+s02 - Pumpkin Hill by C#
+
+MIDGAR
+Default - Revamped Layout by HDRDT {angel}
+
+DRACULA'S CASTLE
+Default - Dracula's Castle by Angst, Ginn, and ThatNintendoNerd for lighting
+
+MINECRAFT WORLD
+Default - Minecraft world by HDRDT {Angst}
+
+MISHIMA DOJO
+Default - Revamped layout by HDRDT {Angst}
+
+HOLLOW BASTION
+s01 - Villain's Vale by willy
+
+BIG BATTLEFIELD
+Default - Home-Run Contest background
+
+MUSHROOM KINGDOM
+Default - Musroom Kingdom 64 X by Devory, Angst, and texture replacemtnts of Super Mario All-Stars by Teazu
+
+LUIGI'S MANSION
+Default - Luigi's Mansion X by Devory, with layout adjustments by Angst
+
+PAPER MARIO
+Default - More Competitive Paper Mario by ginn, and visual adjustments by Ultimate S
+
+SNAKE TRAIN CHAMBER [MUSHROOM KINGDOM U]
+Default - Snake Train Chamber by HDRDT {C#}
+
+DINOSAUR LAND [YOSHI'S ISLAND (MELEE)]
+Default - Dinosaur Land by HDRDT {C#}
+
+KONGO FALLS
+s01 - KongoWare by Angst, JoBen, and bg changes by Devory
+
+NORFAIR
+Default - Norfair X by Devory, and removed hazards by Angst
+
+RESET BOMB FOREST
+Default - More Competitive Reset Bomb Forest by Ginn, with the help of fixing hazards on version by Devory, Angst, ThatNintendoNerd, and concept by PK_Tone
+
+BUTTER BUILDING [DREAM LAND GB]
+Default - Butter Building by HDRDT {C#}
+
+POKÉMON STADIUM
+Default - Pokémon Stadium layout adjustments by HDRDT {Angst}
+
+SPEAR PILLAR
+Default - Spear Pillar X by Devory, Angst, Ginn, and Suddy
+s01 - Distortion World DX by willy, layout edits by Suddy
+
+PRISM TOWER
+Default - Prism Panorama by HDRDT {C#}
+
+COLISEUM
+Default - More Competitive Coliseum by ginn, with visual adjustments by Angst
+
+NEW PORK CITY
+Default - Revamped layout by Angst
+
+MAGICANT
+Default - More Competitive Magicant by Ginn, with the help of fixing hazards on version by Angst
+
+GARDEN OF HOPE
+Default - More Competitive Garden of Hope by Ginn
+
+WII FIT STUDIO
+Default - More Competitive Wii Fit Studio by Ginn, and Devory
+
+BOXING RING
+Default - More Competitive Boxing Ring by Ginn, Devory, and ThatNintendo for removing the hurtboxes on the stage
+
+GAUR PLAIN
+Default - Gaur Plain X by Devory, and Angst for removing Metal Face
+
+PICTOCHAT 2
+Default - Pictochat Delxue by HDRDT {C#}
+
+LIVING ROOM
+Default - More Competitive Living Room by Ginn
+
+FIND MII
+Default - More Competitive Find Mii by Ginn, and Angst for removing the hazards and fixing cage bug
+
+MII MAKER [HANENBOW]
+Default - Mii Maker by HDRDT {C#}
+
+WINDY HILL ZONE
+Default - Revamped Layout by HDRDT {C#}
+
+WILY CASTLE
+Default - No Yellow Devil by Devory
+
+SUZAKU CASTLE
+Default - Suzaku Castle X by Devory
+s01 - Suzaku Castle - Street Fighter: 3rd Strike by Devory
+
+YGGDRASIL'S ALTAR
+Default - Yggdrasil's Altar by HDRDT
+
+SPIRAL MOUNTAIN
+Default - Grunty's Spinning Showdown by HDRDT {C#}
+
+PEACH'S CASTLE
+Default - Peach's Castle 64 HD by Devory, with updates to the bumer model by JoBen
+
+MUSHROOMY KINGDOM
+Default - Mushroomy Kingdom Restoration by T.KO, with model updates to blocks by JoBen
+
+JUNGLE JAPES
+s01 - Jungle Hijinx ported by willy
+
+TEMPLE
+s01 - More Compettive Temple by Ginn
+
+CORNERIA
+s01 - Sector Z by Devory
+
+SAFFRON CITY
+s01 - Nightime Saffron City by Devory, and Angst for visuals
+
+POKE FLOATS [GREAT PLATEU TOWER]
+Default - Poke Floats by Miokai
+
+SPRING STADIUM
+Default - Ceiling removed by HDRDT
+
+BALLOON FIGHT
+Default - More Competitive Balloon Fight by Ginn

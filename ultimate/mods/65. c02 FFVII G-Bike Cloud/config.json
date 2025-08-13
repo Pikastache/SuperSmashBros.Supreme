@@ -1,0 +1,12 @@
+{
+  "new-dir-files": {
+    "fighter/cloud/c02": [
+      "fighter/cloud/model/body/c02/def_gbike_cloud_001_col.nutexb",
+      "fighter/cloud/model/body/c02/def_gbike_cloud_001_nor.nutexb",
+      "fighter/cloud/model/body/c02/def_gbike_cloud_001_prm.nutexb",
+      "fighter/cloud/model/body/c02/def_gbike_cloud_002_col.nutexb",
+      "fighter/cloud/model/body/c02/def_gbike_cloud_002_nor.nutexb",
+      "fighter/cloud/model/body/c02/def_gbike_cloud_002_prm.nutexb"
+    ]
+  }
+}

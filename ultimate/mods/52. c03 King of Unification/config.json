@@ -1,0 +1,29 @@
+{
+    "new-dir-infos": [],
+    "new-dir-infos-base": {},
+    "share-to-vanilla": {},
+    "share-to-added": {},
+    "new-dir-files": {
+        "fighter/master/c04": [
+            "effect/fighter/master/ef_master_c04.eff",
+            "fighter/master/model/body/c04/def_master_001_barbarossa_col.nutexb",
+            "fighter/master/model/body/c04/def_master_001_barbarossa_nor.nutexb",
+            "fighter/master/model/body/c04/def_master_001_barbarossa_prm.nutexb",
+            "fighter/master/model/body/c04/def_master_001_hopes_col.nutexb",
+            "fighter/master/model/body/c04/def_master_001_hopes_nor.nutexb",
+            "fighter/master/model/body/c04/def_master_001_hopes_prm.nutexb",
+            "fighter/master/model/body/c04/def_master_001_timeskip_col.nutexb",
+            "fighter/master/model/body/c04/def_master_001_timeskip_nor.nutexb",
+            "fighter/master/model/body/c04/def_master_001_timeskip_prm.nutexb",
+            "fighter/master/model/body/c04/def_master_004_barbarossa_col.nutexb",
+            "fighter/master/model/body/c04/def_master_004_barbarossa_nor.nutexb",
+            "fighter/master/model/body/c04/def_master_004_barbarossa_prm.nutexb",
+            "fighter/master/model/body/c04/def_master_004_hopes_col.nutexb",
+            "fighter/master/model/body/c04/def_master_004_hopes_nor.nutexb",
+            "fighter/master/model/body/c04/def_master_004_hopes_prm.nutexb",
+            "fighter/master/model/body/c04/def_master_004_timeskip_col.nutexb",
+            "fighter/master/model/body/c04/def_master_004_timeskip_nor.nutexb",
+            "fighter/master/model/body/c04/def_master_004_timeskip_prm.nutexb"
+        ]
+    }
+}

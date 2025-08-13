@@ -1,0 +1,12 @@
+display_name="Final Fantasy VII G-Bike Cloud"
+authors = "@rubikex"
+description="""
+This mod gives Cloud his outfit from Final Fantasy VII G-Bike. The AC version replaces c03, and the FF7 version replaces c04
+
+Credits
+
+@LN_310 - Renders
+Voltzu - Renders
+"""
+version="1.0.0"
+category="Fighter"

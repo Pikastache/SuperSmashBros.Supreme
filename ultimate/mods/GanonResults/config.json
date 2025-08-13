@@ -1,0 +1,55 @@
+{
+	"new-dir-files": {
+		"stage/resultstage/normal/param": [
+		"stage/resultstage/normal/param/stageparam_battlefield.stprm"
+		],
+		"stage/resultstage/normal/model/resultstage_set": [		
+"stage/resultstage/normal/model/resultstage_set/bb_fullbake_dorm_con.nutexb",
+"stage/resultstage/normal/model/resultstage_set/arena_lit.nutexb",
+"stage/resultstage/normal/model/resultstage_set/arena_near_lit.nutexb",
+"stage/resultstage/normal/model/resultstage_set/arena_small_lit.nutexb",
+"stage/resultstage/normal/model/resultstage_set/brick07_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/brick07_nor.nutexb",
+"stage/resultstage/normal/model/resultstage_set/brick07_prm.nutexb",
+"stage/resultstage/normal/model/resultstage_set/brick19_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/bricks_type_b_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/bricks_type_b_nor.nutexb",
+"stage/resultstage/normal/model/resultstage_set/bricks_type_b_prm.nutexb",
+"stage/resultstage/normal/model/resultstage_set/bricks_type_d_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/bricks_type_d_nor.nutexb",
+"stage/resultstage/normal/model/resultstage_set/bricks_type_d_prm.nutexb",
+"stage/resultstage/normal/model/resultstage_set/broken_stone_a_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/broken_stone_a_nor.nutexb",
+"stage/resultstage/normal/model/resultstage_set/broken_stone_a_prm.nutexb",
+"stage/resultstage/normal/model/resultstage_set/far_colloseum_small_lit.nutexb",
+"stage/resultstage/normal/model/resultstage_set/fence_punch_a_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/fire_atlas_b.nutexb",
+"stage/resultstage/normal/model/resultstage_set/fullshading_rebake02_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/fullshading_walla_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/fullshading_wallb_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/ganonboss_cube_spc.nutexb",
+"stage/resultstage/normal/model/resultstage_set/icarus_parts_lit.nutexb",
+"stage/resultstage/normal/model/resultstage_set/icarus_wall_c_small_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/icarus_wall_d_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/metal04_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/metal04_nor.nutexb",
+"stage/resultstage/normal/model/resultstage_set/metal04_prm.nutexb",
+"stage/resultstage/normal/model/resultstage_set/metal13_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/pillarb_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/pillarb_nor.nutexb",
+"stage/resultstage/normal/model/resultstage_set/pillarb_prm.nutexb",
+"stage/resultstage/normal/model/resultstage_set/sand01_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/smoke_a_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/wall_a_small_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/wood_board_a_col.nutexb",
+"stage/resultstage/normal/model/resultstage_set/wood_board_a_nor.nutexb",
+"stage/resultstage/normal/model/resultstage_set/wood_board_a_prm.nutexb",
+"stage/resultstage/normal/model/resultstage_set/wood_board_b_mid_col.nutexb"
+		],
+		"stage/resultstage/normal/model/resultstage_skydome_set": [
+		"stage/resultstage/normal/model/resultstage_skydome_set/ganonboss_cloud_top_col.nutexb",
+		"stage/resultstage/normal/model/resultstage_skydome_set/ganonboss_sky_a_col.nutexb"
+		]
+		
+	}
+}

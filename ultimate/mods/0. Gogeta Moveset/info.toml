@@ -1,0 +1,49 @@
+display_name="Gogeta Moveset"
+authors="Tofu"
+description="""
+Gogeta (FighterZ) Moveset over Terry (c103-c110)
+
+Special Thanks:
+mRama
+LilyLambda
+Coolsonickirby
+P*rple Enjoyers
+JDLM
+
+How do I install this mod?
+1. Drag and drop the main folder into the 'mods' folder of your SD card
+2. Install the required dependencies below
+
+Required Dependencies:
+- Arcropolis https://github.com/Raytwo/ARCropolis/releases
+- Smashline 2 https://github.com/HDR-Development/smashline/releases
+- Skyline https://github.com/skyline-dev/skyline/releases
+- CSK Collection https://gamebanana.com/mods/499008
+- Param Config https://github.com/CSharpM7/lib_paramconfig/releases
+- NRO Hook https://github.com/ultimate-research/nro-hook-plugin/releases
+- One Slot Effects [Updated] https://gamebanana.com/mods/549058
+
+How do I customize the victory theme?
+1. Replace 'bgm_zz01_f_gogeta.nus3audio' in the stream;/sound/bgm folder with any nus3audio file of your choosing
+*The moveset already includes 2 other victory theme nus3audio files to choose from! (located in the stream;/sound/bgm folder)
+
+How do I turn Super Saiyan?
+- Quick Press Up D-Pad (Up Taunt)
+
+How do I turn Super Saiyan Blue, SS4, SS4 LB?
+1. Press Up D-Pad, then quickly.....
+a. Hold Up D-Pad for SSB
+b. Hold Left D-Pad for SS4
+c. Hold Right D-Pad for SS4 LB
+
+How do I go back to base form?
+- Press Down D-Pad (Down Taunt)
+
+How do I use Big Bang Kamehameha/Stardust Breaker?
+1. Player needs to be > 100% damage, then.....
+a. Press Special Button + Forward D-Pad for Big Bang Kamehameha
+b. Press Special Button + Backwards D-Pad for Stardust Breaker
+
+"""
+version="2.41"
+category="Fighter"

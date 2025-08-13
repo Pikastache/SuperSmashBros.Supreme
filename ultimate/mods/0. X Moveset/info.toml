@@ -1,0 +1,67 @@
+display_name="X Moveset"
+authors="Tofu"
+description="""
+Mega Man X Moveset over Mega Man (c95-c102)
+
+Special Thanks:
+mRama
+LilyLambda
+Coolsonickirby
+P*rple Enjoyers
+JDLM
+
+How to install?
+1. Drag and drop the main folder into the 'mods' folder of your SD card
+2. Install the required plugins below.
+
+Required Dependencies:
+- Arcropolis https://github.com/Raytwo/ARCropolis/releases
+- Smashline 2 https://github.com/HDR-Development/smashline/releases
+- Skyline https://github.com/skyline-dev/skyline/releases
+- CSK Collection https://gamebanana.com/mods/499008
+- Param Config https://github.com/CSharpM7/lib_paramconfig/releases
+- NRO Hook https://github.com/ultimate-research/nro-hook-plugin/releases
+- One Slot Effects [Updated] https://gamebanana.com/mods/549058
+
+How do I customize the victory theme?
+1. Replace 'bgm_z74_f_rockmanx.nus3audio' in the stream;/sound/bgm folder with any nus3audio file of your choosing
+*The moveset already includes several X-victory theme nus3audio files to choose from! (located in the stream;/sound/bgm folder)
+
+---------- X Moveset Mechanics ---------
+
+1. Down Special (Ground) [Special Weapons]
+
+- PRESS or HOLD Down Special to cycle through weapons
+
+Default = hadoken
+Red = fire wave
+Yellow = electric spark
+Purple = storm tornado
+Light Blue = frost tower
+
+*Limit of 8 uses per special weapon for each stock
+
+2. Up Taunt (Damage > 40%) = equip First Armor
+- Able to Air Dash (Press LEFT/RIGHT D-pad in the air)
+- Hadoken (Neutral B) turns into a long range projectile
+
+2. Up Taunt (Damage > 90%) = equip Ultimate Armor
+- Able to Air Dash (Press LEFT/RIGHT D-Pad in the air)
+- Hadoken (Neutral B) turns into a long range projectile
+- Nova Strike (Side B) becomes much stronger
+- Charge Shot can go through multiple enemies
+
+3. Rock Buster (Ground)
+- To use X's rockbuster while standing on the ground, press
+FORWARD D-pad while pressing the Attack Button
+
+4. Boomerang Cutter (Up Tilt)
+- Press for more vertical trajectory
+- HOLD for more horizontal trajectory
+
+5. Air Dash
+- When X has armor equipped, press LEFT/RIGHT D-pad in the air
+
+"""
+version="1.01"
+category="Fighter"

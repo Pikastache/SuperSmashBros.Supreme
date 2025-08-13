@@ -1,0 +1,9 @@
+display_name="Koopa Kid - Vanilla Slot"
+description="""
+Created by Joe T.E.
+
+Replaces Bowser Jr.'s first slot (c00) with Koopa Kid. This mod does not change the Koopalings at all, & only contains Koopa Kid's main color scheme.
+This mod will not function properly over the vanilla Koopaling slots (c01-c07,) leading to a misaligned VS screen portrait & missing texture errors. Those can be fixed, but you'd have to do that manually.
+"""
+version="Release 3"
+category="Fighter"

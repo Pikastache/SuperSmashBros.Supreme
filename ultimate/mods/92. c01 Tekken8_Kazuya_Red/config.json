@@ -1,0 +1,26 @@
+{
+    "new-dir-infos": [],
+    "new-dir-infos-base": {},
+    "share-to-vanilla": {},
+    "share-to-added": {},
+    "new-dir-files": {
+        "fighter/demon/c01": [
+			"effect/fighter/demon/ef_demon_c01.eff",
+            "fighter/demon/model/body/c01/def_demon_coat_003_col.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_003_nor.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_003_prm.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_004_col.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_004_nor.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_004_prm.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_005_col.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_005_nor.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_005_prm.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_006_col.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_006_nor.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_006_prm.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_007_col.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_007_nor.nutexb",
+            "fighter/demon/model/body/c01/def_demon_coat_007_prm.nutexb"
+        ]
+    }
+}

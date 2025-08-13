@@ -1,0 +1,7 @@
+display_name = "Mario (Sunshine with FLUDD)"
+authors = "Smash Alternate, Optimized by Nin10Doug"
+version = "1.0"
+description = """
+Gives Mario permanent FLUDD, as well as his Sunshine Shades & Outfit.
+"""
+category = "Fighter"

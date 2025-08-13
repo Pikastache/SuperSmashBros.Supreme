@@ -1,0 +1,2418 @@
+{
+    "new-dir-infos": [
+        "fighter/koopajr/c08",
+        "fighter/koopajr/kirbycopy/c08",
+        "fighter/koopajr/movie/c08",
+        "fighter/koopajr/camera/c08",
+        "fighter/koopajr/result/c08"
+    ],
+    "new-dir-infos-base": {
+        "fighter/koopajr/c08/cmn": "fighter/koopajr/c00/cmn",
+        "fighter/koopajr/c08/camera": "fighter/koopajr/c00/camera",
+        "fighter/koopajr/kirbycopy/c08/cmn": "fighter/koopajr/kirbycopy/c00/cmn",
+        "fighter/koopajr/kirbycopy/c08/bodymotion": "fighter/koopajr/kirbycopy/c00/bodymotion",
+        "fighter/koopajr/kirbycopy/c08/sound": "fighter/koopajr/kirbycopy/c00/sound"
+    },
+    "share-to-vanilla": {
+        "fighter/koopajr/model/body/c00/dark_model.numatb": [
+            "fighter/koopajr/model/body/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/body/c00/light_model.numatb": [
+            "fighter/koopajr/model/body/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/body/c00/metamon_model.numatb": [
+            "fighter/koopajr/model/body/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/body/c00/model.nuhlpb": [
+            "fighter/koopajr/model/body/c08/model.nuhlpb"
+        ],
+        "fighter/koopajr/model/body/c00/model.nusktb": [
+            "fighter/koopajr/model/body/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/body/c00/model.nusrcmdlb": [
+            "fighter/koopajr/model/body/c08/model.nusrcmdlb"
+        ],
+        "fighter/koopajr/model/body/c00/model.xmb": [
+            "fighter/koopajr/model/body/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/cannonball/c00/dark_model.numatb": [
+            "fighter/koopajr/model/cannonball/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/cannonball/c00/light_model.numatb": [
+            "fighter/koopajr/model/cannonball/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/cannonball/c00/metal_cannonball_001_prm.nutexb": [
+            "fighter/koopajr/model/cannonball/c08/metal_cannonball_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/cannonball/c00/metamon_model.numatb": [
+            "fighter/koopajr/model/cannonball/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/cannonball/c00/model.nuanmb": [
+            "fighter/koopajr/model/cannonball/c08/model.nuanmb"
+        ],
+        "fighter/koopajr/model/cannonball/c00/model.nuhlpb": [
+            "fighter/koopajr/model/cannonball/c08/model.nuhlpb"
+        ],
+        "fighter/koopajr/model/cannonball/c00/model.nusrcmdlb": [
+            "fighter/koopajr/model/cannonball/c08/model.nusrcmdlb"
+        ],
+        "fighter/koopajr/model/cannonball/c00/model.xmb": [
+            "fighter/koopajr/model/cannonball/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/hammer/c00/dark_model.numatb": [
+            "fighter/koopajr/model/hammer/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/hammer/c00/light_model.numatb": [
+            "fighter/koopajr/model/hammer/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/hammer/c00/metal_hammer_001_col.nutexb": [
+            "fighter/koopajr/model/hammer/c08/metal_hammer_001_col.nutexb"
+        ],
+        "fighter/koopajr/model/hammer/c00/metal_hammer_001_nor.nutexb": [
+            "fighter/koopajr/model/hammer/c08/metal_hammer_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/hammer/c00/metal_hammer_001_prm.nutexb": [
+            "fighter/koopajr/model/hammer/c08/metal_hammer_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/hammer/c00/metamon_model.numatb": [
+            "fighter/koopajr/model/hammer/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.nuanmb": [
+            "fighter/koopajr/model/hammer/c08/model.nuanmb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.nuhlpb": [
+            "fighter/koopajr/model/hammer/c08/model.nuhlpb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.numatb": [
+            "fighter/koopajr/model/hammer/c08/model.numatb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.numdlb": [
+            "fighter/koopajr/model/hammer/c08/model.numdlb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.numshb": [
+            "fighter/koopajr/model/hammer/c08/model.numshb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.numshexb": [
+            "fighter/koopajr/model/hammer/c08/model.numshexb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.nusktb": [
+            "fighter/koopajr/model/hammer/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.nusrcmdlb": [
+            "fighter/koopajr/model/hammer/c08/model.nusrcmdlb"
+        ],
+        "fighter/koopajr/model/hammer/c00/model.xmb": [
+            "fighter/koopajr/model/hammer/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/kart/c00/alp_kart_001_col.nutexb": [
+            "fighter/koopajr/model/kart/c08/alp_kart_001_col.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/alp_kart_001_nor.nutexb": [
+            "fighter/koopajr/model/kart/c08/alp_kart_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/alp_kart_001_prm.nutexb": [
+            "fighter/koopajr/model/kart/c08/alp_kart_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/dark_model.numatb": [
+            "fighter/koopajr/model/kart/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/kart/c00/deyes_alp_kart_001_d_col.nutexb": [
+            "fighter/koopajr/model/kart/c08/deyes_alp_kart_001_d_col.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/eye_koopajr_b_col.nutexb": [
+            "fighter/koopajr/model/kart/c08/eye_koopajr_b_col.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/eye_koopajr_g_col.nutexb": [
+            "fighter/koopajr/model/kart/c08/eye_koopajr_g_col.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/leyes_alp_kart_001_l_col.nutexb": [
+            "fighter/koopajr/model/kart/c08/leyes_alp_kart_001_l_col.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/light_model.numatb": [
+            "fighter/koopajr/model/kart/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/kart/c00/metal_kart_001_nor.nutexb": [
+            "fighter/koopajr/model/kart/c08/metal_kart_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/metal_kart_001_prm.nutexb": [
+            "fighter/koopajr/model/kart/c08/metal_kart_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c00/metamon_model.numatb": [
+            "fighter/koopajr/model/kart/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/kart/c00/model.nuhlpb": [
+            "fighter/koopajr/model/kart/c08/model.nuhlpb"
+        ],
+        "fighter/koopajr/model/kart/c00/model.nusktb": [
+            "fighter/koopajr/model/kart/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/kart/c00/model.nusrcmdlb": [
+            "fighter/koopajr/model/kart/c08/model.nusrcmdlb"
+        ],
+        "fighter/koopajr/model/kart/c00/model.xmb": [
+            "fighter/koopajr/model/kart/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/magichand/c00/dark_model.numatb": [
+            "fighter/koopajr/model/magichand/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/magichand/c00/light_model.numatb": [
+            "fighter/koopajr/model/magichand/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/magichand/c00/metamon_model.numatb": [
+            "fighter/koopajr/model/magichand/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/magichand/c00/model.nuanmb": [
+            "fighter/koopajr/model/magichand/c08/model.nuanmb"
+        ],
+        "fighter/koopajr/model/magichand/c00/model.nuhlpb": [
+            "fighter/koopajr/model/magichand/c08/model.nuhlpb"
+        ],
+        "fighter/koopajr/model/magichand/c00/model.numatb": [
+            "fighter/koopajr/model/magichand/c08/model.numatb"
+        ],
+        "fighter/koopajr/model/magichand/c00/model.nusktb": [
+            "fighter/koopajr/model/magichand/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/magichand/c00/model.nusrcmdlb": [
+            "fighter/koopajr/model/magichand/c08/model.nusrcmdlb"
+        ],
+        "fighter/koopajr/model/magichand/c00/model.xmb": [
+            "fighter/koopajr/model/magichand/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/dark_model.numatb": [
+            "fighter/koopajr/model/picopicohammer/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/def_picopicohammer_001_nor.nutexb": [
+            "fighter/koopajr/model/picopicohammer/c08/def_picopicohammer_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/def_picopicohammer_001_prm.nutexb": [
+            "fighter/koopajr/model/picopicohammer/c08/def_picopicohammer_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/light_model.numatb": [
+            "fighter/koopajr/model/picopicohammer/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/metamon_model.numatb": [
+            "fighter/koopajr/model/picopicohammer/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/model.nuanmb": [
+            "fighter/koopajr/model/picopicohammer/c08/model.nuanmb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/model.nuhlpb": [
+            "fighter/koopajr/model/picopicohammer/c08/model.nuhlpb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/model.numdlb": [
+            "fighter/koopajr/model/picopicohammer/c08/model.numdlb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/model.numshb": [
+            "fighter/koopajr/model/picopicohammer/c08/model.numshb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/model.numshexb": [
+            "fighter/koopajr/model/picopicohammer/c08/model.numshexb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/model.nusktb": [
+            "fighter/koopajr/model/picopicohammer/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/model.nusrcmdlb": [
+            "fighter/koopajr/model/picopicohammer/c08/model.nusrcmdlb"
+        ],
+        "fighter/koopajr/model/picopicohammer/c00/model.xmb": [
+            "fighter/koopajr/model/picopicohammer/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/alp_kart_001_col.nutexb": [
+            "fighter/koopajr/model/remainclown/c08/alp_kart_001_col.nutexb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/alp_kart_001_nor.nutexb": [
+            "fighter/koopajr/model/remainclown/c08/alp_kart_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/alp_kart_001_prm.nutexb": [
+            "fighter/koopajr/model/remainclown/c08/alp_kart_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/dark_model.numatb": [
+            "fighter/koopajr/model/remainclown/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/light_model.numatb": [
+            "fighter/koopajr/model/remainclown/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/metal_koopajr_001_nor.nutexb": [
+            "fighter/koopajr/model/remainclown/c08/metal_koopajr_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/metal_koopajr_001_prm.nutexb": [
+            "fighter/koopajr/model/remainclown/c08/metal_koopajr_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/metal_remainclown_001_col.nutexb": [
+            "fighter/koopajr/model/remainclown/c08/metal_remainclown_001_col.nutexb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/metamon_model.numatb": [
+            "fighter/koopajr/model/remainclown/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/model.nuhlpb": [
+            "fighter/koopajr/model/remainclown/c08/model.nuhlpb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/model.nusktb": [
+            "fighter/koopajr/model/remainclown/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/model.nusrcmdlb": [
+            "fighter/koopajr/model/remainclown/c08/model.nusrcmdlb"
+        ],
+        "fighter/koopajr/model/remainclown/c00/model.xmb": [
+            "fighter/koopajr/model/remainclown/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/alp_shadowmario_001_nor.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/alp_shadowmario_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/alp_shadowmario_001_prm.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/alp_shadowmario_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/black_shadowmario_001.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/black_shadowmario_001.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/dark_model.numatb": [
+            "fighter/koopajr/model/shadowmario/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/def_shadowmario_001_nor.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/def_shadowmario_001_prm.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/def_shadowmario_002_col.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_002_col.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/def_shadowmario_002_nor.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_002_nor.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/def_shadowmario_002_prm.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_002_prm.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/eye_shadowmario_001_nor.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/eye_shadowmario_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/eye_shadowmario_001_prm.nutexb": [
+            "fighter/koopajr/model/shadowmario/c08/eye_shadowmario_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/light_model.numatb": [
+            "fighter/koopajr/model/shadowmario/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/metamon_model.numatb": [
+            "fighter/koopajr/model/shadowmario/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/model.nuanmb": [
+            "fighter/koopajr/model/shadowmario/c08/model.nuanmb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/model.nuhlpb": [
+            "fighter/koopajr/model/shadowmario/c08/model.nuhlpb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/model.numdlb": [
+            "fighter/koopajr/model/shadowmario/c08/model.numdlb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/model.numshb": [
+            "fighter/koopajr/model/shadowmario/c08/model.numshb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/model.numshexb": [
+            "fighter/koopajr/model/shadowmario/c08/model.numshexb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/model.nusktb": [
+            "fighter/koopajr/model/shadowmario/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/model.nusrcmdlb": [
+            "fighter/koopajr/model/shadowmario/c08/model.nusrcmdlb"
+        ],
+        "fighter/koopajr/model/shadowmario/c00/model.xmb": [
+            "fighter/koopajr/model/shadowmario/c08/model.xmb"
+        ],
+        "sound/bank/fighter/se_koopajr_c00.nus3audio": [
+            "sound/bank/fighter/se_koopajr_c08.nus3audio"
+        ],
+        "sound/bank/fighter/se_koopajr_c00.nus3bank": [
+            "sound/bank/fighter/se_koopajr_c08.nus3bank"
+        ],
+        "sound/bank/fighter/se_koopajr_c00.tonelabel": [
+            "sound/bank/fighter/se_koopajr_c08.tonelabel"
+        ],
+        "sound/bank/fighter_voice/vc_koopajr_c00.tonelabel": [
+            "sound/bank/fighter_voice/vc_koopajr_c08.tonelabel"
+        ],
+        "sound/bank/fighter_voice/vc_koopajr_cheer_c00.nus3audio": [
+            "sound/bank/fighter_voice/vc_koopajr_cheer_c08.nus3audio"
+        ],
+        "sound/bank/fighter_voice/vc_koopajr_cheer_c00.nus3bank": [
+            "sound/bank/fighter_voice/vc_koopajr_cheer_c08.nus3bank"
+        ],
+        "sound/bank/fighter_voice/vc_koopajr_cheer_c00.tonelabel": [
+            "sound/bank/fighter_voice/vc_koopajr_cheer_c08.tonelabel"
+        ],
+        "fighter/koopajr/model/body/c06/model.xmb": [
+            "fighter/koopajr/model/body/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/kart/c06/alp_kart_001_prm.nutexb": [
+            "fighter/koopajr/model/kart/c08/alp_kart_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c06/metal_kart_001_nor.nutexb": [
+            "fighter/koopajr/model/kart/c08/metal_kart_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c06/metal_kart_001_prm.nutexb": [
+            "fighter/koopajr/model/kart/c08/metal_kart_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/kart/c06/model.nusktb": [
+            "fighter/koopajr/model/kart/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/kart/c06/model.xmb": [
+            "fighter/koopajr/model/kart/c08/model.xmb"
+        ],
+        "fighter/koopajr/model/magichand/c06/dark_model.numatb": [
+            "fighter/koopajr/model/magichand/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/magichand/c06/light_model.numatb": [
+            "fighter/koopajr/model/magichand/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/magichand/c06/metamon_model.numatb": [
+            "fighter/koopajr/model/magichand/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/magichand/c06/model.numatb": [
+            "fighter/koopajr/model/magichand/c08/model.numatb"
+        ],
+        "fighter/koopajr/model/magichand/c06/model.nusktb": [
+            "fighter/koopajr/model/magichand/c08/model.nusktb"
+        ],
+        "fighter/koopajr/model/remainclown/c06/dark_model.numatb": [
+            "fighter/koopajr/model/remainclown/c08/dark_model.numatb"
+        ],
+        "fighter/koopajr/model/remainclown/c06/light_model.numatb": [
+            "fighter/koopajr/model/remainclown/c08/light_model.numatb"
+        ],
+        "fighter/koopajr/model/remainclown/c06/metal_koopajr_001_nor.nutexb": [
+            "fighter/koopajr/model/remainclown/c08/metal_koopajr_001_nor.nutexb"
+        ],
+        "fighter/koopajr/model/remainclown/c06/metal_koopajr_001_prm.nutexb": [
+            "fighter/koopajr/model/remainclown/c08/metal_koopajr_001_prm.nutexb"
+        ],
+        "fighter/koopajr/model/remainclown/c06/metamon_model.numatb": [
+            "fighter/koopajr/model/remainclown/c08/metamon_model.numatb"
+        ],
+        "fighter/koopajr/model/remainclown/c06/model.nusktb": [
+            "fighter/koopajr/model/remainclown/c08/model.nusktb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/dark_model.numatb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/dark_model.numatb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/kirby_koopajrcannon_001_col.nutexb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/kirby_koopajrcannon_001_col.nutexb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/kirby_koopajrcannon_001_nor.nutexb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/kirby_koopajrcannon_001_nor.nutexb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/kirby_koopajrcannon_001_prm.nutexb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/kirby_koopajrcannon_001_prm.nutexb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/light_model.numatb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/light_model.numatb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/metamon_model.numatb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/metamon_model.numatb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.nuanmb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.nuanmb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.nuhlpb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.nuhlpb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.numatb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.numatb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.numdlb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.numdlb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.numshb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.numshb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.numshexb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.numshexb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.nusktb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.nusktb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.nusrcmdlb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.nusrcmdlb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cannon/c00/model.xmb": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.xmb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/dark_model.numatb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/dark_model.numatb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/kirby_koopajr_001_col.nutexb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/kirby_koopajr_001_col.nutexb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/kirby_koopajr_001_nor.nutexb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/kirby_koopajr_001_nor.nutexb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/kirby_koopajr_001_prm.nutexb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/kirby_koopajr_001_prm.nutexb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/light_model.numatb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/light_model.numatb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/metamon_model.numatb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/metamon_model.numatb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.nuanmb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.nuanmb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.nuhlpb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.nuhlpb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.numatb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.numatb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.numdlb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.numdlb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.numshb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.numshb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.numshexb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.numshexb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.nusktb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.nusktb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.nusrcmdlb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.nusrcmdlb"
+        ],
+        "fighter/kirby/model/copy_koopajr_cap/c00/model.xmb": [
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.xmb"
+        ]
+    },
+    "share-to-added": {
+        "fighter/koopajr/motion/batten/c00/motion_list.bin": [
+            "fighter/koopajr/motion/batten/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/body/c00/a00defaulteyelid.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00defaulteyelid.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00itemhandgrip.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00itemhandgrip.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00itemhandgrip2.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00itemhandgrip2.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00itemhandhave.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00itemhandhave.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00itemhandpickup.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00itemhandpickup.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00itemhandsmash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00itemhandsmash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00wait1.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00wait1.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00wait2.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00wait2.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00wait3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00wait3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a00waititem.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a00waititem.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a01turn.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a01turn.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a01walkbrake.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a01walkbrake.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a01walkfast.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a01walkfast.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a01walkmiddle.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a01walkmiddle.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a01walkslow.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a01walkslow.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a02dash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a02dash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a02run.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a02run.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a02runbraker.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a02runbraker.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a02turndash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a02turndash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a02turnrun.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a02turnrun.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a02turnrunbrake.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a02turnrunbrake.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a03jumpaerialb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a03jumpaerialb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a03jumpaerialf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a03jumpaerialf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a03jumpb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a03jumpb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a03jumpf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a03jumpf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a03jumpsquat.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a03jumpsquat.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04damagefall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04damagefall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fallaerial.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fallaerial.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fallaerialb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fallaerialb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fallaerialf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fallaerialf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fallb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fallb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fallf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fallf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fallspecial.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fallspecial.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fallspecialb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fallspecialb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04fallspecialf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04fallspecialf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04landingfallspecial.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04landingfallspecial.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04runfalll.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04runfalll.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04runfallr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04runfallr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04walkfalll.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04walkfalll.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a04walkfallr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a04walkfallr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a05landingheavy.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a05landingheavy.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a05landinglight.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a05landinglight.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a05squat.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a05squat.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a05squatrv.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a05squatrv.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a05squatwait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a05squatwait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a05squatwaititem.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a05squatwaititem.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a06stepairpose.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a06stepairpose.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a06stepback.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a06stepback.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a06stepfall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a06stepfall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a06stepjump.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a06stepjump.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/a06steppose.nuanmb": [
+            "fighter/koopajr/motion/body/c08/a06steppose.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b00guard.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b00guard.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b00guardoff.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b00guardoff.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b00guardon.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b00guardon.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b00justshieldoff.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b00justshieldoff.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b01guarddamage.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b01guarddamage.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b02escapeair.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b02escapeair.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b02escapeb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b02escapeb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b02escapef.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b02escapef.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b02escapen.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b02escapen.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/b02rebound.nuanmb": [
+            "fighter/koopajr/motion/body/c08/b02rebound.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c00attack100.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c00attack100.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c00attack100start.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c00attack100start.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c00attack11.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c00attack11.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c00attack12.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c00attack12.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c00attackdash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c00attackdash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c00attackend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c00attackend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c01attacks3hi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c01attacks3hi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c01attacks3lw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c01attacks3lw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c01attacks3s.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c01attacks3s.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c02attackhi3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c02attackhi3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c02attacklw3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c02attacklw3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c03attacks4charge.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c03attacks4charge.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c03attacks4hi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c03attacks4hi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c03attacks4lw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c03attacks4lw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c03attacks4s.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c03attacks4s.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c04attackhi4.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c04attackhi4.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c04attackhi4charge.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c04attackhi4charge.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c04attacklw4.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c04attacklw4.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c04attacklw4charge.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c04attacklw4charge.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05attackairb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05attackairb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05attackairf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05attackairf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05attackairhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05attackairhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05attackairlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05attackairlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05attackairn.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05attackairn.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05landingairb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05landingairb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05landingairf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05landingairf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05landingairhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05landingairhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05landingairlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05landingairlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/c05landingairn.nuanmb": [
+            "fighter/koopajr/motion/body/c08/c05landingairn.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d00specialairncharge.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d00specialairncharge.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d00specialairnshoot.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d00specialairnshoot.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d00specialairnstart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d00specialairnstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d00specialncharge.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d00specialncharge.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d00specialnshoot.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d00specialnshoot.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d00specialnstart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d00specialnstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialairs.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialairs.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialairsspin.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialairsspin.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialairsstart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialairsstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialairswallclash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialairswallclash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specials.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specials.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialscliffjump.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialscliffjump.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialslanding.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialslanding.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialsspin.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialsspin.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialsstart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialsstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d01specialswallclash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d01specialswallclash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialairhistart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialairhistart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhiattacklanding.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhiattacklanding.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhidamageend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhidamageend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhijrattack.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhijrattack.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhijrdamage.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhijrdamage.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhijrescape.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhijrescape.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhijrfall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhijrfall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhijrrise.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhijrrise.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhilanding.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhilanding.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d02specialhistart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d02specialhistart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d03specialairlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d03specialairlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d03speciallw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d03speciallw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d04final.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d04final.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d04finalairstart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d04finalairstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/d04finalstart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/d04finalstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e00catch.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e00catch.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e00catchattack.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e00catchattack.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e00catchcut.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e00catchcut.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e00catchdash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e00catchdash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e00catchpull.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e00catchpull.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e00catchturn.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e00catchturn.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e00catchwait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e00catchwait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01thrownb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01thrownb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01thrownbigb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01thrownbigb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01thrownbigf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01thrownbigf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01thrownbighi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01thrownbighi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01thrownbiglw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01thrownbiglw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwndxb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwndxb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwndxf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwndxf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwndxhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwndxhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwndxlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwndxlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01thrownf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01thrownf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwngirlb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwngirlb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwngirlf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwngirlf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwngirlhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwngirlhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01throwngirllw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01throwngirllw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01thrownhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01thrownhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e01thrownlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e01thrownlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e02capturedamagehi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e02capturedamagehi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e02capturepulledhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e02capturepulledhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e02capturewaithi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e02capturewaithi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e03capturecut.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e03capturecut.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e03capturedamagelw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e03capturedamagelw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e03capturejump.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e03capturejump.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e03capturepulledlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e03capturepulledlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/e03capturewaitlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/e03capturewaitlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagehi1.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagehi1.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagehi2.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagehi2.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagehi3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagehi3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagelw1.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagelw1.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagelw2.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagelw2.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagelw3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagelw3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagen1.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagen1.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagen2.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagen2.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f00damagen3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f00damagen3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageair1.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageair1.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageair2.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageair2.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageair3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageair3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageflyhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageflyhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageflylw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageflylw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageflymeteor.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageflymeteor.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageflyn.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageflyn.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageflyroll.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageflyroll.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageflyrollend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageflyrollend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f01damageflytop.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f01damageflytop.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f02damageelec.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f02damageelec.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downattacku.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downattacku.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downbacku.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downbacku.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downboundu.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downboundu.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downdamageu.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downdamageu.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downdamageu3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downdamageu3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downeatu.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downeatu.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downforwardu.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downforwardu.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downstandu.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downstandu.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f03downwaitu.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f03downwaitu.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downattackd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downattackd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downbackd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downbackd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downboundd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downboundd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downdamaged.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downdamaged.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downdamaged3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downdamaged3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downeatd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downeatd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downforwardd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downforwardd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downspotd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downspotd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downstandd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downstandd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f04downwaitd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f04downwaitd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f05passive.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f05passive.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f05passiveceil.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f05passiveceil.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f05passivestandb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f05passivestandb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f05passivestandf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f05passivestandf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f05passivewall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f05passivewall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f05passivewalljump.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f05passivewalljump.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f06furafura.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f06furafura.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f06furafuraend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f06furafuraend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f06furafurastartd.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f06furafurastartd.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f06furafurastartu.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f06furafurastartu.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f07sleepend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f07sleepend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f07sleeploop.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f07sleeploop.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f07sleepstart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f07sleepstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f08swallowed.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f08swallowed.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/f09camerahit.nuanmb": [
+            "fighter/koopajr/motion/body/c08/f09camerahit.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g00ceildamage.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g00ceildamage.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g00missfoot.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g00missfoot.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g00ottotto.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g00ottotto.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g00ottottowait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g00ottottowait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g00pass.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g00pass.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g00stopceil.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g00stopceil.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g00stopwall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g00stopwall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g00walldamage.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g00walldamage.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g01cliffcatch.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g01cliffcatch.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g01cliffcatchjr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g01cliffcatchjr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g01cliffwait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g01cliffwait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g01cliffwaitjr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g01cliffwaitjr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffattack.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffattack.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffattackjr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffattackjr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffclimb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffclimb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffclimbjr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffclimbjr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffescape.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffescape.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffescapejr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffescapejr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffjump1.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffjump1.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffjump1jr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffjump1jr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g02cliffjump2.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g02cliffjump2.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g03slip.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g03slip.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g03slipattack.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g03slipattack.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g03slipdown.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g03slipdown.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g03slipescapeb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g03slipescapeb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g03slipescapef.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g03slipescapef.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g03slipstand.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g03slipstand.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/g03slipwait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/g03slipwait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h00lighteat.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h00lighteat.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h00lightget.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h00lightget.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h00lightwalkeat.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h00lightwalkeat.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h00lightwalkget.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h00lightwalkget.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h01lightthrowb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h01lightthrowb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h01lightthrowdash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h01lightthrowdash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h01lightthrowdrop.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h01lightthrowdrop.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h01lightthrowf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h01lightthrowf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h01lightthrowhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h01lightthrowhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h01lightthrowlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h01lightthrowlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h02lightthrowairb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h02lightthrowairb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h02lightthrowairf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h02lightthrowairf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h02lightthrowairhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h02lightthrowairhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h02lightthrowairlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h02lightthrowairlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h03heavyget.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h03heavyget.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h03heavythrowb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h03heavythrowb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h03heavythrowf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h03heavythrowf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h03heavythrowhi.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h03heavythrowhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h03heavythrowlw.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h03heavythrowlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h03heavywalk.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h03heavywalk.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h04swing1.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h04swing1.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h04swing3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h04swing3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h04swing4.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h04swing4.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h04swing4charge.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h04swing4charge.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h04swingdash.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h04swingdash.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h05itemhammerair.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h05itemhammerair.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h05itemhammermove.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h05itemhammermove.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h05itemhammerwait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h05itemhammerwait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h06swing4bat.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h06swing4bat.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h07itemscrew.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h07itemscrew.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h07itemscrewfall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h07itemscrewfall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h08itemdragoonget.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h08itemdragoonget.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h08itemdragoonride.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h08itemdragoonride.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h10itemlegsjumpsquat.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h10itemlegsjumpsquat.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h10itemlegslanding.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h10itemlegslanding.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h10itemlegswalkb.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h10itemlegswalkb.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h10itemlegswalkf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h10itemlegswalkf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h11itemshoot.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h11itemshoot.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h11itemshootair.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h11itemshootair.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h11itemshootairloop.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h11itemshootairloop.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h11itemshootloop.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h11itemshootloop.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h11itemshootloopupper.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h11itemshootloopupper.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h11itemshootupper.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h11itemshootupper.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopeairend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopeairend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopeairfire.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopeairfire.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopeairrapid.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopeairrapid.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopeairstart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopeairstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopeend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopeend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopeendupper.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopeendupper.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopefall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopefall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopefire.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopefire.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopefireupper.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopefireupper.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscoperapid.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscoperapid.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscoperapidupper.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscoperapidupper.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopestart.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopestart.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopestartupper.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopestartupper.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopewait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopewait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h12itemscopewaitupper.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h12itemscopewaitupper.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h13itemassist.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h13itemassist.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h14gekikarawait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h14gekikarawait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h14gekikarawaitface.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h14gekikarawaitface.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h15itemgrasspull.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h15itemgrasspull.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesisairend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesisairend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesisairfire.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesisairfire.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesisairloop.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesisairloop.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesisend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesisend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesisfall.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesisfall.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesisfire.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesisfire.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesisloop.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesisloop.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesisturn.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesisturn.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesiswait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesiswait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/h16itemgenesiswaitupper.nuanmb": [
+            "fighter/koopajr/motion/body/c08/h16itemgenesiswaitupper.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i00swim.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i00swim.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i00swimend.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i00swimend.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i00swimf.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i00swimf.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i00swimrise.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i00swimrise.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i00swimturn.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i00swimturn.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i00swimup.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i00swimup.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i00swimupdamage.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i00swimupdamage.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i01swimdrown.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i01swimdrown.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/i01swimdrownout.nuanmb": [
+            "fighter/koopajr/motion/body/c08/i01swimdrownout.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j00entryr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j00entryr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j01appealhir.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j01appealhir.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j01appeallwr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j01appeallwr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j01appealsr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j01appealsr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j02lose.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j02lose.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j02win1.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j02win1.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j02win1wait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j02win1wait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j02win2.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j02win2.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j02win2wait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j02win2wait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j02win3.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j02win3.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/j02win3wait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/j02win3wait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/k00laddercatchairr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/k00laddercatchairr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/k00laddercatchendr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/k00laddercatchendr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/k00laddercatchr.nuanmb": [
+            "fighter/koopajr/motion/body/c08/k00laddercatchr.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/k00ladderdown.nuanmb": [
+            "fighter/koopajr/motion/body/c08/k00ladderdown.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/k00ladderup.nuanmb": [
+            "fighter/koopajr/motion/body/c08/k00ladderup.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/k00ladderwait.nuanmb": [
+            "fighter/koopajr/motion/body/c08/k00ladderwait.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/l00share.nuanmb": [
+            "fighter/koopajr/motion/body/c08/l00share.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/l02share_cliff.nuanmb": [
+            "fighter/koopajr/motion/body/c08/l02share_cliff.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/l02share_finish.nuanmb": [
+            "fighter/koopajr/motion/body/c08/l02share_finish.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/l02share_fistdown.nuanmb": [
+            "fighter/koopajr/motion/body/c08/l02share_fistdown.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/l02share_sleep.nuanmb": [
+            "fighter/koopajr/motion/body/c08/l02share_sleep.nuanmb"
+        ],
+        "fighter/koopajr/motion/body/c00/flip.prc": [
+            "fighter/koopajr/motion/body/c08/flip.prc"
+        ],
+        "fighter/koopajr/motion/body/c00/ik.prc": [
+            "fighter/koopajr/motion/body/c08/ik.prc"
+        ],
+        "fighter/koopajr/motion/body/c00/motion_list.bin": [
+            "fighter/koopajr/motion/body/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/body/c00/scharge.prc": [
+            "fighter/koopajr/motion/body/c08/scharge.prc"
+        ],
+        "fighter/koopajr/motion/body/c00/swingblend.prc": [
+            "fighter/koopajr/motion/body/c08/swingblend.prc"
+        ],
+        "fighter/koopajr/motion/body/c00/update.prc": [
+            "fighter/koopajr/motion/body/c08/update.prc"
+        ],
+        "fighter/koopajr/motion/cannonball/c00/motion_list.bin": [
+            "fighter/koopajr/motion/cannonball/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/hammer/c00/motion_list.bin": [
+            "fighter/koopajr/motion/hammer/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/hammer/c00/update.prc": [
+            "fighter/koopajr/motion/hammer/c08/update.prc"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialairs.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialairs.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialairsspin.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialairsspin.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialairsstart.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialairsstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialairswallclash.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialairswallclash.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specials.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specials.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialscancel.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialscancel.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialscliffjump.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialscliffjump.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialslanding.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialslanding.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialsspin.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialsspin.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialsstart.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialsstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/d01specialswallclash.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/d01specialswallclash.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/j01appeallw.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/j01appeallw.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/j02win2.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/j02win2.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/j02win2wait.nuanmb": [
+            "fighter/koopajr/motion/kart/c08/j02win2wait.nuanmb"
+        ],
+        "fighter/koopajr/motion/kart/c00/flip.prc": [
+            "fighter/koopajr/motion/kart/c08/flip.prc"
+        ],
+        "fighter/koopajr/motion/kart/c00/motion_list.bin": [
+            "fighter/koopajr/motion/kart/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/kart/c00/update.prc": [
+            "fighter/koopajr/motion/kart/c08/update.prc"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e00catch.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e00catch.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e00catchattack.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e00catchattack.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e00catchcut.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e00catchcut.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e00catchdash.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e00catchdash.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e00catchpull.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e00catchpull.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e00catchturn.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e00catchturn.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e00catchwait.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e00catchwait.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e01throwb.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e01throwb.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e01throwf.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e01throwf.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e01throwhi.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e01throwhi.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/e01throwlw.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/e01throwlw.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/j02win3.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/j02win3.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/j02win3wait.nuanmb": [
+            "fighter/koopajr/motion/magichand/c08/j02win3wait.nuanmb"
+        ],
+        "fighter/koopajr/motion/magichand/c00/flip.prc": [
+            "fighter/koopajr/motion/magichand/c08/flip.prc"
+        ],
+        "fighter/koopajr/motion/magichand/c00/motion_list.bin": [
+            "fighter/koopajr/motion/magichand/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/magichand/c00/update.prc": [
+            "fighter/koopajr/motion/magichand/c08/update.prc"
+        ],
+        "fighter/koopajr/motion/picopicohammer/c00/motion_list.bin": [
+            "fighter/koopajr/motion/picopicohammer/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/picopicohammer/c00/update.prc": [
+            "fighter/koopajr/motion/picopicohammer/c08/update.prc"
+        ],
+        "fighter/koopajr/motion/remainclown/c00/d02specialairhiclownfall.nuanmb": [
+            "fighter/koopajr/motion/remainclown/c08/d02specialairhiclownfall.nuanmb"
+        ],
+        "fighter/koopajr/motion/remainclown/c00/d02specialhiclownappear.nuanmb": [
+            "fighter/koopajr/motion/remainclown/c08/d02specialhiclownappear.nuanmb"
+        ],
+        "fighter/koopajr/motion/remainclown/c00/d02specialhiclownfall.nuanmb": [
+            "fighter/koopajr/motion/remainclown/c08/d02specialhiclownfall.nuanmb"
+        ],
+        "fighter/koopajr/motion/remainclown/c00/flip.prc": [
+            "fighter/koopajr/motion/remainclown/c08/flip.prc"
+        ],
+        "fighter/koopajr/motion/remainclown/c00/motion_list.bin": [
+            "fighter/koopajr/motion/remainclown/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/remainclown/c00/update.prc": [
+            "fighter/koopajr/motion/remainclown/c08/update.prc"
+        ],
+        "fighter/koopajr/motion/shadowmario/c00/d04final.nuanmb": [
+            "fighter/koopajr/motion/shadowmario/c08/d04final.nuanmb"
+        ],
+        "fighter/koopajr/motion/shadowmario/c00/d04finalairstart.nuanmb": [
+            "fighter/koopajr/motion/shadowmario/c08/d04finalairstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/shadowmario/c00/d04finalstart.nuanmb": [
+            "fighter/koopajr/motion/shadowmario/c08/d04finalstart.nuanmb"
+        ],
+        "fighter/koopajr/motion/shadowmario/c00/motion_list.bin": [
+            "fighter/koopajr/motion/shadowmario/c08/motion_list.bin"
+        ],
+        "fighter/koopajr/motion/shadowmario/c00/update.prc": [
+            "fighter/koopajr/motion/shadowmario/c08/update.prc"
+        ],
+        "fighter/kirby/motion/copy_koopajr_cannon/c00/flip.prc": [
+            "fighter/kirby/motion/copy_koopajr_cannon/c08/flip.prc"
+        ],
+        "fighter/kirby/motion/copy_koopajr_cannon/c00/update.prc": [
+            "fighter/kirby/motion/copy_koopajr_cannon/c08/update.prc"
+        ],
+        "fighter/kirby/motion/copy_koopajr_cap/c00/flip.prc": [
+            "fighter/kirby/motion/copy_koopajr_cap/c08/flip.prc"
+        ],
+        "fighter/kirby/motion/copy_koopajr_cap/c00/motion_list.bin": [
+            "fighter/kirby/motion/copy_koopajr_cap/c08/motion_list.bin"
+        ],
+        "fighter/kirby/motion/copy_koopajr_cap/c00/swing.prc": [
+            "fighter/kirby/motion/copy_koopajr_cap/c08/swing.prc"
+        ],
+        "fighter/kirby/motion/copy_koopajr_cap/c00/update.prc": [
+            "fighter/kirby/motion/copy_koopajr_cap/c08/update.prc"
+        ],
+        "camera/fighter/koopajr/c00/d04finalstart.nuanmb": [
+            "camera/fighter/koopajr/c08/d04finalstart.nuanmb"
+        ],
+        "camera/fighter/koopajr/c00/j02win1.nuanmb": [
+            "camera/fighter/koopajr/c08/j02win1.nuanmb"
+        ],
+        "camera/fighter/koopajr/c00/j02win2.nuanmb": [
+            "camera/fighter/koopajr/c08/j02win2.nuanmb"
+        ],
+        "camera/fighter/koopajr/c00/j02win3.nuanmb": [
+            "camera/fighter/koopajr/c08/j02win3.nuanmb"
+        ]
+    },
+    "new-dir-files": {
+        "fighter/koopajr/c08": [
+		    "effect/fighter/koopajr/ef_koopajr_c08.eff",
+            "fighter/koopajr/model/body/c08/alp_koopajr_001_col.nutexb",
+            "fighter/koopajr/model/body/c08/alp_koopajr_001_nor.nutexb",
+            "fighter/koopajr/model/body/c08/alp_koopajr_001_prm.nutexb",
+            "fighter/koopajr/model/body/c08/dark_model.numatb",
+            "fighter/koopajr/model/body/c08/def_koopajr_001_col.nutexb",
+            "fighter/koopajr/model/body/c08/def_koopajr_001_nor.nutexb",
+            "fighter/koopajr/model/body/c08/def_koopajr_001_prm.nutexb",
+            "fighter/koopajr/model/body/c08/deyes_alp_koopajr_001_d_col.nutexb",
+            "fighter/koopajr/model/body/c08/deyes_eye_koopajr_d_col.nutexb",
+            "fighter/koopajr/model/body/c08/eye_koopajr_b_col.nutexb",
+            "fighter/koopajr/model/body/c08/eye_koopajr_b_nor.nutexb",
+            "fighter/koopajr/model/body/c08/eye_koopajr_b_prm.nutexb",
+            "fighter/koopajr/model/body/c08/eye_koopajr_g_col.nutexb",
+            "fighter/koopajr/model/body/c08/leyes_alp_koopajr_001_l_col.nutexb",
+            "fighter/koopajr/model/body/c08/leyes_eye_koopajr_l_col.nutexb",
+            "fighter/koopajr/model/body/c08/light_model.numatb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_001_col.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_001_nor.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_002_col.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_002_nor.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_001_prm.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_002_prm.nutexb",
+            "fighter/koopajr/model/body/c08/metamon_model.numatb",
+            "fighter/koopajr/model/body/c08/model.nuanmb",
+            "fighter/koopajr/model/body/c08/model.nuhlpb",
+            "fighter/koopajr/model/body/c08/model.numatb",
+            "fighter/koopajr/model/body/c08/model.numdlb",
+            "fighter/koopajr/model/body/c08/model.numshb",
+            "fighter/koopajr/model/body/c08/model.numshexb",
+            "fighter/koopajr/model/body/c08/model.nusktb",
+            "fighter/koopajr/model/body/c08/model.nusrcmdlb",
+            "fighter/koopajr/model/body/c08/model.xmb",
+            "fighter/koopajr/model/cannonball/c08/dark_model.numatb",
+            "fighter/koopajr/model/cannonball/c08/light_model.numatb",
+            "fighter/koopajr/model/cannonball/c08/metal_cannonball_001_col.nutexb",
+            "fighter/koopajr/model/cannonball/c08/metal_cannonball_001_nor.nutexb",
+            "fighter/koopajr/model/cannonball/c08/metal_cannonball_001_prm.nutexb",
+            "fighter/koopajr/model/cannonball/c08/metamon_model.numatb",
+            "fighter/koopajr/model/cannonball/c08/model.nuanmb",
+            "fighter/koopajr/model/cannonball/c08/model.nuhlpb",
+            "fighter/koopajr/model/cannonball/c08/model.numatb",
+            "fighter/koopajr/model/cannonball/c08/model.numdlb",
+            "fighter/koopajr/model/cannonball/c08/model.numshb",
+            "fighter/koopajr/model/cannonball/c08/model.numshexb",
+            "fighter/koopajr/model/cannonball/c08/model.nusktb",
+            "fighter/koopajr/model/cannonball/c08/model.nusrcmdlb",
+            "fighter/koopajr/model/cannonball/c08/model.xmb",
+            "fighter/koopajr/model/hammer/c08/dark_model.numatb",
+            "fighter/koopajr/model/hammer/c08/light_model.numatb",
+            "fighter/koopajr/model/hammer/c08/metal_hammer_001_col.nutexb",
+            "fighter/koopajr/model/hammer/c08/metal_hammer_001_nor.nutexb",
+            "fighter/koopajr/model/hammer/c08/metal_hammer_001_prm.nutexb",
+            "fighter/koopajr/model/hammer/c08/metamon_model.numatb",
+            "fighter/koopajr/model/hammer/c08/model.nuanmb",
+            "fighter/koopajr/model/hammer/c08/model.nuhlpb",
+            "fighter/koopajr/model/hammer/c08/model.numatb",
+            "fighter/koopajr/model/hammer/c08/model.numdlb",
+            "fighter/koopajr/model/hammer/c08/model.numshb",
+            "fighter/koopajr/model/hammer/c08/model.numshexb",
+            "fighter/koopajr/model/hammer/c08/model.nusktb",
+            "fighter/koopajr/model/hammer/c08/model.nusrcmdlb",
+            "fighter/koopajr/model/hammer/c08/model.xmb",
+            "fighter/koopajr/model/kart/c08/alp_kart_001_col.nutexb",
+            "fighter/koopajr/model/kart/c08/alp_kart_001_nor.nutexb",
+            "fighter/koopajr/model/kart/c08/alp_kart_001_prm.nutexb",
+            "fighter/koopajr/model/kart/c08/dark_model.numatb",
+            "fighter/koopajr/model/kart/c08/deyes_alp_kart_001_d_col.nutexb",
+            "fighter/koopajr/model/kart/c08/eye_koopajr_b_col.nutexb",
+            "fighter/koopajr/model/kart/c08/eye_koopajr_b_nor.nutexb",
+            "fighter/koopajr/model/kart/c08/eye_koopajr_b_prm.nutexb",
+            "fighter/koopajr/model/kart/c08/eye_koopajr_g_col.nutexb",
+            "fighter/koopajr/model/kart/c08/leyes_alp_kart_001_l_col.nutexb",
+            "fighter/koopajr/model/kart/c08/light_model.numatb",
+            "fighter/koopajr/model/kart/c08/metal_kart_001_col.nutexb",
+            "fighter/koopajr/model/kart/c08/metal_kart_001_nor.nutexb",
+            "fighter/koopajr/model/kart/c08/metal_kart_001_prm.nutexb",
+            "fighter/koopajr/model/kart/c08/metamon_model.numatb",
+            "fighter/koopajr/model/kart/c08/model.nuanmb",
+            "fighter/koopajr/model/kart/c08/model.nuhlpb",
+            "fighter/koopajr/model/kart/c08/model.numatb",
+            "fighter/koopajr/model/kart/c08/model.numdlb",
+            "fighter/koopajr/model/kart/c08/model.numshb",
+            "fighter/koopajr/model/kart/c08/model.numshexb",
+            "fighter/koopajr/model/kart/c08/model.nusktb",
+            "fighter/koopajr/model/kart/c08/model.nusrcmdlb",
+            "fighter/koopajr/model/kart/c08/model.xmb",
+            "fighter/koopajr/model/magichand/c08/dark_model.numatb",
+            "fighter/koopajr/model/magichand/c08/light_model.numatb",
+            "fighter/koopajr/model/magichand/c08/metal_magichand_001_col.nutexb",
+            "fighter/koopajr/model/magichand/c08/metal_magichand_001_nor.nutexb",
+            "fighter/koopajr/model/magichand/c08/metal_magichand_001_prm.nutexb",
+            "fighter/koopajr/model/magichand/c08/metamon_model.numatb",
+            "fighter/koopajr/model/magichand/c08/model.nuanmb",
+            "fighter/koopajr/model/magichand/c08/model.nuhlpb",
+            "fighter/koopajr/model/magichand/c08/model.numatb",
+            "fighter/koopajr/model/magichand/c08/model.numdlb",
+            "fighter/koopajr/model/magichand/c08/model.numshb",
+            "fighter/koopajr/model/magichand/c08/model.numshexb",
+            "fighter/koopajr/model/magichand/c08/model.nusktb",
+            "fighter/koopajr/model/magichand/c08/model.nusrcmdlb",
+            "fighter/koopajr/model/magichand/c08/model.xmb",
+            "fighter/koopajr/model/picopicohammer/c08/dark_model.numatb",
+            "fighter/koopajr/model/picopicohammer/c08/def_picopicohammer_001_col.nutexb",
+            "fighter/koopajr/model/picopicohammer/c08/def_picopicohammer_001_nor.nutexb",
+            "fighter/koopajr/model/picopicohammer/c08/def_picopicohammer_001_prm.nutexb",
+            "fighter/koopajr/model/picopicohammer/c08/light_model.numatb",
+            "fighter/koopajr/model/picopicohammer/c08/metamon_model.numatb",
+            "fighter/koopajr/model/picopicohammer/c08/model.nuanmb",
+            "fighter/koopajr/model/picopicohammer/c08/model.nuhlpb",
+            "fighter/koopajr/model/picopicohammer/c08/model.numatb",
+            "fighter/koopajr/model/picopicohammer/c08/model.numdlb",
+            "fighter/koopajr/model/picopicohammer/c08/model.numshb",
+            "fighter/koopajr/model/picopicohammer/c08/model.numshexb",
+            "fighter/koopajr/model/picopicohammer/c08/model.nusktb",
+            "fighter/koopajr/model/picopicohammer/c08/model.nusrcmdlb",
+            "fighter/koopajr/model/picopicohammer/c08/model.xmb",
+            "fighter/koopajr/model/remainclown/c08/alp_kart_001_col.nutexb",
+            "fighter/koopajr/model/remainclown/c08/alp_kart_001_nor.nutexb",
+            "fighter/koopajr/model/remainclown/c08/alp_kart_001_prm.nutexb",
+            "fighter/koopajr/model/remainclown/c08/dark_model.numatb",
+            "fighter/koopajr/model/remainclown/c08/light_model.numatb",
+            "fighter/koopajr/model/remainclown/c08/metal_koopajr_001_nor.nutexb",
+            "fighter/koopajr/model/remainclown/c08/metal_koopajr_001_prm.nutexb",
+            "fighter/koopajr/model/remainclown/c08/metal_remainclown_001_col.nutexb",
+            "fighter/koopajr/model/remainclown/c08/metamon_model.numatb",
+            "fighter/koopajr/model/remainclown/c08/model.nuanmb",
+            "fighter/koopajr/model/remainclown/c08/model.nuhlpb",
+            "fighter/koopajr/model/remainclown/c08/model.numatb",
+            "fighter/koopajr/model/remainclown/c08/model.numdlb",
+            "fighter/koopajr/model/remainclown/c08/model.numshb",
+            "fighter/koopajr/model/remainclown/c08/model.numshexb",
+            "fighter/koopajr/model/remainclown/c08/model.nusktb",
+            "fighter/koopajr/model/remainclown/c08/model.nusrcmdlb",
+            "fighter/koopajr/model/remainclown/c08/model.xmb",
+            "fighter/koopajr/model/shadowmario/c08/alp_shadowmario_001_col.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/alp_shadowmario_001_nor.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/alp_shadowmario_001_prm.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/black_shadowmario_001.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/dark_model.numatb",
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_001_col.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_001_nor.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_001_prm.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_002_col.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_002_nor.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_002_prm.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/eye_shadowmario_001_col.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/eye_shadowmario_001_nor.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/eye_shadowmario_001_prm.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/light_model.numatb",
+            "fighter/koopajr/model/shadowmario/c08/metamon_model.numatb",
+            "fighter/koopajr/model/shadowmario/c08/model.nuanmb",
+            "fighter/koopajr/model/shadowmario/c08/model.nuhlpb",
+            "fighter/koopajr/model/shadowmario/c08/model.numatb",
+            "fighter/koopajr/model/shadowmario/c08/model.numdlb",
+            "fighter/koopajr/model/shadowmario/c08/model.numshb",
+            "fighter/koopajr/model/shadowmario/c08/model.numshexb",
+            "fighter/koopajr/model/shadowmario/c08/model.nusktb",
+            "fighter/koopajr/model/shadowmario/c08/model.nusrcmdlb",
+            "fighter/koopajr/model/shadowmario/c08/model.xmb",
+            "fighter/koopajr/motion/batten/c08/motion_list.bin",
+            "fighter/koopajr/motion/body/c08/a00defaulteyelid.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00itemhandgrip.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00itemhandgrip2.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00itemhandhave.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00itemhandpickup.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00itemhandsmash.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00wait1.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00wait2.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00wait3.nuanmb",
+            "fighter/koopajr/motion/body/c08/a00waititem.nuanmb",
+            "fighter/koopajr/motion/body/c08/a01turn.nuanmb",
+            "fighter/koopajr/motion/body/c08/a01walkbrake.nuanmb",
+            "fighter/koopajr/motion/body/c08/a01walkfast.nuanmb",
+            "fighter/koopajr/motion/body/c08/a01walkmiddle.nuanmb",
+            "fighter/koopajr/motion/body/c08/a01walkslow.nuanmb",
+            "fighter/koopajr/motion/body/c08/a02dash.nuanmb",
+            "fighter/koopajr/motion/body/c08/a02run.nuanmb",
+            "fighter/koopajr/motion/body/c08/a02runbraker.nuanmb",
+            "fighter/koopajr/motion/body/c08/a02turndash.nuanmb",
+            "fighter/koopajr/motion/body/c08/a02turnrun.nuanmb",
+            "fighter/koopajr/motion/body/c08/a02turnrunbrake.nuanmb",
+            "fighter/koopajr/motion/body/c08/a03jumpaerialb.nuanmb",
+            "fighter/koopajr/motion/body/c08/a03jumpaerialf.nuanmb",
+            "fighter/koopajr/motion/body/c08/a03jumpb.nuanmb",
+            "fighter/koopajr/motion/body/c08/a03jumpf.nuanmb",
+            "fighter/koopajr/motion/body/c08/a03jumpsquat.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04damagefall.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fall.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fallaerial.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fallaerialb.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fallaerialf.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fallb.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fallf.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fallspecial.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fallspecialb.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04fallspecialf.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04landingfallspecial.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04runfalll.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04runfallr.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04walkfalll.nuanmb",
+            "fighter/koopajr/motion/body/c08/a04walkfallr.nuanmb",
+            "fighter/koopajr/motion/body/c08/a05landingheavy.nuanmb",
+            "fighter/koopajr/motion/body/c08/a05landinglight.nuanmb",
+            "fighter/koopajr/motion/body/c08/a05squat.nuanmb",
+            "fighter/koopajr/motion/body/c08/a05squatrv.nuanmb",
+            "fighter/koopajr/motion/body/c08/a05squatwait.nuanmb",
+            "fighter/koopajr/motion/body/c08/a05squatwaititem.nuanmb",
+            "fighter/koopajr/motion/body/c08/a06stepairpose.nuanmb",
+            "fighter/koopajr/motion/body/c08/a06stepback.nuanmb",
+            "fighter/koopajr/motion/body/c08/a06stepfall.nuanmb",
+            "fighter/koopajr/motion/body/c08/a06stepjump.nuanmb",
+            "fighter/koopajr/motion/body/c08/a06steppose.nuanmb",
+            "fighter/koopajr/motion/body/c08/b00guard.nuanmb",
+            "fighter/koopajr/motion/body/c08/b00guardoff.nuanmb",
+            "fighter/koopajr/motion/body/c08/b00guardon.nuanmb",
+            "fighter/koopajr/motion/body/c08/b00justshieldoff.nuanmb",
+            "fighter/koopajr/motion/body/c08/b01guarddamage.nuanmb",
+            "fighter/koopajr/motion/body/c08/b02escapeair.nuanmb",
+            "fighter/koopajr/motion/body/c08/b02escapeb.nuanmb",
+            "fighter/koopajr/motion/body/c08/b02escapef.nuanmb",
+            "fighter/koopajr/motion/body/c08/b02escapen.nuanmb",
+            "fighter/koopajr/motion/body/c08/b02rebound.nuanmb",
+            "fighter/koopajr/motion/body/c08/c00attack100.nuanmb",
+            "fighter/koopajr/motion/body/c08/c00attack100start.nuanmb",
+            "fighter/koopajr/motion/body/c08/c00attack11.nuanmb",
+            "fighter/koopajr/motion/body/c08/c00attack12.nuanmb",
+            "fighter/koopajr/motion/body/c08/c00attackdash.nuanmb",
+            "fighter/koopajr/motion/body/c08/c00attackend.nuanmb",
+            "fighter/koopajr/motion/body/c08/c01attacks3hi.nuanmb",
+            "fighter/koopajr/motion/body/c08/c01attacks3lw.nuanmb",
+            "fighter/koopajr/motion/body/c08/c01attacks3s.nuanmb",
+            "fighter/koopajr/motion/body/c08/c02attackhi3.nuanmb",
+            "fighter/koopajr/motion/body/c08/c02attacklw3.nuanmb",
+            "fighter/koopajr/motion/body/c08/c03attacks4charge.nuanmb",
+            "fighter/koopajr/motion/body/c08/c03attacks4hi.nuanmb",
+            "fighter/koopajr/motion/body/c08/c03attacks4lw.nuanmb",
+            "fighter/koopajr/motion/body/c08/c03attacks4s.nuanmb",
+            "fighter/koopajr/motion/body/c08/c04attackhi4.nuanmb",
+            "fighter/koopajr/motion/body/c08/c04attackhi4charge.nuanmb",
+            "fighter/koopajr/motion/body/c08/c04attacklw4.nuanmb",
+            "fighter/koopajr/motion/body/c08/c04attacklw4charge.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05attackairb.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05attackairf.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05attackairhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05attackairlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05attackairn.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05landingairb.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05landingairf.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05landingairhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05landingairlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/c05landingairn.nuanmb",
+            "fighter/koopajr/motion/body/c08/d00specialairncharge.nuanmb",
+            "fighter/koopajr/motion/body/c08/d00specialairnshoot.nuanmb",
+            "fighter/koopajr/motion/body/c08/d00specialairnstart.nuanmb",
+            "fighter/koopajr/motion/body/c08/d00specialncharge.nuanmb",
+            "fighter/koopajr/motion/body/c08/d00specialnshoot.nuanmb",
+            "fighter/koopajr/motion/body/c08/d00specialnstart.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialairs.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialairsspin.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialairsstart.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialairswallclash.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specials.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialscliffjump.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialslanding.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialsspin.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialsstart.nuanmb",
+            "fighter/koopajr/motion/body/c08/d01specialswallclash.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialairhistart.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhiattacklanding.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhidamageend.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhijrattack.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhijrdamage.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhijrescape.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhijrfall.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhijrrise.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhilanding.nuanmb",
+            "fighter/koopajr/motion/body/c08/d02specialhistart.nuanmb",
+            "fighter/koopajr/motion/body/c08/d03specialairlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/d03speciallw.nuanmb",
+            "fighter/koopajr/motion/body/c08/d04final.nuanmb",
+            "fighter/koopajr/motion/body/c08/d04finalairstart.nuanmb",
+            "fighter/koopajr/motion/body/c08/d04finalstart.nuanmb",
+            "fighter/koopajr/motion/body/c08/e00catch.nuanmb",
+            "fighter/koopajr/motion/body/c08/e00catchattack.nuanmb",
+            "fighter/koopajr/motion/body/c08/e00catchcut.nuanmb",
+            "fighter/koopajr/motion/body/c08/e00catchdash.nuanmb",
+            "fighter/koopajr/motion/body/c08/e00catchpull.nuanmb",
+            "fighter/koopajr/motion/body/c08/e00catchturn.nuanmb",
+            "fighter/koopajr/motion/body/c08/e00catchwait.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwb.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwf.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01thrownb.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01thrownbigb.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01thrownbigf.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01thrownbighi.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01thrownbiglw.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwndxb.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwndxf.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwndxhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwndxlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01thrownf.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwngirlb.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwngirlf.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwngirlhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01throwngirllw.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01thrownhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/e01thrownlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/e02capturedamagehi.nuanmb",
+            "fighter/koopajr/motion/body/c08/e02capturepulledhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/e02capturewaithi.nuanmb",
+            "fighter/koopajr/motion/body/c08/e03capturecut.nuanmb",
+            "fighter/koopajr/motion/body/c08/e03capturedamagelw.nuanmb",
+            "fighter/koopajr/motion/body/c08/e03capturejump.nuanmb",
+            "fighter/koopajr/motion/body/c08/e03capturepulledlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/e03capturewaitlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagehi1.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagehi2.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagehi3.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagelw1.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagelw2.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagelw3.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagen1.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagen2.nuanmb",
+            "fighter/koopajr/motion/body/c08/f00damagen3.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageair1.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageair2.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageair3.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageflyhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageflylw.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageflymeteor.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageflyn.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageflyroll.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageflyrollend.nuanmb",
+            "fighter/koopajr/motion/body/c08/f01damageflytop.nuanmb",
+            "fighter/koopajr/motion/body/c08/f02damageelec.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downattacku.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downbacku.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downboundu.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downdamageu.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downdamageu3.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downeatu.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downforwardu.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downstandu.nuanmb",
+            "fighter/koopajr/motion/body/c08/f03downwaitu.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downattackd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downbackd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downboundd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downdamaged.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downdamaged3.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downeatd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downforwardd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downspotd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downstandd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f04downwaitd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f05passive.nuanmb",
+            "fighter/koopajr/motion/body/c08/f05passiveceil.nuanmb",
+            "fighter/koopajr/motion/body/c08/f05passivestandb.nuanmb",
+            "fighter/koopajr/motion/body/c08/f05passivestandf.nuanmb",
+            "fighter/koopajr/motion/body/c08/f05passivewall.nuanmb",
+            "fighter/koopajr/motion/body/c08/f05passivewalljump.nuanmb",
+            "fighter/koopajr/motion/body/c08/f06furafura.nuanmb",
+            "fighter/koopajr/motion/body/c08/f06furafuraend.nuanmb",
+            "fighter/koopajr/motion/body/c08/f06furafurastartd.nuanmb",
+            "fighter/koopajr/motion/body/c08/f06furafurastartu.nuanmb",
+            "fighter/koopajr/motion/body/c08/f07sleepend.nuanmb",
+            "fighter/koopajr/motion/body/c08/f07sleeploop.nuanmb",
+            "fighter/koopajr/motion/body/c08/f07sleepstart.nuanmb",
+            "fighter/koopajr/motion/body/c08/f08swallowed.nuanmb",
+            "fighter/koopajr/motion/body/c08/f09camerahit.nuanmb",
+            "fighter/koopajr/motion/body/c08/g00ceildamage.nuanmb",
+            "fighter/koopajr/motion/body/c08/g00missfoot.nuanmb",
+            "fighter/koopajr/motion/body/c08/g00ottotto.nuanmb",
+            "fighter/koopajr/motion/body/c08/g00ottottowait.nuanmb",
+            "fighter/koopajr/motion/body/c08/g00pass.nuanmb",
+            "fighter/koopajr/motion/body/c08/g00stopceil.nuanmb",
+            "fighter/koopajr/motion/body/c08/g00stopwall.nuanmb",
+            "fighter/koopajr/motion/body/c08/g00walldamage.nuanmb",
+            "fighter/koopajr/motion/body/c08/g01cliffcatch.nuanmb",
+            "fighter/koopajr/motion/body/c08/g01cliffcatchjr.nuanmb",
+            "fighter/koopajr/motion/body/c08/g01cliffwait.nuanmb",
+            "fighter/koopajr/motion/body/c08/g01cliffwaitjr.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffattack.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffattackjr.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffclimb.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffclimbjr.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffescape.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffescapejr.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffjump1.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffjump1jr.nuanmb",
+            "fighter/koopajr/motion/body/c08/g02cliffjump2.nuanmb",
+            "fighter/koopajr/motion/body/c08/g03slip.nuanmb",
+            "fighter/koopajr/motion/body/c08/g03slipattack.nuanmb",
+            "fighter/koopajr/motion/body/c08/g03slipdown.nuanmb",
+            "fighter/koopajr/motion/body/c08/g03slipescapeb.nuanmb",
+            "fighter/koopajr/motion/body/c08/g03slipescapef.nuanmb",
+            "fighter/koopajr/motion/body/c08/g03slipstand.nuanmb",
+            "fighter/koopajr/motion/body/c08/g03slipwait.nuanmb",
+            "fighter/koopajr/motion/body/c08/h00lighteat.nuanmb",
+            "fighter/koopajr/motion/body/c08/h00lightget.nuanmb",
+            "fighter/koopajr/motion/body/c08/h00lightwalkeat.nuanmb",
+            "fighter/koopajr/motion/body/c08/h00lightwalkget.nuanmb",
+            "fighter/koopajr/motion/body/c08/h01lightthrowb.nuanmb",
+            "fighter/koopajr/motion/body/c08/h01lightthrowdash.nuanmb",
+            "fighter/koopajr/motion/body/c08/h01lightthrowdrop.nuanmb",
+            "fighter/koopajr/motion/body/c08/h01lightthrowf.nuanmb",
+            "fighter/koopajr/motion/body/c08/h01lightthrowhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/h01lightthrowlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/h02lightthrowairb.nuanmb",
+            "fighter/koopajr/motion/body/c08/h02lightthrowairf.nuanmb",
+            "fighter/koopajr/motion/body/c08/h02lightthrowairhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/h02lightthrowairlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/h03heavyget.nuanmb",
+            "fighter/koopajr/motion/body/c08/h03heavythrowb.nuanmb",
+            "fighter/koopajr/motion/body/c08/h03heavythrowf.nuanmb",
+            "fighter/koopajr/motion/body/c08/h03heavythrowhi.nuanmb",
+            "fighter/koopajr/motion/body/c08/h03heavythrowlw.nuanmb",
+            "fighter/koopajr/motion/body/c08/h03heavywalk.nuanmb",
+            "fighter/koopajr/motion/body/c08/h04swing1.nuanmb",
+            "fighter/koopajr/motion/body/c08/h04swing3.nuanmb",
+            "fighter/koopajr/motion/body/c08/h04swing4.nuanmb",
+            "fighter/koopajr/motion/body/c08/h04swing4charge.nuanmb",
+            "fighter/koopajr/motion/body/c08/h04swingdash.nuanmb",
+            "fighter/koopajr/motion/body/c08/h05itemhammerair.nuanmb",
+            "fighter/koopajr/motion/body/c08/h05itemhammermove.nuanmb",
+            "fighter/koopajr/motion/body/c08/h05itemhammerwait.nuanmb",
+            "fighter/koopajr/motion/body/c08/h06swing4bat.nuanmb",
+            "fighter/koopajr/motion/body/c08/h07itemscrew.nuanmb",
+            "fighter/koopajr/motion/body/c08/h07itemscrewfall.nuanmb",
+            "fighter/koopajr/motion/body/c08/h08itemdragoonget.nuanmb",
+            "fighter/koopajr/motion/body/c08/h08itemdragoonride.nuanmb",
+            "fighter/koopajr/motion/body/c08/h10itemlegsjumpsquat.nuanmb",
+            "fighter/koopajr/motion/body/c08/h10itemlegslanding.nuanmb",
+            "fighter/koopajr/motion/body/c08/h10itemlegswalkb.nuanmb",
+            "fighter/koopajr/motion/body/c08/h10itemlegswalkf.nuanmb",
+            "fighter/koopajr/motion/body/c08/h11itemshoot.nuanmb",
+            "fighter/koopajr/motion/body/c08/h11itemshootair.nuanmb",
+            "fighter/koopajr/motion/body/c08/h11itemshootairloop.nuanmb",
+            "fighter/koopajr/motion/body/c08/h11itemshootloop.nuanmb",
+            "fighter/koopajr/motion/body/c08/h11itemshootloopupper.nuanmb",
+            "fighter/koopajr/motion/body/c08/h11itemshootupper.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopeairend.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopeairfire.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopeairrapid.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopeairstart.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopeend.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopeendupper.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopefall.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopefire.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopefireupper.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscoperapid.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscoperapidupper.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopestart.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopestartupper.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopewait.nuanmb",
+            "fighter/koopajr/motion/body/c08/h12itemscopewaitupper.nuanmb",
+            "fighter/koopajr/motion/body/c08/h13itemassist.nuanmb",
+            "fighter/koopajr/motion/body/c08/h14gekikarawait.nuanmb",
+            "fighter/koopajr/motion/body/c08/h14gekikarawaitface.nuanmb",
+            "fighter/koopajr/motion/body/c08/h15itemgrasspull.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesisairend.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesisairfire.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesisairloop.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesisend.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesisfall.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesisfire.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesisloop.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesisturn.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesiswait.nuanmb",
+            "fighter/koopajr/motion/body/c08/h16itemgenesiswaitupper.nuanmb",
+            "fighter/koopajr/motion/body/c08/i00swim.nuanmb",
+            "fighter/koopajr/motion/body/c08/i00swimend.nuanmb",
+            "fighter/koopajr/motion/body/c08/i00swimf.nuanmb",
+            "fighter/koopajr/motion/body/c08/i00swimrise.nuanmb",
+            "fighter/koopajr/motion/body/c08/i00swimturn.nuanmb",
+            "fighter/koopajr/motion/body/c08/i00swimup.nuanmb",
+            "fighter/koopajr/motion/body/c08/i00swimupdamage.nuanmb",
+            "fighter/koopajr/motion/body/c08/i01swimdrown.nuanmb",
+            "fighter/koopajr/motion/body/c08/i01swimdrownout.nuanmb",
+            "fighter/koopajr/motion/body/c08/j00entryr.nuanmb",
+            "fighter/koopajr/motion/body/c08/j01appealhir.nuanmb",
+            "fighter/koopajr/motion/body/c08/j01appeallwr.nuanmb",
+            "fighter/koopajr/motion/body/c08/j01appealsr.nuanmb",
+            "fighter/koopajr/motion/body/c08/j02lose.nuanmb",
+            "fighter/koopajr/motion/body/c08/j02win1.nuanmb",
+            "fighter/koopajr/motion/body/c08/j02win1wait.nuanmb",
+            "fighter/koopajr/motion/body/c08/j02win2.nuanmb",
+            "fighter/koopajr/motion/body/c08/j02win2wait.nuanmb",
+            "fighter/koopajr/motion/body/c08/j02win3.nuanmb",
+            "fighter/koopajr/motion/body/c08/j02win3wait.nuanmb",
+            "fighter/koopajr/motion/body/c08/k00laddercatchairr.nuanmb",
+            "fighter/koopajr/motion/body/c08/k00laddercatchendr.nuanmb",
+            "fighter/koopajr/motion/body/c08/k00laddercatchr.nuanmb",
+            "fighter/koopajr/motion/body/c08/k00ladderdown.nuanmb",
+            "fighter/koopajr/motion/body/c08/k00ladderup.nuanmb",
+            "fighter/koopajr/motion/body/c08/k00ladderwait.nuanmb",
+            "fighter/koopajr/motion/body/c08/l00share.nuanmb",
+            "fighter/koopajr/motion/body/c08/l02share_cliff.nuanmb",
+            "fighter/koopajr/motion/body/c08/l02share_finish.nuanmb",
+            "fighter/koopajr/motion/body/c08/l02share_fistdown.nuanmb",
+            "fighter/koopajr/motion/body/c08/l02share_sleep.nuanmb",
+            "fighter/koopajr/motion/body/c08/flip.prc",
+            "fighter/koopajr/motion/body/c08/ik.prc",
+            "fighter/koopajr/motion/body/c08/motion_list.bin",
+            "fighter/koopajr/motion/body/c08/scharge.prc",
+            "fighter/koopajr/motion/body/c08/swing.prc",
+            "fighter/koopajr/motion/body/c08/swingblend.prc",
+            "fighter/koopajr/motion/body/c08/update.prc",
+            "fighter/koopajr/motion/cannonball/c08/d00specialnshoot.nuanmb",
+            "fighter/koopajr/motion/cannonball/c08/motion_list.bin",
+            "fighter/koopajr/motion/cannonball/c08/update.prc",
+            "fighter/koopajr/motion/hammer/c08/motion_list.bin",
+            "fighter/koopajr/motion/hammer/c08/update.prc",
+            "fighter/koopajr/motion/kart/c08/d01specialairs.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialairsspin.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialairsstart.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialairswallclash.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specials.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialscancel.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialscliffjump.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialslanding.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialsspin.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialsstart.nuanmb",
+            "fighter/koopajr/motion/kart/c08/d01specialswallclash.nuanmb",
+            "fighter/koopajr/motion/kart/c08/j01appeallw.nuanmb",
+            "fighter/koopajr/motion/kart/c08/j02win2.nuanmb",
+            "fighter/koopajr/motion/kart/c08/j02win2wait.nuanmb",
+            "fighter/koopajr/motion/kart/c08/flip.prc",
+            "fighter/koopajr/motion/kart/c08/motion_list.bin",
+            "fighter/koopajr/motion/kart/c08/update.prc",
+            "fighter/koopajr/motion/magichand/c08/e00catch.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e00catchattack.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e00catchcut.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e00catchdash.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e00catchpull.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e00catchturn.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e00catchwait.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e01throwb.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e01throwf.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e01throwhi.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/e01throwlw.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/j02win3.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/j02win3wait.nuanmb",
+            "fighter/koopajr/motion/magichand/c08/flip.prc",
+            "fighter/koopajr/motion/magichand/c08/motion_list.bin",
+            "fighter/koopajr/motion/magichand/c08/update.prc",
+            "fighter/koopajr/motion/picopicohammer/c08/motion_list.bin",
+            "fighter/koopajr/motion/picopicohammer/c08/update.prc",
+            "fighter/koopajr/motion/remainclown/c08/d02specialairhiclownfall.nuanmb",
+            "fighter/koopajr/motion/remainclown/c08/d02specialhiclownappear.nuanmb",
+            "fighter/koopajr/motion/remainclown/c08/d02specialhiclownfall.nuanmb",
+            "fighter/koopajr/motion/remainclown/c08/flip.prc",
+            "fighter/koopajr/motion/remainclown/c08/motion_list.bin",
+            "fighter/koopajr/motion/remainclown/c08/update.prc",
+            "fighter/koopajr/motion/shadowmario/c08/d04final.nuanmb",
+            "fighter/koopajr/motion/shadowmario/c08/d04finalairstart.nuanmb",
+            "fighter/koopajr/motion/shadowmario/c08/d04finalstart.nuanmb",
+            "fighter/koopajr/motion/shadowmario/c08/motion_list.bin",
+            "fighter/koopajr/motion/shadowmario/c08/update.prc",
+            "sound/bank/fighter/se_koopajr_c08.nus3audio",
+            "sound/bank/fighter/se_koopajr_c08.nus3bank",
+            "sound/bank/fighter/se_koopajr_c08.tonelabel",
+            "sound/bank/fighter_voice/vc_koopajr_c08.nus3audio",
+            "sound/bank/fighter_voice/vc_koopajr_c08.nus3bank",
+            "sound/bank/fighter_voice/vc_koopajr_c08.tonelabel",
+            "sound/bank/fighter_voice/vc_koopajr_cheer_c08.nus3audio",
+            "sound/bank/fighter_voice/vc_koopajr_cheer_c08.nus3bank",
+            "sound/bank/fighter_voice/vc_koopajr_cheer_c08.tonelabel",
+            "effect/fighter/koopajr/ef_koopajr_c08.eff",
+            "fighter/koopajr/model/body/c08/alp_koopajr_001_col.nutexb",
+            "fighter/koopajr/model/body/c08/alp_koopajr_001_nor.nutexb",
+            "fighter/koopajr/model/body/c08/alp_koopajr_001_prm.nutexb",
+            "fighter/koopajr/model/body/c08/def_hair_001_col.nutexb",
+            "fighter/koopajr/model/body/c08/def_hair_001_emi.nutexb",
+            "fighter/koopajr/model/body/c08/def_koopajr_001_col.nutexb",
+            "fighter/koopajr/model/body/c08/def_koopajr_001_emi.nutexb",
+            "fighter/koopajr/model/body/c08/def_koopajr_001_nor.nutexb",
+            "fighter/koopajr/model/body/c08/def_koopajr_001_prm.nutexb",
+            "fighter/koopajr/model/body/c08/deyes_alp_koopajr_001_d_col.nutexb",
+            "fighter/koopajr/model/body/c08/deyes_eye_koopajr_d_col.nutexb",
+            "fighter/koopajr/model/body/c08/eye_castlebowser_col.nutexb",
+            "fighter/koopajr/model/body/c08/eye_koopajr_b_col.nutexb",
+            "fighter/koopajr/model/body/c08/eye_koopajr_b_nor.nutexb",
+            "fighter/koopajr/model/body/c08/eye_koopajr_b_prm.nutexb",
+            "fighter/koopajr/model/body/c08/eye_koopajr_g_col.nutexb",
+            "fighter/koopajr/model/body/c08/leyes_alp_koopajr_001_l_col.nutexb",
+            "fighter/koopajr/model/body/c08/leyes_eye_koopajr_l_col.nutexb",
+            "fighter/koopajr/model/body/c08/metal_castlebowser_col.nutexb",
+            "fighter/koopajr/model/body/c08/metal_castlebowser_emi.nutexb",
+            "fighter/koopajr/model/body/c08/metal_castlebowser_nor.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_001_col.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_001_emi.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_001_nor.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_001_prm.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_002_col.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_002_nor.nutexb",
+            "fighter/koopajr/model/body/c08/metal_koopajr_002_prm.nutexb",
+            "fighter/koopajr/model/body/c08/metal_mirror_ball_body_nor.nutexb",
+            "fighter/koopajr/model/body/c08/metal_mirror_ball_spikes_col.nutexb",
+            "fighter/koopajr/model/body/c08/metal_mirror_ball_spikes_nor.nutexb",
+            "fighter/koopajr/model/body/c08/metal_prm.nutexb",
+            "fighter/koopajr/model/body/c08/model.nuanmb",
+            "fighter/koopajr/model/body/c08/model.numatb",
+            "fighter/koopajr/model/body/c08/model.numdlb",
+            "fighter/koopajr/model/body/c08/model.numshb",
+            "fighter/koopajr/model/body/c08/model.numshexb",
+            "fighter/koopajr/model/cannonball/c08/metal_cannonball_001_col.nutexb",
+            "fighter/koopajr/model/cannonball/c08/metal_cannonball_001_nor.nutexb",
+            "fighter/koopajr/model/cannonball/c08/model.numatb",
+            "fighter/koopajr/model/cannonball/c08/model.numdlb",
+            "fighter/koopajr/model/cannonball/c08/model.numshb",
+            "fighter/koopajr/model/cannonball/c08/model.numshexb",
+            "fighter/koopajr/model/cannonball/c08/model.nusktb",
+            "fighter/koopajr/model/kart/c08/eye_castlebowser_col.nutexb",
+            "fighter/koopajr/model/kart/c08/eye_koopajr_b_nor.nutexb",
+            "fighter/koopajr/model/kart/c08/eye_koopajr_b_prm.nutexb",
+            "fighter/koopajr/model/kart/c08/metal_castlebowser_col.nutexb",
+            "fighter/koopajr/model/kart/c08/metal_castlebowser_emi.nutexb",
+            "fighter/koopajr/model/kart/c08/metal_castlebowser_nor.nutexb",
+            "fighter/koopajr/model/kart/c08/metal_castlebowser_prm.nutexb",
+            "fighter/koopajr/model/kart/c08/metal_kart_001_col.nutexb",
+            "fighter/koopajr/model/kart/c08/metal_kart_001_emi.nutexb",
+            "fighter/koopajr/model/kart/c08/model.nuanmb",
+            "fighter/koopajr/model/kart/c08/model.numatb",
+            "fighter/koopajr/model/kart/c08/model.numdlb",
+            "fighter/koopajr/model/kart/c08/model.numshb",
+            "fighter/koopajr/model/kart/c08/model.numshexb",
+            "fighter/koopajr/model/magichand/c08/metal_magichand_001_col.nutexb",
+            "fighter/koopajr/model/magichand/c08/metal_magichand_001_nor.nutexb",
+            "fighter/koopajr/model/magichand/c08/metal_magichand_001_prm.nutexb",
+            "fighter/koopajr/model/magichand/c08/model.numdlb",
+            "fighter/koopajr/model/magichand/c08/model.numshb",
+            "fighter/koopajr/model/magichand/c08/model.numshexb",
+            "fighter/koopajr/model/picopicohammer/c08/def_picopicohammer_001_col.nutexb",
+            "fighter/koopajr/model/picopicohammer/c08/model.numatb",
+            "fighter/koopajr/model/remainclown/c08/eye_castlebowser_col.nutexb",
+            "fighter/koopajr/model/remainclown/c08/eye_koopajr_b_nor.nutexb",
+            "fighter/koopajr/model/remainclown/c08/eye_koopajr_b_prm.nutexb",
+            "fighter/koopajr/model/remainclown/c08/metal_castlebowser_col.nutexb",
+            "fighter/koopajr/model/remainclown/c08/metal_castlebowser_emi.nutexb",
+            "fighter/koopajr/model/remainclown/c08/metal_castlebowser_nor.nutexb",
+            "fighter/koopajr/model/remainclown/c08/metal_castlebowser_prm.nutexb",
+            "fighter/koopajr/model/remainclown/c08/model.nuanmb",
+            "fighter/koopajr/model/remainclown/c08/model.numatb",
+            "fighter/koopajr/model/remainclown/c08/model.numdlb",
+            "fighter/koopajr/model/remainclown/c08/model.numshb",
+            "fighter/koopajr/model/remainclown/c08/model.numshexb",
+            "fighter/koopajr/model/shadowmario/c08/alp_shadowmario_001_col.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/def_shadowmario_001_col.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/eye_shadowmario_001_col.nutexb",
+            "fighter/koopajr/model/shadowmario/c08/model.numatb",
+            "fighter/koopajr/motion/body/c08/swing.prc",
+            "fighter/koopajr/motion/cannonball/c08/d00specialnshoot.nuanmb",
+            "fighter/koopajr/motion/cannonball/c08/update.prc"
+        ],
+        "fighter/koopajr/kirbycopy/c08": [
+            "fighter/kirby/model/copy_koopajr_cannon/c08/dark_model.numatb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/kirby_koopajrcannon_001_col.nutexb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/kirby_koopajrcannon_001_nor.nutexb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/kirby_koopajrcannon_001_prm.nutexb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/light_model.numatb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/metamon_model.numatb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.nuanmb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.nuhlpb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.numatb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.numdlb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.numshb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.numshexb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.nusktb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.nusrcmdlb",
+            "fighter/kirby/model/copy_koopajr_cannon/c08/model.xmb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/dark_model.numatb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/kirby_koopajr_001_col.nutexb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/kirby_koopajr_001_nor.nutexb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/kirby_koopajr_001_prm.nutexb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/light_model.numatb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/metamon_model.numatb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.nuanmb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.nuhlpb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.numatb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.numdlb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.numshb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.numshexb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.nusktb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.nusrcmdlb",
+            "fighter/kirby/model/copy_koopajr_cap/c08/model.xmb",
+            "fighter/kirby/motion/copy_koopajr_cannon/c08/flip.prc",
+            "fighter/kirby/motion/copy_koopajr_cannon/c08/update.prc",
+            "fighter/kirby/motion/copy_koopajr_cap/c08/flip.prc",
+            "fighter/kirby/motion/copy_koopajr_cap/c08/motion_list.bin",
+            "fighter/kirby/motion/copy_koopajr_cap/c08/swing.prc",
+            "fighter/kirby/motion/copy_koopajr_cap/c08/update.prc"
+        ],
+        "fighter/koopajr/movie/c08": [],
+        "fighter/koopajr/camera/c08": [
+            "camera/fighter/koopajr/c08/d04finalstart.nuanmb",
+            "camera/fighter/koopajr/c08/j02win1.nuanmb",
+            "camera/fighter/koopajr/c08/j02win2.nuanmb",
+            "camera/fighter/koopajr/c08/j02win3.nuanmb"
+        ],
+        "fighter/koopajr/result/c08": []
+    }
+}

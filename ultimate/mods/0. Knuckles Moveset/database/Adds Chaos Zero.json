@@ -1,0 +1,32 @@
+{
+    "mii_hat_database_entries": [
+        {
+            "ui_mii_hat_id": "ui_mii_hat_h_chaoszero",
+            "clone_from_ui_mii_hat_id": "ui_mii_hat_h_knuckles",
+            "name_id": "h_chaoszero",
+            "mii_hat_id": "h_chaoszero",
+            "motif_id": "chaoszero",
+            "text_id": "h_chaoszero",
+            "mii_model_type": "mii_model_type_term",
+            "mii_parts_transform": "mii_parts_transform_hat",
+            "dlc_type": "dlc_none",
+            "unk_0x18ef467708": false,
+            "unk_0x10b20e051d": false,
+            "swing_enabled": true
+        }
+    ],
+    "mii_body_database_entries": [
+        {
+            "ui_mii_body_id": "ui_mii_body_chaoszero_m",
+            "clone_from_ui_mii_hat_id": "ui_mii_body_cuphead_m",
+            "name_id": "b_chaoszero",
+            "mii_body_id": "b_chaoszero_m",
+            "motif_id": "chaoszero",
+            "text_id": "b_chaoszero",
+            "replace_id": "b_chaoszero",
+            "mii_body_type": "mii_fighter",
+            "dlc_type": "dlc_none",
+            "is_patch": false
+        }
+    ]
+}

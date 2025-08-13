@@ -1,0 +1,9 @@
+display_name="Mario (King Outfit)"
+authors = "Migz92398, LN_310, Danko"
+version = "2.0.0"
+description = """
+This majestic outfit was obtained in Rabbit Ridge.
+
+Model import of Mario's King outfit from Super Mario Odyssey. 
+"""
+category="Fighter"

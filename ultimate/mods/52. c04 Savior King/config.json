@@ -1,0 +1,32 @@
+{
+    "new-dir-infos": [],
+    "new-dir-infos-base": {},
+    "share-to-vanilla": {},
+    "share-to-added": {},
+    "new-dir-files": {
+        "fighter/master/c02": [
+            "effect/fighter/master/ef_master_c02.eff",
+            "fighter/master/model/body/c02/def_master_001_greatlord_col.nutexb",
+            "fighter/master/model/body/c02/def_master_001_greatlord_nor.nutexb",
+            "fighter/master/model/body/c02/def_master_001_greatlord_prm.nutexb",
+            "fighter/master/model/body/c02/def_master_001_hopes_col.nutexb",
+            "fighter/master/model/body/c02/def_master_001_hopes_nor.nutexb",
+            "fighter/master/model/body/c02/def_master_001_hopes_prm.nutexb",
+            "fighter/master/model/body/c02/def_master_001_timeskip_col.nutexb",
+            "fighter/master/model/body/c02/def_master_001_timeskip_nor.nutexb",
+            "fighter/master/model/body/c02/def_master_001_timeskip_prm.nutexb",
+            "fighter/master/model/body/c02/def_master_004_greatlord_col.nutexb",
+            "fighter/master/model/body/c02/def_master_004_greatlord_nor.nutexb",
+            "fighter/master/model/body/c02/def_master_004_greatlord_prm.nutexb",
+            "fighter/master/model/body/c02/def_master_004_hopes_col.nutexb",
+            "fighter/master/model/body/c02/def_master_004_hopes_nor.nutexb",
+            "fighter/master/model/body/c02/def_master_004_hopes_prm.nutexb",
+            "fighter/master/model/body/c02/def_master_004_timeskip_col.nutexb",
+            "fighter/master/model/body/c02/def_master_004_timeskip_nor.nutexb",
+            "fighter/master/model/body/c02/def_master_004_timeskip_prm.nutexb",
+            "fighter/master/model/body/c02/def_master_005_col.nutexb",
+            "fighter/master/model/body/c02/def_master_005_nor.nutexb",
+            "fighter/master/model/body/c02/def_master_005_prm.nutexb"
+        ]
+    }
+}

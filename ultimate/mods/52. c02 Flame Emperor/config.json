@@ -1,0 +1,36 @@
+{
+    "new-dir-infos": [],
+    "new-dir-infos-base": {},
+    "share-to-vanilla": {},
+    "share-to-added": {},
+    "new-dir-files": {
+        "fighter/master/c03": [
+            "effect/fighter/master/ef_master_c03.eff",
+            "fighter/master/model/body/c03/def_master_female_001_emperor_col.nutexb",
+            "fighter/master/model/body/c03/def_master_female_001_emperor_nor.nutexb",
+            "fighter/master/model/body/c03/def_master_female_001_emperor_prm.nutexb",
+            "fighter/master/model/body/c03/def_master_female_001_hopes_col.nutexb",
+            "fighter/master/model/body/c03/def_master_female_001_hopes_nor.nutexb",
+            "fighter/master/model/body/c03/def_master_female_001_hopes_prm.nutexb",
+            "fighter/master/model/body/c03/def_master_female_001_timeskip_col.nutexb",
+            "fighter/master/model/body/c03/def_master_female_001_timeskip_nor.nutexb",
+            "fighter/master/model/body/c03/def_master_female_001_timeskip_prm.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_emperor_col.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_emperor_nor.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_emperor_prm.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_hopes_col.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_hopes_nor.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_hopes_prm.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_timeskip_col.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_timeskip_nor.nutexb",
+            "fighter/master/model/body/c03/def_master_female_002_timeskip_prm.nutexb",
+            "fighter/master/model/body/c03/def_master_female_005_col.nutexb",
+            "fighter/master/model/body/c03/def_master_female_005_hopes_col.nutexb",
+            "fighter/master/model/body/c03/def_master_female_005_hopes_nor.nutexb",
+            "fighter/master/model/body/c03/def_master_female_005_hopes_prm.nutexb",
+            "fighter/master/model/body/c03/def_master_female_005_nor.nutexb",
+            "fighter/master/model/body/c03/def_master_female_005_prm.nutexb",
+            "fighter/master/model/body/c03/model.nuhlpb.json"
+        ]
+    }
+}

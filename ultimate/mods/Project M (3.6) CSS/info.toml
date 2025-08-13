@@ -1,0 +1,13 @@
+display_name = "Project M 3.6 CSS"
+authors = "mayamia"
+version = "Scaling Update"
+description ="""
+A nostalgia-inducing, fully animated
+CSS based on the same screen from 
+Project M 3.6. 
+
+When configuring the CSS using CSK's tool,
+use icon_size "8" for the default icon size
+and icon_size "7" for a 30% smaller icon size.
+"""
+category = "UI"

@@ -1,0 +1,10 @@
+display_name="Byleth (Savior King)"
+authors = "Blaze240"
+version = "1.0"
+description = """
+Skyline plugin that cycles Byleth's outfit between Dimitri's timeskip ones in battle and in certain animations. Comes with custom effects.
+
+Requires the latest Smashline 2. Goes over c03 by default.
+
+"""
+category="Fighter"

@@ -1,0 +1,29 @@
+*.exe filter=lfs diff=lfs merge=lfs -text
+*.nus3bank filter=lfs diff=lfs merge=lfs -text
+*.patch3bank filter=lfs diff=lfs merge=lfs -text
+*.nus3audio filter=lfs diff=lfs merge=lfs -text
+*.patch3audio filter=lfs diff=lfs merge=lfs -text
+*.idsp filter=lfs diff=lfs merge=lfs -text
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.webm filter=lfs diff=lfs merge=lfs -text
+*.bntx filter=lfs diff=lfs merge=lfs -text
+*.arc filter=lfs diff=lfs merge=lfs -text
+*.prc filter=lfs diff=lfs merge=lfs -text
+*.prcx filter=lfs diff=lfs merge=lfs -text
+*.nutexb filter=lfs diff=lfs merge=lfs -text
+*.numatb filter=lfs diff=lfs merge=lfs -text
+*.nuanmb filter=lfs diff=lfs merge=lfs -text
+*.numshb filter=lfs diff=lfs merge=lfs -text
+*.eff filter=lfs diff=lfs merge=lfs -text
+*.msbt filter=lfs diff=lfs merge=lfs -text
+*.dds filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.psd filter=lfs diff=lfs merge=lfs -text
+*.bfstm filter=lfs diff=lfs merge=lfs -text
+*.bfres filter=lfs diff=lfs merge=lfs -text
+
+
+

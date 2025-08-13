@@ -1,0 +1,9 @@
+display_name="Black Knight Moveset"
+authors = "Cattail"
+description="""
+
+Black Knight makes his debut as a full fighter! Also includes classic mode. See README for dependencies.
+
+"""
+version="1.0.0"
+category="Fighter"

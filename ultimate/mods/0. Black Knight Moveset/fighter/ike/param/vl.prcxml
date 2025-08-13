@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<struct>
+  <list hash="0x0de3785282">
+    <struct index="0">
+      <int hash="is_penetration">0</int>
+      <float hash="life">49</float>
+      <float hash="speed">5.1</float>
+      <float hash="brake">0</float>
+      <float hash="angle">0</float>
+      <float hash="ground_coll_offset_x">-0.5</float>
+      <float hash="ground_coll_offset_y">0.5</float>
+    </struct>
+    <struct index="1">
+      <int hash="is_penetration">0</int>
+      <float hash="life">0</float>
+      <float hash="speed">0</float>
+      <float hash="brake">0</float>
+      <float hash="angle">0</float>
+      <float hash="ground_coll_offset_x">0</float>
+      <float hash="ground_coll_offset_y">0</float>
+    </struct>
+    <struct index="2">
+      <int hash="is_penetration">0</int>
+      <float hash="life">0</float>
+      <float hash="speed">0</float>
+      <float hash="brake">0</float>
+      <float hash="angle">0</float>
+      <float hash="ground_coll_offset_x">0</float>
+      <float hash="ground_coll_offset_y">0</float>
+    </struct>
+    <struct index="3">
+      <int hash="is_penetration">0</int>
+      <float hash="life">0</float>
+      <float hash="speed">0</float>
+      <float hash="brake">0</float>
+      <float hash="angle">0</float>
+      <float hash="ground_coll_offset_x">0</float>
+      <float hash="ground_coll_offset_y">0</float>
+    </struct>
+  </list>
+  <struct hash="0x1579195110">
+    <hash40 hash="shape_type">grcorrect_shape_rhombus</hash40>
+    <float hash="up">0.5</float>
+    <float hash="down">-0.5</float>
+    <float hash="half_width">0.5</float>
+  </struct>
+  <list hash="param_beam">
+    <struct index="0">
+      <int hash="is_penetration">0</int>
+      <int hash="life">65</int>
+      <float hash="speed">1.8</float>
+      <float hash="angle">0</float>
+      <float hash="gravity_accel">0</float>
+      <float hash="bound_ref_speed_mul">0</float>
+      <float hash="bounded_speed_y_min">0</float>
+      <float hash="bounded_speed_y_max">0</float>
+      <int hash="bound_count_max">1</int>
+      <float hash="wall_check_angle">0</float>
+      <float hash="gravity_acl_max">0</float>
+    </struct>
+    <struct index="1">
+      <int hash="is_penetration">0</int>
+      <int hash="life">0</int>
+      <float hash="speed">0</float>
+      <float hash="angle">0</float>
+      <float hash="gravity_accel">0</float>
+      <float hash="bound_ref_speed_mul">0</float>
+      <float hash="bounded_speed_y_min">0</float>
+      <float hash="bounded_speed_y_max">0</float>
+      <int hash="bound_count_max">0</int>
+      <float hash="wall_check_angle">0</float>
+      <float hash="gravity_acl_max">0</float>
+    </struct>
+    <struct index="2">
+      <int hash="is_penetration">0</int>
+      <int hash="life">0</int>
+      <float hash="speed">0</float>
+      <float hash="angle">0</float>
+      <float hash="gravity_accel">0</float>
+      <float hash="bound_ref_speed_mul">0</float>
+      <float hash="bounded_speed_y_min">0</float>
+      <float hash="bounded_speed_y_max">0</float>
+      <int hash="bound_count_max">0</int>
+      <float hash="wall_check_angle">0</float>
+      <float hash="gravity_acl_max">0</float>
+    </struct>
+    <struct index="3">
+      <int hash="is_penetration">0</int>
+      <int hash="life">0</int>
+      <float hash="speed">0</float>
+      <float hash="angle">0</float>
+      <float hash="gravity_accel">0</float>
+      <float hash="bound_ref_speed_mul">0</float>
+      <float hash="bounded_speed_y_min">0</float>
+      <float hash="bounded_speed_y_max">0</float>
+      <int hash="bound_count_max">0</int>
+      <float hash="wall_check_angle">0</float>
+      <float hash="gravity_acl_max">0</float>
+    </struct>
+  </list>
+  <struct hash="map_collision_beam">
+    <hash40 hash="shape_type">grcorrect_shape_circle</hash40>
+    <float hash="center_y">0</float>
+    <float hash="radius">1</float>
+  </struct>
+</struct>

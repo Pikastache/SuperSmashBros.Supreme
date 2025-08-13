@@ -1,0 +1,7 @@
+display_name = "Wonder Bowser Jr."
+authors = "Sorangar"
+version = "1.0"
+description = """
+Wonder Bowser Jr. from Super Mario Bros. Wonder
+"""
+category = "Fighter"

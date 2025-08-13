@@ -1,0 +1,7 @@
+display_name = "Dark Mode Music List"
+authors = "zrksyd"
+version = "1.0.0"
+description = """
+Affects Battlefield, Small Battlefield, and Final Destination music selection.
+"""
+category = "UI"
